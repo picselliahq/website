@@ -2,7 +2,7 @@
   "v2_data_engine": {
     "metadata": {
       "title": "Data Engine",
-      "description": "The Picsellia Data Engine indexes your buckets, finds the right images by example or by words, labels them and freezes them into versioned datasets. One data lake, no copies"
+      "description": "The Picsellia Data Engine indexes your buckets, finds images by example or by words, labels them and freezes them into versioned datasets. One data lake, no copies."
     },
     "hero": {
       "bcPlatform": "Platform",

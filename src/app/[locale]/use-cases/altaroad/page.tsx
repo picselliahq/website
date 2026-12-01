@@ -1,21 +1,24 @@
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, caseStudyJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { ArrowIcon, Breadcrumb, ButtonLink, CtaBand, Logo, Section, SmartLink, type LogoName } from "@/components/v2";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "useCases.altaroad.metadata" });
+  const tv = await getTranslations({ locale, namespace: "v2_case_altaroad.meta" });
   const canonical = localizedUrl("/use-cases/altaroad", locale);
   return {
     title: t("title"),
-    description: t("description"),
+    description: tv("description"),
     alternates: { canonical, languages: localizedAlternates("/use-cases/altaroad") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("ogTitle"), description: tv("description"), url: canonical },
   };
 }
 
+const PATH = "/use-cases/altaroad";
+const PAGE_LAST_UPDATED = "2026-12-01";
 const PAGE = "case-altaroad";
 const STEPS = [
   { key: "s1", img: "p_umap" },
@@ -45,6 +48,20 @@ export default async function AltaroadCaseStudyPage({ params }: { params: Promis
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Customer Stories", url: "/use-cases" }, { name: "Altaroad", url: "/use-cases/altaroad" }], locale)} />
+      <JsonLd
+        data={caseStudyJsonLd(
+          {
+            url: PATH,
+            headline: t("h1"),
+            description: t("meta.description"),
+            customer: "Altaroad",
+            image: "/v2/img/r_truck.webp",
+            dateModified: PAGE_LAST_UPDATED,
+          },
+          locale,
+        )}
+      />
+      <JsonLd data={webPageJsonLd(PATH, PAGE_LAST_UPDATED, locale)} />
 
       <section className="bg-paper pt-nav text-ink-800">
         <div className="mx-auto grid max-w-site items-end gap-12 px-5 pt-12 pb-16 md:px-10 md:pt-[72px] md:pb-24 lg:grid-cols-[1.15fr_1fr] lg:gap-16">

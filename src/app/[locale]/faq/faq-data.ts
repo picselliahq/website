@@ -13,14 +13,14 @@ export const faqCategories: FAQCategory[] = [
     questions: [
       {
         q: 'What is Picsellia?',
-        a: 'Picsellia is an MLOps platform built for computer vision. It covers the full lifecycle: image management, annotation, model training, deployment, and monitoring, all in one workspace. Data scientists, ML engineers, and operations teams work together on the same platform instead of juggling separate tools.',
+        a: 'Picsellia is a computer vision platform. It covers the full lifecycle: image management, annotation, model training, deployment, and monitoring, all in one workspace. Data scientists, ML engineers, and operations teams work together on the same platform instead of juggling separate tools.',
       },
       {
         q: 'Who uses Picsellia?',
         a: 'Picsellia serves teams building computer vision applications across industries: manufacturing (defect detection), agriculture (crop monitoring), energy (infrastructure inspection), sports analytics, document processing, and more. Our users range from startups shipping their first model to enterprise teams managing billions of images.',
       },
       {
-        q: 'How is Picsellia different from other MLOps tools?',
+        q: 'How is Picsellia different from generic MLOps tools?',
         a: 'Unlike generic MLOps platforms, Picsellia is built specifically for visual data. This means native handling of images and video at any scale, built-in annotation tools with AI-assistance, specialized model evaluation for detection/segmentation/classification, and visual similarity search powered by CLIP embeddings. Everything works together out of the box.',
       },
       {

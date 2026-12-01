@@ -2,7 +2,7 @@
   "v2_data_model": {
     "meta": {
       "title": "Data model",
-      "description": "The Picsellia data model links each image to its versions, its labels, the models trained on it and the predictions made on it. Ask a question across the whole chain and get an answer you can audit"
+      "description": "The Picsellia data model links each image to its versions, labels, the models trained on it and their predictions, so every question gets an answer you can audit."
     },
     "hero": {
       "bcPlatform": "Platform",

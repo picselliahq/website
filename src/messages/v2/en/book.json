@@ -1,5 +1,9 @@
 {
   "v2_book": {
+    "meta": {
+      "title": "Book 30 Minutes with an Engineer",
+      "description": "Book 30 minutes with a Picsellia engineer. Bring your use case and constraints, and leave knowing what is possible and how to prove it on your own data."
+    },
     "hero": {
       "title": "Book 30 minutes with an engineer",
       "lede": "Bring your use case and your constraints. You leave the call knowing what is possible, what it takes and how to prove it on your own data",

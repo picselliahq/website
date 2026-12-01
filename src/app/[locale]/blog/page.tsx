@@ -2,7 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getAllPosts } from "@/lib/blog-meta";
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { Container, Section, SmartLink, ArrowIcon, cx } from "@/components/v2";
 import type { BlogPostMeta } from "@/types/blog";
@@ -81,6 +81,7 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Blog", url: "/blog" }], locale)} />
+      <JsonLd data={webPageJsonLd("/blog", "2026-12-01", locale)} />
 
       {/* Hero */}
       <section className="bg-paper-50 pt-nav text-ink-800">

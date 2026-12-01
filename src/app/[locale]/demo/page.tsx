@@ -9,7 +9,7 @@ import BookingCard, { type BookingCardCopy } from "@/components/v2/pages/book/Bo
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "demo.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_book.meta" });
   const canonical = localizedUrl("/demo", locale);
   return {
     title: t("title"),
@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       languages: localizedAlternates("/demo"),
     },
     openGraph: {
-      title: t("ogTitle"),
-      description: t("ogDescription"),
+      title: t("title"),
+      description: t("description"),
       url: canonical,
     },
   };

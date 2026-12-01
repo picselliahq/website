@@ -1,5 +1,9 @@
 {
   "v2_compare_cvat": {
+    "meta": {
+      "title": "Picsellia vs CVAT (2026): Open-Source Labeling vs Production Computer Vision",
+      "description": "Picsellia vs CVAT: CVAT is a solid open-source annotation tool. Picsellia covers the whole computer vision lifecycle, from data lake to model in production."
+    },
     "hero": {
       "crumb": "Compare / Picsellia vs CVAT",
       "title": "A CVAT alternative for taking models to production",

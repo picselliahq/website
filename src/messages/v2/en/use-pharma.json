@@ -1,5 +1,5 @@
 {"v2_use_pharma": {
-  "meta": {"title": "Video analytics for pharma packaging lines | Picsellia Use", "description": "Picsellia Use watches filling, capping and packaging stations through the cameras you already have. Every deviation is timestamped, filmed and given a reference your quality team can file"},
+  "meta": {"title": "Video analytics for pharma packaging lines", "description": "Picsellia Use watches filling, capping and packaging stations through your existing cameras, and timestamps and films every deviation for your quality team."},
   "bc": {"use": "Picsellia Use", "pharma": "Pharma"},
   "badge": "Picsellia Use",
   "hero": {"title": "Video analytics for pharma packaging lines", "lede": "Picsellia Use watches filling, capping and packaging stations through the cameras you already have. Every deviation is timestamped, filmed and given a reference your quality team can file", "secondary": "See how Picsellia Use works", "cam": "Cam 02 · Live", "station": "Capping station", "zone": "Capping zone", "warn": "Warning", "alert": "Capping station: 6 bottles still for 20 s", "clip": "Clip from 10 s before to 10 s after"},

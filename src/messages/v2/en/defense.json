@@ -1,5 +1,9 @@
 {
   "v2_defense": {
+    "meta": {
+      "title": "Defense - Computer Vision Inside Your Perimeter",
+      "description": "Computer vision for defense inside your perimeter: detect drones, vehicles and vessels in your imagery, train on your network, deploy to the edge, air-gapped."
+    },
     "hero": {
       "crumb": "Industries / Defense",
       "title": "Computer vision for defense, inside your perimeter",

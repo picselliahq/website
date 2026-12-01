@@ -37,8 +37,9 @@ export async function generateMetadata({
     },
     description: t("description"),
     keywords: [
-      "MLOps",
+      "Computer Vision Platform",
       "Computer Vision",
+      "MLOps",
       "Machine Learning",
       "AI Platform",
       "Model Deployment",

@@ -3,6 +3,8 @@ import fs from "fs";
 import path from "path";
 import { locales, defaultLocale, type Locale } from "@/i18n/config";
 import { routing } from "@/i18n/routing";
+import { getCategories } from "@/lib/blog";
+import { categorySlug } from "@/components/v2/pages/blog-category/categories";
 
 function getLocalizedPath(pathname: string, locale: Locale): string {
   const pathnames = routing.pathnames as Record<string, string | Record<string, string>>;
@@ -12,7 +14,7 @@ function getLocalizedPath(pathname: string, locale: Locale): string {
   return entry[locale] || pathname;
 }
 
-/** Lightweight frontmatter reader — avoids importing heavy MDX deps */
+/** Lightweight frontmatter reader: avoids importing heavy MDX deps */
 function readPostMeta(filePath: string): { date: string } | null {
   if (!fs.existsSync(filePath)) return null;
   const content = fs.readFileSync(filePath, "utf-8");
@@ -55,55 +57,52 @@ function getLocalizedPostPath(slug: string, locale: Locale): string {
 }
 
 /**
- * Real per-page last-significant-edit timestamps, derived from git history
- * (`git log -1 --format=%aI -- src/app/[locale]/<path>`) — not a single
- * hardcoded date reused across every URL. Update a page's entry here when
- * its content meaningfully changes; this is a manual field precisely so it
- * reflects real edits rather than being silently reset to build time.
+ * Per-page last-significant-edit timestamps. Pages rebuilt on the v2 design
+ * carry the v2 rebuild date; untouched pages keep their earlier git date.
+ * Update an entry when that page's content meaningfully changes.
  */
+const V2_REBUILD = "2026-12-01T12:00:00+01:00";
 const LAST_SIGNIFICANT_UPDATE: Record<string, string> = {
-  "/": "2026-08-25T16:19:56+02:00",
-  "/product-overview": "2026-08-25T16:30:00+02:00",
-  "/pricing": "2026-11-05T12:00:00+01:00",
-  "/demo": "2026-08-25T13:47:15+02:00",
-  "/trial": "2026-08-25T13:47:15+02:00",
-  "/enterprise": "2026-11-05T12:00:00+01:00",
-  "/datalake": "2026-08-25T15:45:01+02:00",
-  "/dataset-management": "2026-08-25T15:45:01+02:00",
-  "/labeling-tool": "2026-08-25T16:30:00+02:00",
-  "/annotation-campaigns": "2026-08-25T15:45:01+02:00",
-  "/ai-laboratory": "2026-08-25T15:45:01+02:00",
-  "/experiment-tracking": "2026-08-25T15:45:01+02:00",
-  "/automated-pipelines": "2026-08-25T15:45:01+02:00",
-  "/model-deployment": "2026-08-25T15:45:01+02:00",
-  "/model-monitoring": "2026-08-25T15:45:01+02:00",
-  "/industry/manufacturing": "2026-11-05T12:00:00+01:00",
-  "/industry/agriculture": "2026-11-05T12:00:00+01:00",
-  "/industry/energy": "2026-11-05T12:00:00+01:00",
-  "/industry/waste-management": "2026-11-05T12:00:00+01:00",
-  "/industry/aerospace": "2026-11-05T12:00:00+01:00",
-  "/industry/defense": "2026-11-05T12:00:00+01:00",
-  "/use-cases": "2026-08-25T14:10:54+02:00",
-  "/use-cases/abelio": "2026-08-25T13:47:15+02:00",
-  "/use-cases/altaroad": "2026-08-25T13:47:15+02:00",
-  "/use-cases/pellencst": "2026-08-25T13:47:15+02:00",
-  "/use-cases/sgs": "2026-08-25T13:47:15+02:00",
-  "/use-cases/ficha": "2026-08-25T13:47:15+02:00",
-  "/use-cases/defects-detection": "2026-08-25T13:47:15+02:00",
-  "/use-cases/document-processing": "2026-08-25T13:47:15+02:00",
-  "/use-cases/live-sport-analysis": "2026-08-25T13:47:15+02:00",
-  "/use-cases/remote-visual-inspection": "2026-08-25T13:47:15+02:00",
-  "/compare": "2026-11-05T12:00:00+01:00",
-  "/compare/roboflow": "2026-11-05T12:00:00+01:00",
-  "/compare/labelbox": "2026-11-05T12:00:00+01:00",
-  "/compare/encord": "2026-11-05T12:00:00+01:00",
-  "/compare/cvat": "2026-11-05T12:00:00+01:00",
-  "/blog": "2026-08-25T13:47:15+02:00",
-  "/about-us": "2026-08-25T13:47:15+02:00",
-  "/community": "2026-08-25T13:47:15+02:00",
-  "/white-papers": "2026-08-25T13:47:15+02:00",
+  "/": V2_REBUILD,
+  "/product-overview": V2_REBUILD,
+  "/use": V2_REBUILD,
+  "/use/pharma": V2_REBUILD,
+  "/use/logistics": V2_REBUILD,
+  "/use/automotive": V2_REBUILD,
+  "/pricing": V2_REBUILD,
+  "/enterprise": V2_REBUILD,
+  "/contact": V2_REBUILD,
+  "/demo": V2_REBUILD,
+  "/data-engine": V2_REBUILD,
+  "/datalake": V2_REBUILD,
+  "/dataset-management": V2_REBUILD,
+  "/labeling-tool": V2_REBUILD,
+  "/data-model": V2_REBUILD,
+  "/ai-factory": V2_REBUILD,
+  "/reliability-engine": V2_REBUILD,
+  "/developers": V2_REBUILD,
+  "/trial": V2_REBUILD,
+  "/security": V2_REBUILD,
+  "/about-us": V2_REBUILD,
+  "/use-cases": V2_REBUILD,
+  "/use-cases/pellencst": V2_REBUILD,
+  "/use-cases/altaroad": V2_REBUILD,
+  "/use-cases/ficha": V2_REBUILD,
+  "/use-cases/sgs": V2_REBUILD,
+  "/industry/manufacturing": V2_REBUILD,
+  "/industry/waste-management": V2_REBUILD,
+  "/industry/energy": V2_REBUILD,
+  "/industry/aerospace": V2_REBUILD,
+  "/industry/agriculture": V2_REBUILD,
+  "/industry/defense": V2_REBUILD,
+  "/compare": V2_REBUILD,
+  "/compare/cvat": V2_REBUILD,
+  "/compare/encord": V2_REBUILD,
+  "/compare/roboflow": V2_REBUILD,
+  "/compare/labelbox": V2_REBUILD,
+  "/blog": V2_REBUILD,
   "/faq": "2026-08-25T16:19:56+02:00",
-  "/contact": "2026-08-25T11:25:01+02:00",
+  "/white-papers": "2026-08-25T13:47:15+02:00",
   "/privacy": "2026-08-25T13:47:15+02:00",
   "/cookies": "2026-08-25T13:47:15+02:00",
 };
@@ -111,60 +110,48 @@ const LAST_SIGNIFICANT_UPDATE: Record<string, string> = {
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.picsellia.com";
 
+  // Live routes only. Retired pages redirect (next.config.ts) and stay out.
   const staticPages: { path: string }[] = [
-    // Core
     { path: "/" },
     { path: "/product-overview" },
+    { path: "/use" },
+    { path: "/use/pharma" },
+    { path: "/use/logistics" },
+    { path: "/use/automotive" },
     { path: "/pricing" },
-    { path: "/demo" },
-    { path: "/trial" },
     { path: "/enterprise" },
-
-    // Platform features
+    { path: "/contact" },
+    { path: "/demo" },
+    { path: "/data-engine" },
     { path: "/datalake" },
     { path: "/dataset-management" },
     { path: "/labeling-tool" },
-    { path: "/annotation-campaigns" },
-    { path: "/ai-laboratory" },
-    { path: "/experiment-tracking" },
-    { path: "/automated-pipelines" },
-    { path: "/model-deployment" },
-    { path: "/model-monitoring" },
-
-    // Industry
-    { path: "/industry/manufacturing" },
-    { path: "/industry/agriculture" },
-    { path: "/industry/energy" },
-    { path: "/industry/waste-management" },
-    { path: "/industry/aerospace" },
-    { path: "/industry/defense" },
-
-    // Use cases
+    { path: "/data-model" },
+    { path: "/ai-factory" },
+    { path: "/reliability-engine" },
+    { path: "/developers" },
+    { path: "/trial" },
+    { path: "/security" },
+    { path: "/about-us" },
     { path: "/use-cases" },
-    { path: "/use-cases/abelio" },
-    { path: "/use-cases/altaroad" },
     { path: "/use-cases/pellencst" },
-    { path: "/use-cases/sgs" },
+    { path: "/use-cases/altaroad" },
     { path: "/use-cases/ficha" },
-    { path: "/use-cases/defects-detection" },
-    { path: "/use-cases/document-processing" },
-    { path: "/use-cases/live-sport-analysis" },
-    { path: "/use-cases/remote-visual-inspection" },
-
-    // Compare
+    { path: "/use-cases/sgs" },
+    { path: "/industry/manufacturing" },
+    { path: "/industry/waste-management" },
+    { path: "/industry/energy" },
+    { path: "/industry/aerospace" },
+    { path: "/industry/agriculture" },
+    { path: "/industry/defense" },
     { path: "/compare" },
+    { path: "/compare/cvat" },
+    { path: "/compare/encord" },
     { path: "/compare/roboflow" },
     { path: "/compare/labelbox" },
-    { path: "/compare/encord" },
-    { path: "/compare/cvat" },
-
-    // Supporting
     { path: "/blog" },
-    { path: "/about-us" },
-    { path: "/community" },
-    { path: "/white-papers" },
     { path: "/faq" },
-    { path: "/contact" },
+    { path: "/white-papers" },
     { path: "/privacy" },
     { path: "/cookies" },
   ];
@@ -182,11 +169,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates[l] = `${baseUrl}${lPrefix}${lPath === "/" ? "" : lPath}`;
       }
 
-      // priority/changeFrequency are intentionally not emitted — Google has
+      // priority/changeFrequency are intentionally not emitted: Google has
       // ignored both in sitemaps since 2020, they're dead weight on 277 URLs.
       return {
         url,
-        lastModified: new Date(LAST_SIGNIFICANT_UPDATE[page.path] ?? "2026-08-25"),
+        lastModified: new Date(LAST_SIGNIFICANT_UPDATE[page.path] ?? V2_REBUILD),
         alternates: {
           languages: alternates,
         },
@@ -194,7 +181,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  // Blog posts — lightweight reader to avoid bundling heavy MDX deps.
+  // Blog posts: lightweight reader to avoid bundling heavy MDX deps.
   // Each translated post gets its own entry with hreflang alternates, same
   // pattern as staticEntries above, so French articles are discoverable.
   const posts = getBlogPostsByLocale();
@@ -219,5 +206,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
-  return [...staticEntries, ...blogEntries];
+  // Blog categories, per locale that has posts in that category.
+  const categoryPath = (slug: string, l: Locale) =>
+    `${baseUrl}${l === defaultLocale ? "" : `/${l}`}${(
+      (routing.pathnames["/blog/category/[slug]"] as Record<string, string>)[l] ||
+      "/blog/category/[slug]"
+    ).replace("[slug]", slug)}`;
+  const slugsByLocale = Object.fromEntries(
+    locales.map((l) => [l, new Set(getCategories(l).map(categorySlug))])
+  ) as Record<Locale, Set<string>>;
+  const allCategorySlugs = Array.from(new Set(locales.flatMap((l) => Array.from(slugsByLocale[l]))));
+  const categoryEntries: MetadataRoute.Sitemap = allCategorySlugs.flatMap((slug) => {
+    const available = locales.filter((l) => slugsByLocale[l].has(slug));
+    const languages: Record<string, string> = {};
+    for (const l of available) languages[l] = categoryPath(slug, l);
+    return available.map((l) => ({
+      url: categoryPath(slug, l),
+      lastModified: new Date(LAST_SIGNIFICANT_UPDATE["/blog"]),
+      alternates: { languages },
+    }));
+  });
+
+  return [...staticEntries, ...blogEntries, ...categoryEntries];
 }

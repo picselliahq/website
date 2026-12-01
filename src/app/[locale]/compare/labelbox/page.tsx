@@ -25,13 +25,13 @@ type Coverage = "full" | "partial" | "none";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "compare.labelbox.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_compare_labelbox.meta" });
   const canonical = localizedUrl("/compare/labelbox", locale);
   return {
     title: t("title"),
     description: t("description"),
     alternates: { canonical, languages: localizedAlternates("/compare/labelbox") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("title"), description: t("description"), url: canonical },
   };
 }
 

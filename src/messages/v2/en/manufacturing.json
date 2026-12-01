@@ -1,4 +1,5 @@
 {"v2_manufacturing": {
+  "meta": {"title": "Manufacturing - Visual Inspection & Quality Control", "description": "Computer vision for manufacturing lines: find the defects inspectors miss and see what stops the line with the cameras already on it, on site or in an EU cloud."},
   "hero": {"kicker": "Industries / Manufacturing", "title": "Computer vision for manufacturing lines", "lede": "Find the defects your inspectors miss and see what stops the line, with the cameras already on it. On site or in an EU cloud, never identifying operators", "cta": "Talk to an engineer", "diagnostic": "Book a diagnostic", "diagramLabel": "A production line with five stations, each watched by a camera", "stations": ["Incoming goods", "Assembly", "Inspection", "Packaging", "End of line"]},
   "badge": {"platform": "Picsellia Platform", "use": "Picsellia Use"},
   "jobs": {"title": "Two jobs for cameras in a plant",

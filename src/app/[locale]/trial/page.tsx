@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { Breadcrumb, ButtonLink, Container, CtaBand, FaqSection, Section, cx } from "@/components/v2";
 import EmbeddingMap from "@/components/v2/pages/free-tier/EmbeddingMap";
@@ -68,6 +68,7 @@ export default async function TrialPage({ params }: { params: Promise<{ locale: 
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: t("bc.current"), url: "/trial" }], locale)} />
+      <JsonLd data={webPageJsonLd("/trial", "2026-12-01", locale)} />
 
       {/* Hero */}
       <section className="bg-paper-100 text-ink-800 pt-nav">

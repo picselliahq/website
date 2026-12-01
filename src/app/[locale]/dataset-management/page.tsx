@@ -21,7 +21,7 @@ type Row = { label: string; value: string };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "datasetManagement.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_datasets.meta" });
   const canonical = localizedUrl("/dataset-management", locale);
   return {
     title: t("title"),
@@ -31,8 +31,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       languages: localizedAlternates("/dataset-management"),
     },
     openGraph: {
-      title: t("ogTitle"),
-      description: t("ogDescription"),
+      title: t("title"),
+      description: t("description"),
       url: canonical,
     },
   };

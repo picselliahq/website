@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Picsellia - MLOps Platform for Computer Vision",
+    "title": "Picsellia - Computer Vision Platform for Industrial Teams",
     "titleTemplate": "{title} | Picsellia",
     "description": "The complete MLOps platform for computer vision. Build, deploy, and monitor vision AI applications at scale with Picsellia."
   },
@@ -202,9 +202,9 @@
   },
   "home": {
     "metadata": {
-      "title": "Picsellia - MLOps Platform for Computer Vision",
+      "title": "Picsellia - Computer Vision Platform for Industrial Teams",
       "description": "The complete MLOps platform for computer vision. Build, deploy, and monitor vision AI applications at scale with Picsellia.",
-      "ogTitle": "Picsellia - MLOps Platform for Computer Vision",
+      "ogTitle": "Picsellia - Computer Vision Platform for Industrial Teams",
       "ogDescription": "The complete MLOps platform for computer vision. Build, deploy, and monitor vision AI applications at scale."
     },
     "hero": {
@@ -1574,9 +1574,9 @@
   "useCases": {
     "index": {
       "metadata": {
-        "title": "Customer Stories - MLOps Success in Production",
+        "title": "Customer Stories - Computer Vision in Production",
         "description": "See how companies use Picsellia's MLOps platform for computer vision across manufacturing, agriculture, energy, and waste management.",
-        "ogTitle": "Customer Stories - MLOps Success in Production",
+        "ogTitle": "Customer Stories - Computer Vision in Production",
         "ogDescription": "See how companies use Picsellia's MLOps platform for computer vision across manufacturing, agriculture, energy, and waste management."
       },
       "hero": {
@@ -1834,9 +1834,9 @@
     },
     "altaroad": {
       "metadata": {
-        "title": "How Altaroad Saved 50% Time Operating Models in Production",
+        "title": "How Altaroad Cut Model Maintenance from 50% to 10%",
         "description": "Learn how Altaroad reduced model maintenance time from 50% to 10% using Picsellia's MLOps platform for construction site monitoring and waste traceability.",
-        "ogTitle": "How Altaroad Saved 50% Time Operating Models in Production",
+        "ogTitle": "How Altaroad Cut Model Maintenance from 50% to 10%",
         "ogDescription": "Learn how Altaroad reduced model maintenance time from 50% to 10% using Picsellia's MLOps platform for construction site monitoring and waste traceability."
       }
     },
@@ -1949,9 +1949,9 @@
     "hub": {
       "metadata": {
         "title": "Compare Picsellia to Roboflow, Labelbox, Encord & CVAT (2026)",
-        "description": "See how Picsellia compares to Roboflow, Labelbox, Encord and CVAT across pipeline coverage, deployment options and enterprise compliance, with a full breakdown against each.",
+        "description": "See how Picsellia compares to Roboflow, Labelbox, Encord and CVAT on pipeline coverage, deployment options and compliance, with a breakdown against each.",
         "ogTitle": "Compare Picsellia to Roboflow, Labelbox, Encord & CVAT",
-        "ogDescription": "Full pipeline coverage vs point solutions: see how Picsellia stacks up against the leading computer vision annotation and MLOps tools."
+        "ogDescription": "Full pipeline coverage vs point solutions: see how Picsellia stacks up against the leading computer vision annotation tools and platforms."
       },
       "badge": "Platform Comparison",
       "heroTitle": "Picsellia vs. ",
@@ -3348,9 +3348,9 @@
   },
   "whitePapers": {
     "metadata": {
-      "title": "White Papers - Computer Vision & MLOps Research",
-      "description": "In-depth research and technical guides on computer vision, MLOps best practices, and AI implementation strategies.",
-      "ogTitle": "White Papers - Computer Vision & MLOps Research",
+      "title": "White Papers - Computer Vision Platform Research",
+      "description": "Picsellia white papers: in-depth research and technical guides on computer vision, MLOps best practices and putting AI models into production.",
+      "ogTitle": "White Papers - Computer Vision Platform Research",
       "ogDescription": "In-depth research and technical guides on computer vision, MLOps best practices, and AI implementation strategies."
     },
     "title": "White Papers",
@@ -3359,10 +3359,10 @@
   },
   "faq": {
     "metadata": {
-      "title": "FAQ - Picsellia MLOps Platform Questions",
-      "description": "Find answers to common questions about Picsellia's MLOps platform, pricing, deployment options, and computer vision capabilities.",
-      "ogTitle": "FAQ - Picsellia MLOps Platform Questions",
-      "ogDescription": "Find answers to common questions about Picsellia's MLOps platform, pricing, deployment, and computer vision capabilities."
+      "title": "FAQ - Picsellia Computer Vision Platform",
+      "description": "Find answers to common questions about the Picsellia computer vision platform: pricing, deployment options, security and what it can do.",
+      "ogTitle": "FAQ - Picsellia Computer Vision Platform",
+      "ogDescription": "Find answers to common questions about the Picsellia computer vision platform: pricing, deployment, security and what it can do."
     },
     "hero": {
       "badge": "Help Center",
@@ -3481,7 +3481,7 @@
   "cookies": {
     "metadata": {
       "title": "Cookie Policy - How We Use Cookies",
-      "description": "Learn about how Picsellia uses cookies and similar technologies on our website.",
+      "description": "Learn how Picsellia uses cookies and similar technologies on picsellia.com, what each one does, and how to accept, refuse or change your choices.",
       "ogTitle": "Cookie Policy - How We Use Cookies",
       "ogDescription": "Learn about how Picsellia uses cookies and similar technologies on our website."
     },
@@ -3934,9 +3934,9 @@
   },
   "productOverview": {
     "metadata": {
-      "title": "Product Overview - Complete MLOps Platform",
+      "title": "Picsellia Platform - The Computer Vision Platform",
       "description": "Explore Picsellia's end-to-end MLOps platform for computer vision. From data management and annotation to model training, deployment, and monitoring.",
-      "ogTitle": "Product Overview - Complete MLOps Platform",
+      "ogTitle": "Picsellia Platform - The Computer Vision Platform",
       "ogDescription": "Explore Picsellia's end-to-end MLOps platform for computer vision. From data management to model deployment and monitoring."
     },
     "platformLabel": "Platform",
@@ -4293,9 +4293,9 @@
   },
   "blog": {
     "metadata": {
-      "title": "Computer Vision & MLOps Blog",
+      "title": "Computer Vision Blog",
       "description": "Practical guides, tutorials, and insights on computer vision, MLOps workflows, and building production AI systems from the Picsellia team.",
-      "ogTitle": "Computer Vision & MLOps Blog",
+      "ogTitle": "Computer Vision Blog",
       "ogDescription": "Practical guides, tutorials, and insights on computer vision, MLOps workflows, and building production AI systems from the Picsellia team."
     },
     "badge": "Blog",

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, caseStudyJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import {
   ArrowIcon,
@@ -17,22 +17,25 @@ import {
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "useCases.ficha.metadata" });
+  const tv = await getTranslations({ locale, namespace: "v2_case_ficha.meta" });
   const canonical = localizedUrl("/use-cases/ficha", locale);
   return {
     title: t("title"),
-    description: t("description"),
+    description: tv("description"),
     alternates: {
       canonical,
       languages: localizedAlternates("/use-cases/ficha"),
     },
     openGraph: {
       title: t("ogTitle"),
-      description: t("ogDescription"),
+      description: tv("description"),
       url: canonical,
     },
   };
 }
 
+const PATH = "/use-cases/ficha";
+const PAGE_LAST_UPDATED = "2026-12-01";
 const PAGE = "case-ficha";
 
 const STEPS = [
@@ -73,6 +76,20 @@ export default async function FichaCaseStudyPage({ params }: { params: Promise<{
           locale,
         )}
       />
+      <JsonLd
+        data={caseStudyJsonLd(
+          {
+            url: PATH,
+            headline: t("hero.title"),
+            description: t("meta.description"),
+            customer: "Ficha",
+            image: "/v2/img/r_tip.webp",
+            dateModified: PAGE_LAST_UPDATED,
+          },
+          locale,
+        )}
+      />
+      <JsonLd data={webPageJsonLd(PATH, PAGE_LAST_UPDATED, locale)} />
 
       {/* Hero */}
       <section className="bg-paper pt-nav text-ink-800">

@@ -1,4 +1,5 @@
 {"v2_case_altaroad":{
+"meta": { "description": "Altaroad tracks waste flows on construction sites with computer vision on trucks, and cut model maintenance from half its data scientists' time to a tenth" },
 "bc":{"customers":"Customers"},
 "h1":"Altaroad cut model maintenance from half of its data scientists' time to a tenth",
 "lede":"Altaroad tracks material and waste flows on construction and industrial sites with computer vision on heavy goods vehicles. Its data scientists now spend their time on new models, not on keeping old ones alive",

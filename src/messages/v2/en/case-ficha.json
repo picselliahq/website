@@ -1,5 +1,6 @@
 {
   "v2_case_ficha": {
+    "meta": { "description": "Ficha puts computer vision in garbage trucks and bins to measure recycling quality. On Picsellia it labels waste images 3x faster and halved its iteration cycle" },
     "bc": { "customers": "Customers", "current": "Ficha" },
     "hero": {
       "title": "Ficha labels waste images 3x faster and cut its iteration cycles in half",

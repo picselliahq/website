@@ -11,13 +11,13 @@ const PAGE = "defense";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "industry.defense.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_defense.meta" });
   const canonical = localizedUrl("/industry/defense", locale);
   return {
     title: t("title"),
     description: t("description"),
     alternates: { canonical, languages: localizedAlternates("/industry/defense") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("title"), description: t("description"), url: canonical },
   };
 }
 

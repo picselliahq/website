@@ -1,5 +1,5 @@
 {"v2_security":{
-"meta":{"title":"Security and compliance | Picsellia","description":"What we certify, how data is protected, who can see what, and where Picsellia runs. Everything on this page is in the documentation we send before a pilot"},
+"meta":{"title":"Security and compliance","description":"What we certify, how data is protected, who can see what, and where Picsellia runs. Everything on this page is in the documentation we send before a pilot"},
 "breadcrumb":"Security",
 "hero":{"eyebrow":"Security and trust","title":"Picsellia security and compliance","lede":"What we certify, how data is protected, who can see what, and where Picsellia runs. Everything on this page is in the documentation we send before a pilot","cta":"Request the security pack",
 "facts":[{"title":"ISO 27001:2022","body":"Certified information security management"},{"title":"GDPR","body":"EU data protection rules applied"},{"title":"AES-256 · TLS 1.3","body":"Encryption at rest and in transit"},{"title":"EU region","body":"Or your cloud, or on-prem"}]},

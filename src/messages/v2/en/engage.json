@@ -1,5 +1,9 @@
 {
   "v2_engage": {
+    "meta": {
+      "title": "Enterprise - How a Picsellia Project Runs",
+      "description": "How a Picsellia project runs for enterprise teams: a fixed scope, your real data and success criteria written down before the project starts, then the run."
+    },
     "hero": {
       "eyebrow": "How we engage",
       "title": "How a Picsellia project runs",

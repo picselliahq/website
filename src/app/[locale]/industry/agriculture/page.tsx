@@ -9,7 +9,7 @@ const PAGE = "agriculture";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "industry.agriculture.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_agriculture.meta" });
   const canonical = localizedUrl("/industry/agriculture", locale);
   return {
     title: t("title"),
@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       languages: localizedAlternates("/industry/agriculture"),
     },
     openGraph: {
-      title: t("ogTitle"),
-      description: t("ogDescription"),
+      title: t("title"),
+      description: t("description"),
       url: canonical,
     },
   };

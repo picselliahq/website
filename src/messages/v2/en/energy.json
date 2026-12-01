@@ -1,5 +1,9 @@
 {
   "v2_energy": {
+    "meta": {
+      "title": "Energy - Infrastructure Inspection & Monitoring",
+      "description": "Computer vision for grid and asset inspection: turn helicopter, drone and fixed camera imagery into models that find defects across your network, every season."
+    },
     "hero": {
       "kicker": "Industries / Energy and utilities",
       "title": "Computer vision for grid and asset inspection",

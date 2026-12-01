@@ -1,5 +1,9 @@
 {
   "v2_compare_roboflow": {
+    "meta": {
+      "title": "Picsellia vs Roboflow (2026) - Best Enterprise CV Platform Comparison",
+      "description": "Picsellia vs Roboflow: Roboflow gets images to a deployed model fast. Picsellia is built for industrial teams running computer vision for years on their data."
+    },
     "hero": {
       "breadcrumb": "Compare / Picsellia vs Roboflow",
       "title": "A Roboflow alternative for models in production",

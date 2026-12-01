@@ -1,28 +1,31 @@
 import Image from "next/image";
 import { Breadcrumb, ButtonLink, CtaBand, Logo, Section, SmartLink, ArrowIcon } from "@/components/v2";
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, caseStudyJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'useCases.pellencst.metadata' });
+  const tv = await getTranslations({ locale, namespace: "v2_case_pellenc_st.meta" });
   const canonical = localizedUrl("/use-cases/pellencst", locale);
   return {
     title: t('title'),
-    description: t('description'),
+    description: tv("description"),
     alternates: {
       canonical,
       languages: localizedAlternates("/use-cases/pellencst"),
     },
     openGraph: {
       title: t('ogTitle'),
-      description: t('ogDescription'),
+      description: tv("description"),
       url: canonical,
     },
   };
 }
 
+const PATH = "/use-cases/pellencst";
+const PAGE_LAST_UPDATED = "2026-12-01";
 const PAGE = "case-pellenc-st";
 const ROWS = ["time", "annotation", "acquisition", "deployment"] as const;
 const MODULES = [
@@ -40,6 +43,20 @@ export default async function PellencSTCaseStudyPage({ params }: { params: Promi
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: 'Customer Stories', url: '/use-cases' }, { name: 'PellencST', url: '/use-cases/pellencst' }], locale)} />
+      <JsonLd
+        data={caseStudyJsonLd(
+          {
+            url: PATH,
+            headline: t("h1"),
+            description: t("meta.description"),
+            customer: "Pellenc ST",
+            image: "/v2/img/cs_band.webp",
+            dateModified: PAGE_LAST_UPDATED,
+          },
+          locale,
+        )}
+      />
+      <JsonLd data={webPageJsonLd(PATH, PAGE_LAST_UPDATED, locale)} />
 
       <section className="bg-paper pt-nav text-ink-800">
         <div className="mx-auto flex max-w-site flex-col gap-10 px-5 pb-20 pt-16 md:px-10 md:pb-28 md:pt-[88px]">

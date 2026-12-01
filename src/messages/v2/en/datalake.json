@@ -1,5 +1,9 @@
 {
   "v2_datalake": {
+    "meta": {
+      "title": "Data Lake for Computer Vision Images and Video",
+      "description": "Picsellia data lake: index images and video in your bucket or an EU region, search by metadata, tags, similarity or words, and turn a selection into a dataset."
+    },
     "hero": {
       "bcPlatform": "Platform",
       "bcEngine": "Data Engine",

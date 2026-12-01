@@ -1,5 +1,9 @@
 {
   "v2_compare_labelbox": {
+    "meta": {
+      "title": "Picsellia vs Labelbox (2026) - Full Platform vs Annotation Tool Comparison",
+      "description": "Picsellia vs Labelbox: Labelbox labels many data types. Picsellia focuses on computer vision and covers training, deployment and monitoring after the labels."
+    },
     "hero": {
       "breadcrumb": "Compare / Picsellia vs Labelbox",
       "title": "A Labelbox alternative for computer vision in production",

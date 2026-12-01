@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import {
   ArrowIcon,
@@ -60,6 +60,7 @@ export default async function CustomersPage({ params }: { params: Promise<{ loca
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Customer Stories", url: "/use-cases" }], locale)} />
+      <JsonLd data={webPageJsonLd("/use-cases", "2026-12-01", locale)} />
 
       <section className="bg-ink-900 pt-nav text-white">
         <div className="mx-auto flex max-w-site flex-col gap-14 px-5 pb-20 pt-12 md:px-10 md:pb-28 md:pt-[72px]">

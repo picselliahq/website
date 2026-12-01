@@ -1,5 +1,6 @@
 {
   "v2_case_sgs": {
+    "meta": { "description": "SGS automates visual analysis in its laboratories with computer vision, and went from 3 days to 1 day per model iteration by running every model on Picsellia" },
     "bc": { "customers": "Customers", "current": "SGS" },
     "hero": {
       "title": "SGS went from 3 days to 1 day per model iteration",

@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { ButtonLink, Container, CtaBand, Eyebrow, FaqSection, Section, cx } from "@/components/v2";
 import DeployDiagram from "@/components/v2/pages/security/DeployDiagram";
@@ -35,6 +35,7 @@ export default async function SecurityPage({ params }: { params: Promise<{ local
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: t("breadcrumb"), url: "/security" }], locale)} />
+      <JsonLd data={webPageJsonLd("/security", "2026-12-01", locale)} />
 
       <section className="bg-paper-100 pt-nav text-ink-800">
         <Container className="pb-16 pt-12 md:pb-20 md:pt-20">

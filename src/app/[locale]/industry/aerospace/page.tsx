@@ -9,13 +9,13 @@ const PAGE = "aerospace";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "industry.aerospace.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_aerospace.meta" });
   const canonical = localizedUrl("/industry/aerospace", locale);
   return {
     title: t("title"),
     description: t("description"),
     alternates: { canonical, languages: localizedAlternates("/industry/aerospace") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("title"), description: t("description"), url: canonical },
   };
 }
 

@@ -11,13 +11,13 @@ const PAGE = "engage";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "enterprise.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_engage.meta" });
   const canonical = localizedUrl("/enterprise", locale);
   return {
     title: t("title"),
     description: t("description"),
     alternates: { canonical, languages: localizedAlternates("/enterprise") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("title"), description: t("description"), url: canonical },
   };
 }
 

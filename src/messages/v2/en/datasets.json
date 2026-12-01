@@ -1,5 +1,9 @@
 {
   "v2_datasets": {
+    "meta": {
+      "title": "Dataset Management - Version & Organize Data",
+      "description": "Dataset versioning for computer vision: freeze the images and labels a model learned from, fork to test an idea, lock what went to production, go back anytime."
+    },
     "bc": { "platform": "Platform", "dataEngine": "Data Engine", "current": "Dataset management" },
     "hero": {
       "title": "Dataset versioning for computer vision",

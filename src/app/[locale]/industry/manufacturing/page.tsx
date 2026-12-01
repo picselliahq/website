@@ -47,13 +47,13 @@ const PROOF_LOGOS: { name: LogoName; width: number }[] = [
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "industry.manufacturing.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_manufacturing.meta" });
   const canonical = localizedUrl("/industry/manufacturing", locale);
   return {
     title: t("title"),
     description: t("description"),
     alternates: { canonical, languages: localizedAlternates("/industry/manufacturing") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("title"), description: t("description"), url: canonical },
   };
 }
 

@@ -2,7 +2,7 @@
   "v2_reliability": {
     "meta": {
       "title": "Reliability Engine",
-      "description": "Every prediction is logged and scored. Drift, outliers and latency show on one dashboard per deployment"
+      "description": "Picsellia Reliability Engine logs and scores every prediction your computer vision models make. Drift, outliers and latency show on one dashboard per deployment."
     },
     "hero": {
       "breadcrumbPlatform": "Platform",

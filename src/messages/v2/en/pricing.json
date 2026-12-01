@@ -1,5 +1,14 @@
 {
   "v2_pricing": {
+    "meta": {
+      "title": "Pricing - How Picsellia Is Priced",
+      "description": "How Picsellia is priced: a quote based on the modules and data volume you run, users priced by role, and where it runs, in SaaS, your cloud or on-prem.",
+      "modules": [
+        {"name": "Data Engine", "description": "The foundation module: store, search, label and version the images and videos in your data lake"},
+        {"name": "AI Factory", "description": "Train and evaluate models on versioned datasets"},
+        {"name": "Reliability Engine", "description": "Deploy and monitor models in production"}
+      ]
+    },
     "breadcrumb": "Pricing",
     "hero": {
       "eyebrow": "Pricing",

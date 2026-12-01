@@ -1,5 +1,9 @@
 {
   "v2_agriculture": {
+    "meta": {
+      "title": "Agriculture - Precision Farming & Crop Analysis",
+      "description": "Computer vision for fields, orchards and vineyards: drone and satellite imagery with GPS metadata intact, labeled by your agronomists, turned into crop models."
+    },
     "hero": {
       "breadcrumb": "Industries / Agriculture",
       "title": "Computer vision for fields, orchards and vineyards",

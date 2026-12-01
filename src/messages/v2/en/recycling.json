@@ -1,5 +1,9 @@
 {
   "v2_recycling": {
+    "meta": {
+      "title": "Waste Management - Sorting & Recycling Automation",
+      "description": "Computer vision for recycling and sorting, for sorting machine builders and recycling site operators. Train models on your own materials and keep them accurate."
+    },
     "hero": {
       "crumb": "Industries / Waste and recycling",
       "title": "Computer vision for recycling and sorting",

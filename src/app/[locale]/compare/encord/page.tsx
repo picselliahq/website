@@ -10,13 +10,13 @@ const PAGE = "compare-encord";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "compare.encord.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_compare_encord.meta" });
   const canonical = localizedUrl("/compare/encord", locale);
   return {
     title: t("title"),
     description: t("description"),
     alternates: { canonical, languages: localizedAlternates("/compare/encord") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("title"), description: t("description"), url: canonical },
   };
 }
 

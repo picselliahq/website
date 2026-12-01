@@ -27,7 +27,7 @@ const LOGO_ROW: { name: LogoName; width: number }[] = [
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "industry.wasteManagement.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_recycling.meta" });
   const canonical = localizedUrl("/industry/waste-management", locale);
   return {
     title: t("title"),
@@ -37,8 +37,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       languages: localizedAlternates("/industry/waste-management"),
     },
     openGraph: {
-      title: t("ogTitle"),
-      description: t("ogDescription"),
+      title: t("title"),
+      description: t("description"),
       url: canonical,
     },
   };

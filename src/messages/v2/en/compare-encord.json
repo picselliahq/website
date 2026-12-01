@@ -1,5 +1,9 @@
 {
   "v2_compare_encord": {
+    "meta": {
+      "title": "Picsellia vs Encord (2026) - End-to-End CVOps vs Data-Centric Annotation",
+      "description": "Picsellia vs Encord: both cover annotation, curation and model evaluation. Picsellia adds training, deployment and monitoring in one platform built in Europe."
+    },
     "hero": {
       "crumb": "Compare / Picsellia vs Encord",
       "title": "An Encord alternative that also trains, deploys and monitors",

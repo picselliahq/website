@@ -1,7 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Image from "next/image";
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, aboutOrganizationJsonLd, founderPersonJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { ButtonLink, Container, Eyebrow, Section } from "@/components/v2";
 
@@ -28,10 +28,21 @@ export default async function AboutUsPage({ params }: { params: Promise<{ locale
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("v2_company");
+  const founders = FOUNDERS.map((f) => ({
+    id: f.key,
+    name: t(`hero.founders.${f.key}.name`),
+    jobTitle: t(`hero.founders.${f.key}.role`),
+    image: f.src,
+  }));
 
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: t("breadcrumb"), url: "/about-us" }], locale)} />
+      <JsonLd data={webPageJsonLd("/about-us", "2026-12-01", locale)} />
+      <JsonLd data={aboutOrganizationJsonLd({ foundingDate: t("timeline.items.y2020.year"), founders }, locale)} />
+      {founders.map((f) => (
+        <JsonLd key={f.id} data={founderPersonJsonLd(f, locale)} />
+      ))}
 
       <section className="bg-ink-900 pt-nav text-white">
         <Container className="flex flex-col gap-14 pb-24 pt-14 md:pb-[136px] md:pt-[88px] lg:flex-row lg:items-end lg:gap-24">

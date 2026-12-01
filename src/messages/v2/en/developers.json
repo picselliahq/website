@@ -2,7 +2,7 @@
   "v2_developers": {
     "metadata": {
       "title": "Developer Hub",
-      "description": "Python SDK, REST API, storage connectors and webhooks. Everything in the app is available from code"
+      "description": "Picsellia for developers: Python SDK, REST API, storage connectors and webhooks. Everything you can do in the app is available from code, with guides to start."
     },
     "breadcrumb": "Developers",
     "hero": {

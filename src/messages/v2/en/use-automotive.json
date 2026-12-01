@@ -1,5 +1,5 @@
 {"v2_use_automotive":{
-"meta":{"title":"Video analytics for automotive assembly lines | Picsellia Use","description":"Assembly cells, robot zones and buffers, watched through the cameras already on your line. Picsellia Use flags the slowdown, the missing part and the body waiting too long, each with its clip"},
+"meta":{"title":"Video analytics for automotive assembly lines","description":"Picsellia Use watches assembly cells, robot zones and buffers through your existing cameras, and flags slowdowns, missing parts and bodies waiting too long."},
 "bc":{"use":"Picsellia Use","current":"Automotive"},
 "badge":"Picsellia Use",
 "hero":{"title":"Video analytics for automotive assembly lines","lede":"Assembly cells, robot zones and buffers, watched through the cameras already on your line. Picsellia Use flags the slowdown, the missing part and the body waiting too long, each with its clip","how":"See how Picsellia Use works","zone":"Cell 3 · body in station","live":"Cam 07 · Live","cycle":"Cycle 71 s, baseline 62 s","warn":"Warning","alert":"Cell 3: cycle 14% above baseline for 20 min","clip":"Clip from 10 s before to 10 s after"},
