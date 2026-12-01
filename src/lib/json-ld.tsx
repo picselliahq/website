@@ -50,7 +50,7 @@ export function articleJsonLd(post: BlogPost, slug: string, locale?: string) {
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${BASE_URL}/post/${slug}`,
+      "@id": `${BASE_URL}/blog/${slug}`,
     },
     inLanguage: toInLanguage(locale),
   };

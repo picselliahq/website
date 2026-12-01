@@ -1,0 +1,48 @@
+{
+  "v2_case_sgs": {
+    "bc": { "customers": "Customers", "current": "SGS" },
+    "hero": {
+      "title": "SGS went from 3 days to 1 day per model iteration",
+      "lede": "SGS is a global leader in testing, inspection and certification company. Its computer vision team automates visual analysis in its laboratories, and now runs every model on one platform",
+      "chartLabel": "One model iteration, from data preparation to evaluation",
+      "before": "Before",
+      "after": "With Picsellia",
+      "day1": "Day 1",
+      "day2": "Day 2",
+      "day3": "Day 3",
+      "industryLabel": "Industry",
+      "industry": "Testing, inspection and certification",
+      "usesLabel": "Uses",
+      "uses": "Data lake, labeling, experiment tracking, deployment",
+      "bandAlt": "A laboratory bench with samples and pipettes"
+    },
+    "story": {
+      "challengeTitle": "The challenge",
+      "challenge1": "The team switched between separate tools for data, annotation, training and deployment, and lost time at every handover",
+      "challenge2": "Without dataset versions, nobody could say which data trained which model. Four engineers ran more than ten projects with no shared place for datasets, models or results",
+      "changedTitle": "What changed",
+      "changed1": "Datasets, annotations and metadata now live in one place with full version history, and every training run is logged with its parameters and metrics",
+      "changed2": "A model iteration takes one day instead of three, and every model can be traced back to its exact data, which matters for certification work"
+    },
+    "how": {
+      "title": "How SGS works in Picsellia",
+      "s1": { "title": "Data lake", "body": "Images and annotations with full version history" },
+      "s2": { "title": "Labeling", "body": "Annotation with review and quality checks" },
+      "s3": { "title": "Experiments", "body": "Metrics, parameters and artifacts logged automatically" },
+      "s4": { "title": "Deployment", "body": "Models shipped with their lineage" }
+    },
+    "quote": {
+      "text": "\"Picsellia unified our entire workflow. What used to take us 3 days now takes 1. We can finally focus on solving computer vision problems instead of wrestling with our toolchain.\"",
+      "author": "Tristan Cotte, Computer Vision Engineer, SGS"
+    },
+    "use": {
+      "title": "What they use",
+      "see": "See the module",
+      "m1": { "title": "Data Engine", "body": "Data lake, versions and labeling" },
+      "m2": { "title": "AI Factory", "body": "Experiment tracking" },
+      "m3": { "title": "Reliability Engine", "body": "Deployment with lineage" }
+    },
+    "more": { "title": "More customer stories", "read": "Read the story" },
+    "cta": { "title": "Cut the time per model iteration" }
+  }
+}

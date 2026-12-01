@@ -1,0 +1,186 @@
+{
+  "v2_pricing": {
+    "breadcrumb": "Pricing",
+    "hero": {
+      "eyebrow": "Pricing",
+      "title": "How Picsellia is priced",
+      "lede": "A quote depends on what you run, who uses it and where it runs. One call is enough",
+      "factors": [
+        {
+          "label": "What you run",
+          "value": "Modules and data volume"
+        },
+        {
+          "label": "Who uses it",
+          "value": "Users, priced by role"
+        },
+        {
+          "label": "Where it runs",
+          "value": "SaaS, your cloud or on-prem"
+        }
+      ],
+      "cta": "Get a quote",
+      "note": "Annual or multi-year · European company"
+    },
+    "quote": {
+      "title": "What a quote is made of",
+      "modules": {
+        "title": "Modules",
+        "body": "Data Engine is the foundation. Add AI Factory to train and evaluate, and Reliability Engine to deploy and monitor"
+      },
+      "users": {
+        "title": "Users by role",
+        "body": "Data engineers, data scientists, observability teams and annotators each get the access they need, priced by role"
+      },
+      "volume": {
+        "title": "Data volume",
+        "body": "You pay for the images and videos stored in your data lake. The more it grows, the lower the price per unit"
+      },
+      "resultLabel": "Result",
+      "result": "Your quote",
+      "countKicker": "How data is counted",
+      "countTitle": "An image is counted once, wherever it lives",
+      "countBody": "Use it in ten datasets, it still counts once. Videos and multispectral files have their own ratio, written in your quote",
+      "frame": "frame_00184",
+      "datasets": [
+        "dataset · inspection v3",
+        "dataset · training v4",
+        "dataset · audit 2026"
+      ],
+      "countedOnce": "Counted once"
+    },
+    "deploy": {
+      "title": "Pricing by deployment",
+      "saas": {
+        "tag": "Multi-tenant · EU region",
+        "title": "SaaS",
+        "body": "Hosted in an EU region. Modules, users and data volume, billed annually",
+        "region": "EU region",
+        "picsellia": "Picsellia",
+        "data": "your data",
+        "browser": "Your team works in the browser"
+      },
+      "dedicated": {
+        "tag": "Single-tenant",
+        "title": "Dedicated: your cloud or on-prem",
+        "body": "A deployment licence that includes a set of users and a data volume, with more of each as you grow",
+        "site": "Your plant or data center",
+        "picsellia": "Picsellia",
+        "storage": "storage",
+        "gpus": "GPUs",
+        "data": "your data"
+      }
+    },
+    "use": {
+      "title": "How Picsellia Use is bought",
+      "steps": [
+        {
+          "kicker": "01 · Start",
+          "title": "A diagnostic or a workshop",
+          "body": "On your own footage, with a fixed scope"
+        },
+        {
+          "kicker": "02 · Pilot",
+          "title": "Your first model, on one line",
+          "body": "For up to six weeks, with success criteria written before it starts"
+        },
+        {
+          "kicker": "03 · Run",
+          "title": "An annual subscription",
+          "body": "Based on the scope you monitor and the level of service you need. New objects are added when you need them"
+        }
+      ],
+      "diagramLabel": "Six production lines: the first two are watched during the start, two more are added when you expand, the last two later",
+      "line": "line {n}",
+      "legend": {
+        "start": "Start: one line",
+        "expand": "Expand line by line",
+        "later": "Later"
+      }
+    },
+    "pilot": {
+      "title": "You know the price of production before the pilot starts",
+      "lede": "Every pilot comes with written success criteria and the price of the run. Criteria met, production starts at that price",
+      "card": "Pilot agreement",
+      "signed": "Signed before kick-off",
+      "rows": [
+        {
+          "label": "Success criteria",
+          "value": "Written before kick-off"
+        },
+        {
+          "label": "Price of the run",
+          "value": "Written before kick-off"
+        },
+        {
+          "label": "Criteria met",
+          "value": "Production at that price"
+        }
+      ]
+    },
+    "procurement": {
+      "title": "Buying through your procurement process",
+      "items": [
+        "Annual or multi-year agreements",
+        "Available through your approved purchasing partners",
+        "European company, ISO 27001:2022 certified",
+        "Security documentation ready for your review"
+      ]
+    },
+    "faq": {
+      "title": "Pricing questions",
+      "items": [
+        {
+          "question": "Why is there no public price list?",
+          "answer": "Data volume, team size and hosting change the price from one customer to the next. A quote takes one call"
+        },
+        {
+          "question": "How is data counted?",
+          "answer": "Images and videos stored in your data lake. Each file counts once, even when it's used in several datasets"
+        },
+        {
+          "question": "Can we start small?",
+          "answer": "Yes. Most customers start with one team and one use case, then grow"
+        },
+        {
+          "question": "Does on-prem cost more?",
+          "answer": "On-prem is priced as a deployment licence rather than a subscription per module. Your quote can show both if you want to compare"
+        },
+        {
+          "question": "Can we buy through our procurement channel?",
+          "answer": "Yes, through approved purchasing partners"
+        },
+        {
+          "question": "What drives the price of Picsellia Use?",
+          "answer": "The scope you monitor and the level of service you need"
+        }
+      ]
+    },
+    "form": {
+      "title": "Get your quote in one call",
+      "lede": "Annual or multi-year · SaaS, your cloud or on-prem",
+      "email": "Work email",
+      "company": "Company",
+      "product": "Product",
+      "productOptions": [
+        "Picsellia Platform",
+        "Picsellia Use",
+        "Both"
+      ],
+      "hosting": "Hosting",
+      "hostingOptions": [
+        "SaaS in an EU region",
+        "Your cloud",
+        "On-prem"
+      ],
+      "volume": "Images and videos today",
+      "volumeOptions": [
+        "Under 1 million",
+        "1 to 10 million",
+        "Over 10 million",
+        "Not sure yet"
+      ],
+      "submit": "Get a quote"
+    }
+  }
+}

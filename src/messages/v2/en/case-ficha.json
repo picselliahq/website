@@ -1,0 +1,49 @@
+{
+  "v2_case_ficha": {
+    "bc": { "customers": "Customers", "current": "Ficha" },
+    "hero": {
+      "title": "Ficha labels waste images 3x faster and cut its iteration cycles in half",
+      "lede": "Ficha puts computer vision in garbage trucks and collection bins to give cities and housing associations data on recycling quality. Its team moved from scattered scripts to one structured workflow",
+      "chartLabel": "Annotation speed",
+      "before": "Before",
+      "beforeValue": "1x",
+      "after": "With Picsellia",
+      "afterValue": "3x faster",
+      "industryLabel": "Industry",
+      "industry": "Waste management",
+      "usesLabel": "Uses",
+      "uses": "Data lake, annotation campaigns, experiments, monitoring"
+    },
+    "band": { "alt": "Mixed waste in a collection area" },
+    "challenge": {
+      "title": "The challenge",
+      "p1": "Ficha was growing fast and had more data than ever, yet its models improved slowly",
+      "p2": "Scripts and manual transfers slowed the team down, annotations were hard to track, and predictions could not be traced back to their images"
+    },
+    "changed": {
+      "title": "What changed",
+      "p1": "Images from trucks and bins now land in one searchable data lake. Annotation runs as campaigns with progress tracking and quality control",
+      "p2": "Every experiment is tracked from data to metrics, so any prediction leads back to its source images and labels"
+    },
+    "how": {
+      "title": "How Ficha works in Picsellia",
+      "s1": { "title": "Centralize", "body": "Images from trucks and bins in one lake" },
+      "s2": { "title": "Label in campaigns", "body": "Progress and quality tracked for every campaign" },
+      "s3": { "title": "Experiment", "body": "Every run traced from data to metrics" },
+      "s4": { "title": "Monitor", "body": "Model performance followed on live waste streams" }
+    },
+    "quote": {
+      "text": "\"We suddenly had access to a lot of data, but our models were improving quite slowly. Without a strong process, we couldn't fully benefit from it. Picsellia gave us the structure we needed to iterate faster and keep innovating.\"",
+      "author": "Ficha data science team"
+    },
+    "uses": {
+      "title": "What they use",
+      "cta": "See the module",
+      "m1": { "title": "Data Engine", "body": "Data lake, labeling and campaigns" },
+      "m2": { "title": "AI Factory", "body": "Experiment tracking" },
+      "m3": { "title": "Reliability Engine", "body": "Monitoring in production" }
+    },
+    "more": { "title": "More customer stories", "cta": "Read the story" },
+    "cta": { "title": "Turn more data into better models", "button": "Talk to an engineer" }
+  }
+}

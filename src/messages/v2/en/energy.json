@@ -1,0 +1,71 @@
+{
+  "v2_energy": {
+    "hero": {
+      "kicker": "Industries / Energy and utilities",
+      "title": "Computer vision for grid and asset inspection",
+      "lede": "Helicopters, drones and fixed cameras bring back terabytes of images. Turn them into models that find defects across your network, and keep them accurate season after season",
+      "platform": "See Picsellia Platform",
+      "svgLabel": "A transmission tower and power lines, with an insulator, a damper and a bird nest flagged by the model",
+      "insulator": "insulator",
+      "damper": "damper",
+      "nest": "bird nest"
+    },
+    "assets": {
+      "title": "The assets your teams inspect",
+      "lede": "Picsellia has no generic grid model. Your experts define what a defect is for each asset class, and the models learn from their labels",
+      "img": { "pylons": "Transmission towers", "blade": "Wind turbine blade", "panels": "Solar panels", "pylon": "Tower and vegetation", "solarwind": "Solar farm and wind turbines" },
+      "items": {
+        "lines": { "title": "Power lines", "text": "Broken insulators, damaged conductors, missing dampers, nests on towers" },
+        "vegetation": { "title": "Vegetation", "text": "Trees and growth getting too close to lines, before they become an outage or a fire risk" },
+        "substations": { "title": "Substations", "text": "Equipment state, oil leaks, open doors and objects left in fenced zones" },
+        "wind": { "title": "Wind turbines", "text": "Leading edge erosion, cracks and lightning damage on blades" },
+        "solar": { "title": "Solar farms", "text": "Broken, soiled or missing panels across thousands of rows" },
+        "dams": { "title": "Dams and civil works", "text": "Cracks, spalling and water seepage on concrete" }
+      }
+    },
+    "loop": {
+      "title": "One loop for every inspection campaign",
+      "lede": "Each campaign makes the next model better. Picsellia keeps the images, the labels and the models connected so nothing is redone by hand",
+      "more": "Learn more",
+      "badge": "Picsellia Platform",
+      "steps": {
+        "s1": { "title": "Capture", "text": "Helicopter, drone and fixed camera images, from every campaign" },
+        "s2": { "title": "Ingest and version", "text": "Every campaign lands in your data lake, searchable by asset, date and location" },
+        "s3": { "title": "Label with your experts", "text": "AI-assisted labeling, one ontology for all asset classes and all contractors" },
+        "s4": { "title": "Train and compare", "text": "Experiments tracked, every model version tied to the dataset version it learned from" },
+        "s5": { "title": "Review and retrain", "text": "Predictions reviewed by your inspectors feed the next training round" }
+      }
+    },
+    "results": {
+      "title": "Customer results in energy",
+      "grid": { "label": "Power grid inspection by helicopter", "metric": "10 TB of new imagery every week, ingested and versioned", "text": "More than ten asset classes, labeled and tracked in one platform" },
+      "wind": { "label": "Wind turbine inspection by drone", "metric": "Human-level accuracy in 4 months", "text": "Built on 30 TB of drone imagery" }
+    },
+    "trust": {
+      "title": "Built for operators of critical infrastructure",
+      "items": {
+        "hosting": { "title": "Hosting in an EU region", "text": "Or on your own infrastructure. We are a European company" },
+        "iso": { "title": "ISO 27001:2022", "text": "Certified, with our security documentation available on request" },
+        "own": { "title": "Your models stay yours", "text": "The data, the labels and the trained models belong to you" },
+        "trace": { "title": "Every model traceable", "text": "Each version is tied to its dataset, its experiment and its review history" }
+      },
+      "teams": "Energy teams on Picsellia",
+      "security": "Security and compliance"
+    },
+    "faq": {
+      "title": "Energy and utilities questions",
+      "items": [
+        { "question": "How is computer vision used for power line inspection?", "answer": "Images from helicopters, drones or fixed cameras are run through models that flag defects on towers, insulators, conductors and the vegetation around them. Inspectors review what the model flags instead of every image, and their reviews train the next model" },
+        { "question": "Can we mix drone, helicopter and fixed camera images?", "answer": "Yes. All of them land in the same data lake with their metadata, so you can build datasets by asset, source, campaign or location" },
+        { "question": "How do you handle terabytes of inspection imagery?", "answer": "Picsellia stores the images in your data lake and versions every dataset. You search them by metadata, embeddings and labels" },
+        { "question": "Can it detect defects on wind turbine blades?", "answer": "Yes, once trained on your own blade images. Your experts label erosion, cracks and lightning damage the way your maintenance teams name them" },
+        { "question": "Where is our data hosted?", "answer": "In an EU region, or on your own infrastructure on request. Picsellia is a European company, certified ISO 27001:2022" },
+        { "question": "Do we own the models we train?", "answer": "Yes. The data, the labels and the trained models belong to you" }
+      ]
+    },
+    "cta": {
+      "title": "Bring one asset class and one campaign",
+      "lede": "We look at your images with your inspection team and write the success criteria of a pilot before it starts"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "v2_company": {
+    "meta": {
+      "title": "About Picsellia | Computer vision infrastructure, built in Toulouse",
+      "description": "Picsellia was founded in 2020 by Thibaut Lucas and Pierre-Nicolas Tiffreau. The company builds computer vision infrastructure for industrial teams, and runs it with them in production"
+    },
+    "breadcrumb": "About Us",
+    "hero": {
+      "eyebrow": "Company",
+      "title": "Computer vision infrastructure, built in Toulouse since 2020",
+      "lede": "Picsellia was founded in 2020 by Thibaut Lucas and Pierre-Nicolas Tiffreau. The company builds computer vision infrastructure for industrial teams, and runs it with them in production",
+      "founders": {
+        "thibaut": { "name": "Thibaut Lucas", "role": "CEO and co-founder", "alt": "Portrait of Thibaut Lucas" },
+        "pn": { "name": "Pierre-Nicolas Tiffreau", "role": "CTO and co-founder", "alt": "Portrait of Pierre-Nicolas Tiffreau" }
+      }
+    },
+    "timeline": {
+      "title": "From a lab tool to industrial infrastructure",
+      "items": {
+        "y2020": { "year": "2020", "text": "Founded in Toulouse" },
+        "y2023": { "year": "2023", "text": "ISO/IEC 27001:2022 certification" },
+        "y2026": { "year": "2026", "text": "Data Engine, AI Factory and Reliability Engine on one data model, and Picsellia Use on site" }
+      }
+    },
+    "rules": {
+      "title": "Three company rules",
+      "items": {
+        "europe": { "title": "We stay in Europe", "text": "A European company, with hosting in an EU region and on-prem when the data cannot leave" },
+        "face": { "title": "We never build face recognition", "text": "No biometric features, no operator identification, in any product" },
+        "models": { "title": "Your models are yours", "text": "The data, the labels and the models trained on them belong to the customer" }
+      }
+    },
+    "careers": {
+      "title": "Work on computer vision that runs in plants, grids and fields",
+      "lede": "A small team of engineers in Toulouse. No open role is listed today, and we read every message",
+      "write": "Write to us",
+      "docs": "Read the docs"
+    }
+  }
+}

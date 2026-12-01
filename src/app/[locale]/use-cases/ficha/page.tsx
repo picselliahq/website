@@ -1,257 +1,249 @@
-import CaseStudyTemplate, { CaseStudyData } from '@/components/use-cases/CaseStudyTemplate';
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import Image from "next/image";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
+import {
+  ArrowIcon,
+  Breadcrumb,
+  ButtonLink,
+  Container,
+  CtaBand,
+  Logo,
+  Section,
+  SmartLink,
+  type LogoName,
+} from "@/components/v2";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'useCases.ficha.metadata' });
+  const t = await getTranslations({ locale, namespace: "useCases.ficha.metadata" });
   const canonical = localizedUrl("/use-cases/ficha", locale);
   return {
-    title: t('title'),
-    description: t('description'),
+    title: t("title"),
+    description: t("description"),
     alternates: {
       canonical,
       languages: localizedAlternates("/use-cases/ficha"),
     },
     openGraph: {
-      title: t('ogTitle'),
-      description: t('ogDescription'),
+      title: t("ogTitle"),
+      description: t("ogDescription"),
       url: canonical,
     },
   };
 }
 
-const fichaData: CaseStudyData = {
-  company: {
-    name: 'Ficha',
-    logo: '/images/customers/ficha.png',
-    industry: 'Waste Management',
-    description: 'Ficha is an AI-powered waste management company using computer vision in garbage trucks and collection bins to provide cities and housing associations with recycling quality data and insights. Their technology helps municipalities improve recycling rates and reduce contamination.',
-    website: 'https://www.ficha.co',
-  },
+const PAGE = "case-ficha";
 
-  headline: 'How Ficha Accelerated Iteration and Innovation in WasteTech',
-  subheadline: 'From fragmented scripts to structured MLOps: Ficha transformed their workflow to iterate 3x faster on waste classification models.',
+const STEPS = [
+  { key: "s1", img: "/v2/img/p_umap.webp" },
+  { key: "s2", img: "/v2/img/p_studio.webp" },
+  { key: "s3", img: "/v2/img/p_metrics.webp" },
+  { key: "s4", img: "/v2/img/p_ks.webp" },
+] as const;
 
-  metrics: [
-    {
-      value: '3x',
-      label: 'Faster Annotation',
-      description: 'Speed improvement',
-    },
-    {
-      value: '20%',
-      label: 'Time Saved Weekly',
-      description: 'On tracking & management',
-    },
-    {
-      value: '50%',
-      label: 'Shorter Cycles',
-      description: 'Iteration time reduced',
-    },
-  ],
+const MODULES = [
+  { key: "m1", href: "/data-engine" },
+  { key: "m2", href: "/ai-factory" },
+  { key: "m3", href: "/reliability-engine" },
+] as const;
 
-  transformation: {
-    before: {
-      title: 'Before Picsellia',
-      items: [
-        'Script-based workflows with manual data transfers',
-        'Fragmented toolchain slowing down the team',
-        'Difficult annotation organization and tracking',
-        'Models improving slowly despite data growth',
-        'No structured process to use available data',
-      ],
-    },
-    after: {
-      title: 'After Picsellia',
-      items: [
-        'Centralized data visualization and querying',
-        'Structured annotation campaigns',
-        'Integrated experiment tracking with traceability',
-        'End-to-end visibility from predictions to source',
-        'Standardized processes ensuring data reliability',
-      ],
-    },
-  },
+const STORIES: { href: string; logo: LogoName; width: number }[] = [
+  { href: "/use-cases/pellencst", logo: "pellenc-st", width: 133 },
+  { href: "/use-cases/altaroad", logo: "altaroad", width: 133 },
+  { href: "/use-cases/sgs", logo: "sgs", width: 77 },
+];
 
-  challengeIntro: "Ficha was growing rapidly, but their fragmented toolchain couldn't keep up. Despite having access to more data, their models were improving slowly.",
-
-  challenges: [
-    {
-      title: 'Fragmented Toolchain',
-      description: 'Script-based workflows and manual data transfers created significant bottlenecks, preventing the team from moving fast despite rapid company growth.',
-    },
-    {
-      title: 'Annotation Chaos',
-      description: 'Organization and tracking of annotations was difficult, making it hard to maintain quality and consistency across the growing dataset.',
-    },
-    {
-      title: 'Slow Model Improvement',
-      description: 'Model performance improvements lagged despite increasing data availability. Without structured processes, data potential was untapped.',
-    },
-    {
-      title: 'No Traceability',
-      description: 'Connecting predictions back to source images and annotations was nearly impossible, making debugging and improvement difficult.',
-    },
-  ],
-
-  workflow: [
-    {
-      id: 'ingest',
-      title: 'Ingest Waste Images',
-      description: 'Centralize images from garbage trucks and bins into a searchable datalake',
-      feature: 'Datalake',
-      featureHref: '/datalake',
-      icon: 'data',
-    },
-    {
-      id: 'annotate',
-      title: 'Run Annotation Campaigns',
-      description: 'Structured campaigns with progress tracking and quality control',
-      feature: 'Annotation Campaigns',
-      featureHref: '/annotation-campaigns',
-      icon: 'label',
-    },
-    {
-      id: 'train',
-      title: 'Train & Track Experiments',
-      description: 'Run experiments with full traceability from data to metrics',
-      feature: 'Experiment Tracking',
-      featureHref: '/experiment-tracking',
-      icon: 'train',
-    },
-    {
-      id: 'monitor',
-      title: 'Monitor in Production',
-      description: 'Track model performance on live waste streams',
-      feature: 'Model Monitoring',
-      featureHref: '/model-monitoring',
-      icon: 'monitor',
-    },
-  ],
-
-  solutionIntro: "Picsellia gave Ficha the structure they needed to iterate faster and keep innovating in waste classification.",
-
-  solutions: [
-    {
-      title: 'Centralized Data Management',
-      description: 'All waste images centralized with powerful visualization and querying capabilities. No more scattered files or manual transfers.',
-      feature: 'Datalake',
-      featureHref: '/datalake',
-      metrics: { value: '100%', label: 'Data centralized' },
-    },
-    {
-      title: 'Structured Annotation Workflows',
-      description: 'Annotation campaigns with clear progress tracking, quality control, and team coordination. 3x improvement in annotation speed.',
-      feature: 'Annotation Campaigns',
-      featureHref: '/annotation-campaigns',
-      metrics: { value: '3x', label: 'Faster annotation' },
-    },
-    {
-      title: 'Full Experiment Traceability',
-      description: 'Every experiment tracked with complete lineage. Connect any prediction back to its source images and annotations.',
-      feature: 'Experiment Tracking',
-      featureHref: '/experiment-tracking',
-    },
-    {
-      title: 'End-to-End Visibility',
-      description: 'Unified platform replacing fragmented processes. Team can focus on innovation rather than maintenance.',
-      feature: 'AI Laboratory',
-      featureHref: '/ai-laboratory',
-      metrics: { value: '20%', label: 'Weekly time saved' },
-    },
-  ],
-
-  quote: {
-    text: "We suddenly had access to a lot of data, but our models were improving quite slowly. Without a strong process, we couldn't fully benefit from it. Picsellia gave us the structure we needed to iterate faster and keep innovating.",
-    author: 'Ficha Team',
-    role: 'Data Science',
-    company: 'Ficha',
-  },
-
-  resultsIntro: "With Picsellia, Ficha transformed their waste classification pipeline and accelerated their innovation cycle.",
-
-  results: [
-    {
-      title: '3x Faster Annotation',
-      description: 'Structured campaigns and better tooling dramatically improved annotation throughput.',
-    },
-    {
-      title: '20% Weekly Time Saved',
-      description: 'Reduced administrative overhead on tracking and management, freeing up time for innovation.',
-    },
-    {
-      title: 'Shorter Iteration Cycles',
-      description: 'Faster feedback loops between data collection, annotation, training, and deployment.',
-    },
-    {
-      title: 'Standardized Processes',
-      description: 'Reliable, trustworthy AI built on structured workflows and quality-controlled data.',
-    },
-  ],
-
-  featuresUsed: [
-    {
-      name: 'Datalake',
-      href: '/datalake',
-      icon: '/images/community/icons/datalake.svg',
-      description: 'Centralized image storage',
-    },
-    {
-      name: 'Annotation Campaigns',
-      href: '/annotation-campaigns',
-      icon: '/images/community/icons/annotation-campaigns.svg',
-      description: 'Structured labeling workflows',
-    },
-    {
-      name: 'Experiment Tracking',
-      href: '/experiment-tracking',
-      icon: '/images/community/icons/experiment-tracking.svg',
-      description: 'Full training traceability',
-    },
-    {
-      name: 'Model Monitoring',
-      href: '/model-monitoring',
-      icon: '/images/community/icons/model-monitoring.svg',
-      description: 'Production performance tracking',
-    },
-  ],
-
-  relatedCaseStudies: [
-    {
-      title: 'How PellencST Cut Time-to-Model by 90%',
-      company: 'PellencST',
-      industry: 'Waste Management',
-      href: '/use-cases/pellencst',
-      logo: '/images/customers/pellenc.svg',
-    },
-    {
-      title: 'How Altaroad Saved 50% Time in Production',
-      company: 'Altaroad',
-      industry: 'Construction',
-      href: '/use-cases/altaroad',
-      logo: '/images/customers/altaroad.png',
-    },
-    {
-      title: 'How SGS Slashed Development Time by 66%',
-      company: 'SGS',
-      industry: 'Testing & Certification',
-      href: '/use-cases/sgs',
-      logo: '/images/customers/sgs.svg',
-    },
-  ],
-
-  accentColor: 'var(--picsellia-green)',
-};
+const h2 = "text-[34px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[44px]";
+const body = "text-[17px] leading-[1.6] text-grey-600 md:text-lg";
 
 export default async function FichaCaseStudyPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "v2_case_ficha" });
+
   return (
     <>
-      <JsonLd data={breadcrumbJsonLd([{ name: 'Customer Stories', url: '/use-cases' }, { name: 'Ficha', url: '/use-cases/ficha' }], locale)} />
-      <CaseStudyTemplate data={fichaData} />
+      <JsonLd
+        data={breadcrumbJsonLd(
+          [
+            { name: "Customers", url: "/use-cases" },
+            { name: "Ficha", url: "/use-cases/ficha" },
+          ],
+          locale,
+        )}
+      />
+
+      {/* Hero */}
+      <section className="bg-paper pt-nav text-ink-800">
+        <Container className="grid items-end gap-12 pt-12 pb-16 md:pt-[72px] md:pb-24 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
+          <div className="flex flex-col gap-7">
+            <Breadcrumb items={[{ label: t("bc.customers"), href: "/use-cases" }, { label: t("bc.current") }]} />
+            <Logo name="ficha" width={120} />
+            <h1 className="text-[40px] font-semibold leading-[1.02] tracking-[-0.035em] lg:text-[clamp(40px,4.6vw,68px)]">
+              {t("hero.title")}
+            </h1>
+            <p className="text-[17px] leading-[1.6] text-grey-600 md:text-[19px]">{t("hero.lede")}</p>
+          </div>
+          <div className="flex flex-col gap-5">
+            <div className="flex flex-col gap-4 rounded-[10px] bg-paper-100 p-6 md:p-7">
+              <span className="text-sm text-grey-500">{t("hero.chartLabel")}</span>
+              <div className="grid grid-cols-[100px_1fr] items-center gap-x-4 gap-y-3.5 sm:grid-cols-[130px_1fr]">
+                <span className="text-[15px] text-grey-500">{t("hero.before")}</span>
+                <div className="flex h-11 items-center gap-3">
+                  <span className="h-full w-[24%] rounded bg-grey-300" />
+                  <span className="text-base font-semibold">{t("hero.beforeValue")}</span>
+                </div>
+                <span className="text-[15px] font-semibold">{t("hero.after")}</span>
+                <div className="flex h-11 items-center gap-3">
+                  <span className="h-full w-[60%] rounded bg-accent sm:w-[72%]" />
+                  <span className="whitespace-nowrap text-base font-semibold">{t("hero.afterValue")}</span>
+                </div>
+              </div>
+            </div>
+            <dl className="grid grid-cols-2 gap-4 border-t border-grey-300 pt-4">
+              <div className="flex flex-col gap-1">
+                <dt className="text-[13px] text-grey-500">{t("hero.industryLabel")}</dt>
+                <dd className="text-base font-medium">{t("hero.industry")}</dd>
+              </div>
+              <div className="flex flex-col gap-1">
+                <dt className="text-[13px] text-grey-500">{t("hero.usesLabel")}</dt>
+                <dd className="text-base font-medium">{t("hero.uses")}</dd>
+              </div>
+            </dl>
+          </div>
+        </Container>
+      </section>
+
+      {/* Image band */}
+      <section className="bg-ink-900">
+        <div className="relative aspect-[16/9] w-full md:aspect-[21/7]">
+          <Image
+            src="/v2/img/r_tip.webp"
+            alt={t("band.alt")}
+            fill
+            sizes="100vw"
+            className="object-cover grayscale contrast-[1.05]"
+          />
+        </div>
+      </section>
+
+      {/* Challenge / what changed */}
+      <section className="bg-paper text-ink-800">
+        <Container className="grid items-start gap-14 py-20 md:grid-cols-2 md:gap-[72px] md:py-32">
+          <div className="flex flex-col gap-[22px]">
+            <h2 className={h2}>{t("challenge.title")}</h2>
+            <p className={body}>{t("challenge.p1")}</p>
+            <p className={body}>{t("challenge.p2")}</p>
+          </div>
+          <div className="flex flex-col gap-[22px]">
+            <h2 className={h2}>{t("changed.title")}</h2>
+            <p className={body}>{t("changed.p1")}</p>
+            <p className={body}>{t("changed.p2")}</p>
+            <div className="relative mt-3 aspect-video w-full overflow-hidden rounded-md">
+              <Image
+                src="/v2/img/cs_bottles.webp"
+                alt=""
+                fill
+                sizes="(min-width:768px) 600px, 100vw"
+                className="object-cover grayscale contrast-[1.05]"
+              />
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* How Ficha works */}
+      <Section tone="darker" spacing="lg" className="text-white" containerClassName="flex flex-col gap-12">
+        <h2 className="max-w-[860px] text-[36px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[52px]">
+          {t("how.title")}
+        </h2>
+        <ol className="grid gap-10 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+          {STEPS.map((s, i) => (
+            <li key={s.key} className="flex flex-col gap-3">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-md border border-[#2A2A2A]">
+                <Image
+                  src={s.img}
+                  alt=""
+                  fill
+                  sizes="(min-width:1024px) 300px, (min-width:640px) 50vw, 100vw"
+                  className="object-cover object-left-top"
+                />
+              </div>
+              <span className="text-[13px] text-grey-400">{i + 1}</span>
+              <span className="text-xl font-semibold">{t(`how.${s.key}.title`)}</span>
+              <p className="text-[15px] leading-[1.6] text-grey-300">{t(`how.${s.key}.body`)}</p>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      {/* Quote */}
+      <section className="bg-paper-100 text-ink-800">
+        <Container className="flex flex-col gap-8 py-24 md:py-[136px]">
+          <Logo name="ficha" width={96} />
+          <blockquote className="flex flex-col gap-8">
+            <p className="max-w-[1080px] text-[26px] font-semibold leading-[1.12] tracking-[-0.025em] md:text-[clamp(30px,3.6vw,50px)]">
+              {t("quote.text")}
+            </p>
+            <footer className="text-lg text-grey-600">{t("quote.author")}</footer>
+          </blockquote>
+        </Container>
+      </section>
+
+      {/* What they use + more stories */}
+      <section className="bg-paper text-ink-800">
+        <Container className="flex flex-col gap-[72px] py-20 md:py-[120px]">
+          <div className="flex flex-col gap-8">
+            <h2 className={h2}>{t("uses.title")}</h2>
+            <div className="grid gap-x-8 md:grid-cols-3">
+              {MODULES.map((m) => (
+                <SmartLink
+                  key={m.key}
+                  href={m.href}
+                  className="group flex flex-col gap-2.5 border-t-2 border-ink-800 py-7 text-ink-800"
+                >
+                  <span className="text-2xl font-semibold">{t(`uses.${m.key}.title`)}</span>
+                  <p className="text-base leading-[1.6] text-grey-600">{t(`uses.${m.key}.body`)}</p>
+                  <span className="inline-flex items-center gap-2 text-[15px] font-semibold">
+                    {t("uses.cta")}
+                    <ArrowIcon className="transition-transform motion-safe:group-hover:translate-x-0.5" />
+                  </span>
+                </SmartLink>
+              ))}
+            </div>
+          </div>
+          <div className="flex flex-col gap-6">
+            <span className="text-[15px] text-grey-500">{t("more.title")}</span>
+            <div className="grid gap-4 md:grid-cols-3">
+              {STORIES.map((s) => (
+                <SmartLink
+                  key={s.href}
+                  href={s.href}
+                  className="group flex flex-col gap-[18px] rounded-[10px] border border-paper-line p-7 text-ink-800 transition-colors hover:border-grey-300"
+                >
+                  <Logo name={s.logo} width={s.width} />
+                  <span className="inline-flex items-center gap-2 text-[15px] font-semibold">
+                    {t("more.cta")}
+                    <ArrowIcon className="transition-transform motion-safe:group-hover:translate-x-0.5" />
+                  </span>
+                </SmartLink>
+              ))}
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <CtaBand
+        layout="split"
+        tone="darker"
+        title={t("cta.title")}
+        actions={
+          <ButtonLink href="/contact" track={{ event: "cta_talk_to_engineer", page: PAGE, section: "cta" }}>
+            {t("cta.button")}
+          </ButtonLink>
+        }
+      />
     </>
   );
 }

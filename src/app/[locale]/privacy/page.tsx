@@ -1,11 +1,11 @@
 import { Metadata } from "next";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { groupLines, renderInline } from "@/lib/policy-markdown";
 
-const PRIVACY_LINK_CLASS = "text-[var(--system-blue)] hover:underline";
+const PRIVACY_LINK_CLASS = "text-ink-800 underline underline-offset-4 hover:text-grey-600";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -37,10 +37,10 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
         data={breadcrumbJsonLd([{ name: "Privacy Policy", url: "/privacy" }], locale)}
       />
       {/* Hero Section */}
-      <section className="pt-32 pb-16 border-b border-[var(--border)]">
-        <div className="max-w-4xl mx-auto px-6">
+      <section className="pt-[156px] lg:pt-[164px] pb-16 border-b border-paper-line">
+        <div className="max-w-4xl mx-auto px-5 md:px-10">
           <div className="mb-8">
-            <span className="text-[var(--system-blue)] text-sm font-medium uppercase tracking-wider">
+            <span className="text-ink-800 text-sm font-medium">
               {t('legalLabel')}
             </span>
           </div>
@@ -49,11 +49,11 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
             {t('title')}
           </h1>
 
-          <p className="text-lg text-[var(--secondary-label)] mb-8 max-w-2xl">
+          <p className="text-lg text-grey-600 mb-8 max-w-2xl">
             {t('subtitle')}
           </p>
 
-          <div className="flex items-center gap-6 text-sm text-[var(--tertiary-label)]">
+          <div className="flex items-center gap-6 text-sm text-grey-500">
             <div className="flex items-center gap-2">
               <svg
                 className="w-4 h-4"
@@ -91,9 +91,9 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
       </section>
 
       {/* Table of Contents */}
-      <section className="py-12 border-b border-[var(--border)] bg-[var(--tertiary-system-background)]">
-        <div className="max-w-4xl mx-auto px-6">
-          <h2 className="text-sm font-semibold text-[var(--secondary-label)] uppercase tracking-wider mb-4">
+      <section className="py-12 border-b border-paper-line bg-paper-100">
+        <div className="max-w-4xl mx-auto px-5 md:px-10">
+          <h2 className="text-sm font-semibold text-grey-600 mb-4">
             {t('tableOfContents')}
           </h2>
           <nav className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
@@ -101,9 +101,9 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
               <a
                 key={section.id}
                 href={`#${section.id}`}
-                className="text-sm text-[var(--secondary-label)] hover:text-[var(--system-blue)] transition-colors py-1"
+                className="text-sm text-grey-600 hover:text-ink-800 transition-colors py-1"
               >
-                <span className="text-[var(--tertiary-label)] mr-2">
+                <span className="text-grey-500 mr-2">
                   {index + 1}.
                 </span>
                 {section.title}
@@ -115,7 +115,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
 
       {/* Content Sections */}
       <section className="py-16">
-        <div className="max-w-4xl mx-auto px-6">
+        <div className="max-w-4xl mx-auto px-5 md:px-10">
           <div className="space-y-16">
             {tSections.map((section, index) => (
               <article
@@ -124,10 +124,10 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                 className="scroll-mt-24"
               >
                 <div className="flex items-start gap-4 mb-6">
-                  <span className="flex-shrink-0 w-8 h-8 rounded-lg bg-[var(--system-blue)]/10 text-[var(--system-blue)] flex items-center justify-center text-sm font-medium">
+                  <span className="flex-shrink-0 w-8 h-8 rounded-lg bg-use/10 text-ink-800 flex items-center justify-center text-sm font-medium">
                     {index + 1}
                   </span>
-                  <h2 className="text-2xl font-semibold text-[var(--label)] pt-0.5">
+                  <h2 className="text-2xl font-semibold text-ink-800 pt-0.5">
                     {section.title}
                   </h2>
                 </div>
@@ -151,11 +151,11 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                         <div key={i} className="overflow-x-auto my-6">
                           <table className="w-full text-sm">
                             <thead>
-                              <tr className="border-b border-[var(--border)]">
+                              <tr className="border-b border-paper-line">
                                 {headers.map((header, hi) => (
                                   <th
                                     key={hi}
-                                    className="text-left py-3 pr-4 font-semibold text-[var(--label)]"
+                                    className="text-left py-3 pr-4 font-semibold text-ink-800"
                                   >
                                     {header}
                                   </th>
@@ -166,12 +166,12 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                               {rows.map((row, ri) => (
                                 <tr
                                   key={ri}
-                                  className="border-b border-[var(--border)]"
+                                  className="border-b border-paper-line"
                                 >
                                   {row.map((cell, ci) => (
                                     <td
                                       key={ci}
-                                      className="py-3 pr-4 text-[var(--secondary-label)]"
+                                      className="py-3 pr-4 text-grey-600"
                                     >
                                       {cell}
                                     </td>
@@ -190,7 +190,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                           block.list ? (
                             <ul
                               key={bi}
-                              className="list-disc list-inside space-y-2 my-4 text-[var(--secondary-label)]"
+                              className="list-disc list-inside space-y-2 my-4 text-grey-600"
                             >
                               {block.lines.map((item, li) => (
                                 <li
@@ -202,7 +202,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                           ) : (
                             <p
                               key={bi}
-                              className="text-[var(--secondary-label)] leading-relaxed my-4"
+                              className="text-grey-600 leading-relaxed my-4"
                               dangerouslySetInnerHTML={{
                                 __html: block.lines.map((line) => renderInline(line, PRIVACY_LINK_CLASS)).join("<br />"),
                               }}
@@ -220,19 +220,19 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
       </section>
 
       {/* Related Pages */}
-      <section className="py-16 border-t border-[var(--border)] bg-[var(--tertiary-system-background)]">
-        <div className="max-w-4xl mx-auto px-6">
-          <h2 className="text-xl font-semibold text-[var(--label)] mb-8">
+      <section className="py-16 border-t border-paper-line bg-paper-100">
+        <div className="max-w-4xl mx-auto px-5 md:px-10">
+          <h2 className="text-xl font-semibold text-ink-800 mb-8">
             {t('relatedPolicies')}
           </h2>
           <div className="grid sm:grid-cols-3 gap-4">
             <Link
               href="/cookies"
-              className="card p-6 hover:border-[var(--system-blue)]/50 transition-colors"
+              className="rounded-[10px] border border-paper-line bg-paper p-6 hover:border-use/50 transition-colors"
             >
-              <div className="w-10 h-10 rounded-lg bg-[var(--system-blue)]/10 flex items-center justify-center mb-4">
+              <div className="w-10 h-10 rounded-lg bg-use/10 flex items-center justify-center mb-4">
                 <svg
-                  className="w-5 h-5 text-[var(--system-blue)]"
+                  className="w-5 h-5 text-ink-800"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -245,21 +245,21 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                   />
                 </svg>
               </div>
-              <h3 className="font-semibold text-[var(--label)] mb-1">
+              <h3 className="font-semibold text-ink-800 mb-1">
                 {t('cookiePolicy')}
               </h3>
-              <p className="text-sm text-[var(--tertiary-label)]">
+              <p className="text-sm text-grey-500">
                 {t('cookiePolicyDesc')}
               </p>
             </Link>
 
             <Link
               href="/enterprise"
-              className="card p-6 hover:border-[var(--system-blue)]/50 transition-colors"
+              className="rounded-[10px] border border-paper-line bg-paper p-6 hover:border-use/50 transition-colors"
             >
-              <div className="w-10 h-10 rounded-lg bg-[var(--system-indigo)]/10 flex items-center justify-center mb-4">
+              <div className="w-10 h-10 rounded-lg bg-use/10 flex items-center justify-center mb-4">
                 <svg
-                  className="w-5 h-5 text-[var(--system-indigo)]"
+                  className="w-5 h-5 text-ink-800"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -272,21 +272,21 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                   />
                 </svg>
               </div>
-              <h3 className="font-semibold text-[var(--label)] mb-1">
+              <h3 className="font-semibold text-ink-800 mb-1">
                 {t('securityLink')}
               </h3>
-              <p className="text-sm text-[var(--tertiary-label)]">
+              <p className="text-sm text-grey-500">
                 {t('securityLinkDesc')}
               </p>
             </Link>
 
             <Link
               href="/contact"
-              className="card p-6 hover:border-[var(--system-blue)]/50 transition-colors"
+              className="rounded-[10px] border border-paper-line bg-paper p-6 hover:border-use/50 transition-colors"
             >
-              <div className="w-10 h-10 rounded-lg bg-[var(--picsellia-green)]/10 flex items-center justify-center mb-4">
+              <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center mb-4">
                 <svg
-                  className="w-5 h-5 text-[var(--picsellia-green)]"
+                  className="w-5 h-5 text-ink-800"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -299,10 +299,10 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                   />
                 </svg>
               </div>
-              <h3 className="font-semibold text-[var(--label)] mb-1">
+              <h3 className="font-semibold text-ink-800 mb-1">
                 {t('contactUs')}
               </h3>
-              <p className="text-sm text-[var(--tertiary-label)]">
+              <p className="text-sm text-grey-500">
                 {t('contactUsDesc')}
               </p>
             </Link>

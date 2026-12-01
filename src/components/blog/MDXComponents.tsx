@@ -24,20 +24,28 @@ function extractText(node: ReactNode): string {
   return Children.toArray(node).map(extractText).join('');
 }
 
+const headingClass = {
+  2: "mt-14 scroll-mt-24 text-[26px] font-semibold leading-[1.15] tracking-[-0.02em] text-ink-800 md:text-[32px]",
+  3: "mt-9 scroll-mt-24 text-[21px] font-semibold leading-[1.25] tracking-[-0.01em] text-ink-800 md:text-[23px]",
+  4: "mt-8 scroll-mt-24 text-[18px] font-semibold leading-[1.3] text-ink-800 md:text-[19px]",
+} as const;
+
 function createHeading(level: 2 | 3 | 4) {
   const Tag = `h${level}` as const;
   return function Heading({ children }: { children?: React.ReactNode }) {
     const text = extractText(children);
     const id = slugify(text);
     return (
-      <Tag id={id} style={{ scrollMarginTop: '6rem' }}>
-        <a href={`#${id}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+      <Tag id={id} className={headingClass[level]}>
+        <a href={`#${id}`} className="text-inherit no-underline">
           {children}
         </a>
       </Tag>
     );
   };
 }
+
+const bodyText = "text-[17px] leading-[1.7] text-grey-700 md:text-[19px]";
 
 export const mdxComponents: MDXComponents = {
   BlogInlineCTA: BlogInlineCTA as unknown as React.ComponentType,
@@ -46,13 +54,13 @@ export const mdxComponents: MDXComponents = {
   h4: createHeading(4),
 
   a: ({ href, children, ...props }) => {
-    const isExternal = href?.startsWith('http');
+    const isExternal = href?.startsWith("http");
     return (
       <a
         href={href}
-        target={isExternal ? '_blank' : undefined}
-        rel={isExternal ? 'noopener noreferrer' : undefined}
-        style={{ color: 'var(--picsellia-green)', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+        target={isExternal ? "_blank" : undefined}
+        rel={isExternal ? "noopener noreferrer" : undefined}
+        className="text-ink-800 underline decoration-grey-400 underline-offset-[3px] transition-colors hover:decoration-ink-800"
         {...props}
       >
         {children}
@@ -61,51 +69,31 @@ export const mdxComponents: MDXComponents = {
   },
 
   img: ({ src, alt }) => {
-    if (!src) return null;
+    if (!src || typeof src !== "string") return null;
     return (
-      <span style={{ display: 'block', margin: '2rem 0' }} role="figure">
+      <span className="mt-10 flex flex-col gap-3" role="figure">
         <Image
           src={src}
-          alt={alt || ''}
+          alt={alt || ""}
           width={800}
           height={450}
-          style={{ width: '100%', height: 'auto', borderRadius: '12px', border: '1px solid var(--border)' }}
+          sizes="(min-width: 1024px) 700px, 100vw"
+          className="h-auto max-h-[520px] w-auto max-w-full rounded-[6px] border border-paper-line object-contain"
         />
-        {alt && (
-          <span style={{ display: 'block', marginTop: '0.5rem', fontSize: '0.875rem', color: 'var(--secondary-label)', textAlign: 'center' }}>
-            {alt}
-          </span>
-        )}
+        {alt && <span className="block text-[14px] leading-[1.5] text-grey-500">{alt}</span>}
       </span>
     );
   },
 
   blockquote: ({ children }) => (
-    <blockquote
-      style={{
-        borderLeft: '3px solid var(--picsellia-green)',
-        paddingLeft: '1.5rem',
-        margin: '1.5rem 0',
-        color: 'var(--secondary-label)',
-        fontStyle: 'italic',
-      }}
-    >
+    <blockquote className="mt-8 border-l-[3px] border-accent bg-paper-100 px-6 py-5 text-grey-700 md:px-8 [&>p:first-child]:mt-0">
       {children}
     </blockquote>
   ),
 
   pre: ({ children, ...props }) => (
     <pre
-      style={{
-        backgroundColor: 'var(--secondary-system-background)',
-        border: '1px solid var(--border)',
-        borderRadius: '12px',
-        padding: '1.25rem',
-        overflowX: 'auto',
-        fontSize: '0.875rem',
-        lineHeight: '1.7',
-        margin: '1.5rem 0',
-      }}
+      className="mt-8 overflow-x-auto rounded-[6px] border border-ink-line bg-ink-900 p-5 font-mono text-[14px] leading-[1.7] text-paper-100"
       {...props}
     >
       {children}
@@ -113,20 +101,10 @@ export const mdxComponents: MDXComponents = {
   ),
 
   code: ({ children, ...props }) => {
-    // Inline code (not inside <pre>)
-    const isInline = typeof children === 'string' && !children.includes('\n');
+    const isInline = typeof children === "string" && !children.includes("\n");
     if (isInline) {
       return (
-        <code
-          style={{
-            backgroundColor: 'var(--tertiary-system-background)',
-            border: '1px solid var(--border)',
-            borderRadius: '4px',
-            padding: '0.15rem 0.4rem',
-            fontSize: '0.85em',
-          }}
-          {...props}
-        >
+        <code className="rounded-[4px] border border-paper-line bg-paper-100 px-1.5 py-0.5 font-mono text-[0.85em] text-ink-800" {...props}>
           {children}
         </code>
       );
@@ -135,77 +113,30 @@ export const mdxComponents: MDXComponents = {
   },
 
   table: ({ children }) => (
-    <div style={{ overflowX: 'auto', margin: '1.5rem 0' }}>
-      <table
-        style={{
-          width: '100%',
-          borderCollapse: 'collapse',
-          fontSize: '0.9rem',
-        }}
-      >
-        {children}
-      </table>
+    <div className="mt-8 overflow-x-auto">
+      <table className="w-full border-collapse text-[15px]">{children}</table>
     </div>
   ),
 
   th: ({ children }) => (
-    <th
-      style={{
-        textAlign: 'left',
-        padding: '0.75rem 1rem',
-        borderBottom: '2px solid var(--border)',
-        color: 'var(--label)',
-        fontWeight: 600,
-      }}
-    >
-      {children}
-    </th>
+    <th className="border-b-2 border-paper-line px-4 py-3 text-left font-semibold text-ink-800">{children}</th>
   ),
 
   td: ({ children }) => (
-    <td
-      style={{
-        padding: '0.75rem 1rem',
-        borderBottom: '1px solid var(--border)',
-        color: 'var(--secondary-label)',
-      }}
-    >
-      {children}
-    </td>
+    <td className="border-b border-paper-line px-4 py-3 text-grey-700">{children}</td>
   ),
 
-  hr: () => (
-    <hr
-      style={{
-        border: 'none',
-        height: '1px',
-        backgroundColor: 'var(--border)',
-        margin: '2.5rem 0',
-      }}
-    />
-  ),
+  hr: () => <hr className="my-10 h-px border-0 bg-paper-line" />,
 
   ul: ({ children }) => (
-    <ul style={{ paddingLeft: '1.5rem', margin: '1rem 0' }}>
+    <ul className="mt-5 flex list-none flex-col gap-3 p-0 [&>li]:relative [&>li]:pl-5 [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:top-[0.65em] [&>li]:before:size-1.5 [&>li]:before:rounded-full [&>li]:before:bg-accent">
       {children}
     </ul>
   ),
 
-  ol: ({ children }) => (
-    <ol style={{ paddingLeft: '1.5rem', margin: '1rem 0' }}>
-      {children}
-    </ol>
-  ),
+  ol: ({ children }) => <ol className="mt-5 flex list-decimal flex-col gap-3 pl-6 marker:text-grey-500">{children}</ol>,
 
-  li: ({ children }) => (
-    <li style={{ marginBottom: '0.5rem', color: 'var(--prose-body)' }}>
-      {children}
-    </li>
-  ),
+  li: ({ children }) => <li className={`${bodyText} [&>p]:mt-0`}>{children}</li>,
 
-  p: ({ children }) => (
-    <p style={{ margin: '1.25rem 0', lineHeight: '1.8', color: 'var(--prose-body)' }}>
-      {children}
-    </p>
-  ),
+  p: ({ children }) => <p className={`mt-[22px] ${bodyText}`}>{children}</p>,
 };

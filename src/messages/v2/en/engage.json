@@ -1,0 +1,117 @@
+{
+  "v2_engage": {
+    "hero": {
+      "eyebrow": "How we engage",
+      "title": "How a Picsellia project runs",
+      "lede": "A fixed scope, your real data and success criteria written before the project starts",
+      "pricing": "See pricing"
+    },
+    "runs": {
+      "title": "How a project runs",
+      "platform": "Picsellia Platform",
+      "use": "Picsellia Use",
+      "platformSteps": [
+        { "title": "First call", "text": "We scope the problem and the data with your team" },
+        { "title": "Demo", "text": "On your use case, on data that looks like yours" },
+        { "title": "Pilot", "text": "A fixed scope on your data, at real volume" },
+        { "title": "Production", "text": "Your team trained module by module" },
+        { "title": "Expand", "text": "New teams and use cases on the same data lake" }
+      ],
+      "useSteps": [
+        { "title": "Diagnostic or workshop", "text": "On your own footage" },
+        { "title": "Pilot", "text": "Your first model on one line, for up to six weeks" },
+        { "title": "Run", "text": "Line by line, at the price agreed before the pilot" }
+      ]
+    },
+    "doc": {
+      "title": "Every pilot is written down before it starts",
+      "lede": "A short document you can share with your management",
+      "cardTitle": "Pilot document",
+      "cardTag": "Signed before kick-off",
+      "items": [
+        "Context and need",
+        "Objectives, three to five, phrased as outcomes",
+        "Scope: modules, hosting, people involved",
+        "What we deliver, what you provide",
+        "Success criteria, each one yes or no",
+        "Timeline and review date",
+        "Price of the run"
+      ],
+      "criteriaTitle": "Example criteria",
+      "yesNo": "Yes / No",
+      "platformCriteria": [
+        "Your full image volume ingested and searchable",
+        "Predictions reviewed, relabelled and retrained in one loop",
+        "Training connected to your existing stack",
+        "Your team runs it without us in the room"
+      ],
+      "useCriteria": [
+        "Share of real events detected on a labelled sample",
+        "False alerts per shift under an agreed threshold",
+        "Your methods engineers write and change rules themselves",
+        "Footage stays on site"
+      ],
+      "note": "A focused pilot takes a few weeks. Scaling to millions of images or several sites takes longer, and the plan says so from day one"
+    },
+    "keep": {
+      "title": "What you keep at the end",
+      "model": "The trained model, which is your IP",
+      "items": [
+        "Versioned datasets",
+        "An annotation guideline",
+        "An integration guide, so the work is reproducible",
+        "An outcome review: each objective, what was achieved, what moves to the next phase"
+      ]
+    },
+    "ask": {
+      "title": "What we ask of your team",
+      "items": [
+        "A named sponsor who owns the success criteria",
+        "Access to your data at real volume: storage, existing annotations and models",
+        "An IT contact for access and security",
+        "A few hours a week from the people who will use it"
+      ]
+    },
+    "who": {
+      "title": "Who works on your project",
+      "people": [
+        { "name": "Thibaut Lucas", "role": "CEO and co-founder", "alt": "Portrait of Thibaut Lucas" },
+        { "name": "Pierre-Nicolas Tiffreau", "role": "CTO and co-founder", "alt": "Portrait of Pierre-Nicolas Tiffreau" }
+      ],
+      "items": [
+        "A dedicated engineer, from onboarding to support",
+        "Our founders, on strategic accounts",
+        "Annotation and integration partners when the scope needs them"
+      ]
+    },
+    "after": {
+      "title": "After go-live",
+      "items": [
+        { "title": "Onboarding", "text": "One session per module: data management, data science, monitoring, SDK, annotation campaigns" },
+        { "title": "Support", "text": "A support portal and a named contact" },
+        { "title": "Quarterly review", "text": "With your sponsor: usage, results, next use cases" },
+        { "title": "Product", "text": "Your feature requests reach the product team" }
+      ]
+    },
+    "security": {
+      "title": "Security and procurement before the pilot",
+      "pricing": "See pricing",
+      "items": [
+        "Security documentation and ISO 27001:2022 certificate shared before the pilot",
+        "Pilot on-prem or in your cloud if your data cannot leave",
+        "Purchase through your approved channels"
+      ]
+    },
+    "faq": {
+      "title": "Questions about pilots",
+      "items": [
+        { "question": "What if the pilot fails?", "answer": "You stop, with an outcome review that says why and what would change the result. The datasets and the model stay yours" },
+        { "question": "How much of our team's time does it take?", "answer": "A sponsor, an IT contact and a few hours a week from the people who will use it" },
+        { "question": "Can the pilot run on-prem?", "answer": "Yes, on your infrastructure or in your cloud" },
+        { "question": "Who owns the models built during the pilot?", "answer": "You do" },
+        { "question": "Is the pilot paid?", "answer": "Yes. A paid pilot puts a committed team on both sides" }
+      ]
+    },
+    "cta": { "title": "Tell us the problem and we'll scope the pilot" }
+  }
+}

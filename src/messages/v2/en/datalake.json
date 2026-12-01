@@ -1,0 +1,103 @@
+{
+  "v2_datalake": {
+    "hero": {
+      "bcPlatform": "Platform",
+      "bcEngine": "Data Engine",
+      "bcHere": "Data lake",
+      "title": "Data lake for computer vision images and video",
+      "lede": "Index images and video where they already sit, in your bucket or in an EU region. Search them by metadata, tags, similarity or words, and turn any selection into a dataset",
+      "docs": "Read the docs",
+      "imgAlt": "A map of a data lake: images grouped by what they show, with road traffic, farmland, concrete cracks and outliers",
+      "chips": {
+        "road": "Road traffic",
+        "farmland": "Farmland",
+        "cracks": "Concrete cracks",
+        "mixed": "Mixed fields",
+        "dry": "Dry land and towns",
+        "outlier": "Outlier"
+      },
+      "sitsOn": "Sits on",
+      "s3": "Amazon S3",
+      "gcs": "Google Cloud Storage",
+      "azure": "Azure Blob",
+      "eu": "Picsellia storage in an EU region"
+    },
+    "find": {
+      "title": "Find the images that matter before you label one",
+      "lede": "The rare defect, the night shift, the new supplier. Three ways in, on the same lake",
+      "example": {
+        "label": "By example",
+        "imgAlt": "The example crack",
+        "body": "Pick one image. OpenCLIP embeddings return its look-alikes, ranked by similarity",
+        "stripAlt": "Eight concrete cracks returned as look-alikes, with similarity scores"
+      },
+      "words": {
+        "label": "By words",
+        "query": "“a river crossing the fields”",
+        "body": "Type what you are looking for and get the images that match, before anything is labeled",
+        "stripAlt": "Satellite images showing rivers crossing farmland"
+      },
+      "meta": {
+        "label": "By metadata",
+        "f1": "time_of_day = night",
+        "f2": "camera = drone-02",
+        "f3": "Last 30 days",
+        "body": "Filter on standard and custom metadata, tags and dates. Or write it in the query language",
+        "stripAlt": "Night-time drone images of road traffic"
+      }
+    },
+    "metadata": {
+      "title": "Metadata on every image, from EXIF to custom fields",
+      "lede": "A fixed schema for location, orientation, acquisition, camera and context, filled from EXIF at upload or from your pipeline. Custom fields on top, typed and checked. Tags organize the lake, labels live in datasets",
+      "imgAlt": "Satellite image of farmland and villages in the Nile Delta",
+      "tagK": "Tag", "tagV": "uc-land-cover",
+      "regionK": "Region · custom metadata", "regionV": "Nile Delta",
+      "seasonK": "Season · custom metadata", "seasonV": "winter",
+      "sizeK": "Size", "sizeV": "512 × 512 px",
+      "sensorK": "Sensor · custom metadata", "sensorV": "PlanetScope",
+      "acqK": "Acquired", "acqV": "2026-03-31 15:40",
+      "cloudK": "Cloud cover · custom metadata", "cloudV": "18.64 %"
+    },
+    "storage": {
+      "title": "Connect your storage, nothing moves",
+      "own": { "title": "Your own bucket", "body": "Amazon S3, Google Cloud Storage or Azure Blob. Files stay where they are, so you never store them twice" },
+      "pcs": { "title": "Picsellia storage", "body": "A bucket hosted for you in an EU region, filled from the interface or the SDK" },
+      "several": { "title": "Several data lakes", "body": "One per plant, team or client, each on its own bucket" },
+      "images": { "title": "Images", "badge": "2048 × 1536", "body": "Photos, scans and frames, indexed with their EXIF" },
+      "video": { "title": "Video", "body": "Played in the browser and labeled frame by frame" },
+      "multi": { "title": "Multi-layer files", "ir": "Infrared", "rgb": "RGB projection", "body": "An RGB projection you can see and label, while training reads the original" },
+      "large": { "title": "Very large images", "badge": "Loaded at your zoom", "tiling": "Tiling", "body": "Only the part you look at loads, at the resolution of your zoom. Enabled on request" }
+    },
+    "charts": {
+      "title": "Charts and code on the lake",
+      "p1": "Count, average, min, max or sum, grouped by date, size, tag, source, metadata or dataset version. See which conditions you are short of",
+      "p2": "Processings run on our infrastructure against your data: tag every image with a CLIP model from a list you choose, or write your own",
+      "chartTitle": "Images per tag",
+      "chartQuery": "COUNT · group by TAG"
+    },
+    "next": {
+      "nextK": "Next", "nextTitle": "Turn a selection into a versioned dataset", "nextLink": "Dataset management",
+      "thenK": "Then", "thenTitle": "Label it with AI assistance", "thenLink": "Labeling tool"
+    },
+    "faq": {
+      "title": "Questions about the data lake",
+      "q1": "What is a data lake for computer vision?",
+      "a1": "A single place that indexes all your images and video with their metadata, so you can search them, organize them with tags and build datasets from them. In Picsellia the data lake sits on your own bucket or on EU storage",
+      "q2": "Do my images have to leave my cloud?",
+      "a2": "No. Connect your Amazon S3, Google Cloud Storage or Azure Blob bucket and import bucket objects: the files stay in your bucket and Picsellia indexes them",
+      "q3": "Which file formats are supported?",
+      "a3": "Images in JPEG, PNG, TIFF, WebP, HEIC and DICOM, and video in MP4, WebM, QuickTime, Ogg and AVI. Multi-layer files such as HDF5 or infrared TIFF can be shown through an RGB projection",
+      "q4": "Can we search by our own metadata?",
+      "a4": "Yes. Standard metadata is searchable with the query language, and custom metadata with filters. Both can be filled at upload with the SDK",
+      "q5": "How does similarity search work?",
+      "a5": "Picsellia computes OpenCLIP embeddings for your images. You search by example or by words, and explore clusters and outliers on a UMAP map",
+      "q6": "Can we have several data lakes?",
+      "a6": "Yes. An organization can hold several data lakes, each connected to its own bucket"
+    },
+    "cta": {
+      "title": "Connect one bucket and see what is in it",
+      "lede": "We index a sample of your images with you and show you the clusters, the outliers and the gaps",
+      "try": "Try it free"
+    }
+  }
+}

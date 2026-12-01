@@ -1,0 +1,41 @@
+{
+  "v2_book": {
+    "hero": {
+      "title": "Book 30 minutes with an engineer",
+      "lede": "Bring your use case and your constraints. You leave the call knowing what is possible, what it takes and how to prove it on your own data",
+      "points": ["No data needed for the first call", "An engineer on the call, from the first minute", "A written follow-up if there is a fit"]
+    },
+    "card": {
+      "altThibaut": "Thibaut Lucas",
+      "altPierre": "Pierre-Nicolas Tiffreau",
+      "title": "Intro call with an engineer",
+      "meta": "30 minutes · Google Meet",
+      "month": "December 2026",
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "day": "Wednesday 9",
+      "slots": ["09:30", "11:00", "14:00", "16:30"],
+      "tz": "Times shown in your time zone",
+      "pick": "Pick a time"
+    },
+    "steps": {
+      "title": "How the 30 minutes go",
+      "lede": "Same structure every time, so nobody wastes the slot",
+      "items": [
+        { "time": "5 min", "title": "Your context", "body": "The line, the site or the program, and the decision you need to make" },
+        { "time": "15 min", "title": "Your data and constraints", "body": "Volumes, cameras and sensors, where the system has to run, who labels today" },
+        { "time": "10 min", "title": "What a pilot would look like", "body": "Scope, success criteria and the next step, or a clear no if we are not the right fit" }
+      ]
+    },
+    "team": {
+      "title": "Who you will talk to",
+      "lede": "Calls are taken by the people who build the platform. If your question needs a specialist, they join the follow-up",
+      "people": [
+        { "name": "Thibaut Lucas", "role": "CEO and co-founder", "alt": "Portrait of Thibaut Lucas", "img": "/v2/img/portrait-of-thibaut-lucas.webp" },
+        { "name": "Pierre-Nicolas Tiffreau", "role": "CTO and co-founder", "alt": "Portrait of Pierre-Nicolas Tiffreau", "img": "/v2/img/portrait-of-pierre-nicolas-tiffreau.webp" }
+      ],
+      "usefulTitle": "Useful to have, never required",
+      "useful": ["A few sample images or a short clip, if you can share them", "Rough volumes: images per day, cameras, sites", "Where the data has to stay: EU cloud, your cloud or on-prem"],
+      "write": "Prefer to write first? Send a message"
+    }
+  }
+}

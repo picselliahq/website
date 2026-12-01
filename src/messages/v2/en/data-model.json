@@ -1,0 +1,87 @@
+{
+  "v2_data_model": {
+    "meta": {
+      "title": "Data model",
+      "description": "The Picsellia data model links each image to its versions, its labels, the models trained on it and the predictions made on it. Ask a question across the whole chain and get an answer you can audit"
+    },
+    "hero": {
+      "bcPlatform": "Platform",
+      "bcCurrent": "Data model",
+      "id": "id 01a1…c7f3",
+      "title": "Data lineage for computer vision, from image to prediction",
+      "lede": "The Picsellia data model links each image to its versions, its labels, the models trained on it and the predictions made on it. Ask a question across the whole chain and get an answer you can audit",
+      "glossary": "Read the glossary"
+    },
+    "diagram": {
+      "aria": "Picsellia data model: Data, DatasetVersion, Asset, Experiment, ModelVersion, Deployment and PredictedAsset, linked by the same image id",
+      "layers": ["Data layer", "Dataset layer", "Model layer", "Production layer"],
+      "edges": { "inherits": "inherits", "contains": "contains", "trains": "trains", "exports": "exports", "serves": "serves", "predicts": "predicts" },
+      "loop": "same id · links back to its Data",
+      "nodes": {
+        "data": { "title": "Data", "rows": [["id", "01a1…c7f3"], ["file", "image_0423.jpg"], ["tags", "line-3"], ["camera", "CAM04"]] },
+        "datasetVersion": { "title": "DatasetVersion", "rows": [["dataset", "defects"], ["version", "v4"]] },
+        "asset": { "title": "Asset", "rows": [["data_id", "01a1…c7f3"], ["annotation", "2 shapes"], ["label", "scratch"]] },
+        "experiment": { "title": "Experiment", "rows": [["name", "run-12"], ["dataset_version", "v4"], ["mAP@50", "logged"]] },
+        "modelVersion": { "title": "ModelVersion", "rows": [["version", "v3"], ["source", "run-12"], ["docker", "image set"]] },
+        "deployment": { "title": "Deployment", "rows": [["name", "line-3"], ["model_version", "v3"]] },
+        "predictedAsset": { "title": "PredictedAsset", "rows": [["data_id", "01a1…c7f3"], ["prediction", "2 shapes"], ["review", "corrected"]] }
+      }
+    },
+    "steps": {
+      "title": "One image record across six steps",
+      "lede": "Nothing is copied from one tool to the next. Each step adds a link to the same image",
+      "id": "id 01a1…c7f3",
+      "items": [
+        { "kicker": "01 · Upload", "title": "Data", "body": "image_0423.jpg lands in the data lake with its tags and metadata. Stored once", "id": true, "accent": true },
+        { "kicker": "02 · Select", "title": "Asset", "body": "A query pulls it into DatasetVersion v4. Same image, now with its own annotation", "id": true, "accent": false },
+        { "kicker": "03 · Train", "title": "Experiment", "body": "run-12 trains on v4. GroundTruth meets Prediction on held-out Assets", "id": false, "accent": false },
+        { "kicker": "04 · Ship", "title": "ModelVersion", "body": "v3 carries its weights, labelmap, Docker image and source DatasetVersion", "id": false, "accent": false },
+        { "kicker": "05 · Predict", "title": "PredictedAsset", "body": "Deployed on line 3, v3 predicts on new frames. Each links back to its Data", "id": true, "accent": true },
+        { "kicker": "06 · Learn", "title": "Feedback loop", "body": "A reviewer fixes a miss. The image joins the next DatasetVersion, and the loop restarts", "id": false, "accent": false }
+      ]
+    },
+    "query": {
+      "title": "Query the whole chain in one question",
+      "lede": "Every object is linked, so one query answers it. In the app with the query language, or from the SDK and API",
+      "items": [
+        { "q": "Which images from camera 4 have never been labeled?", "path": ["Data", "Asset"] },
+        { "q": "Which dataset version trained the model running on line 3?", "path": ["Deployment", "ModelVersion", "DatasetVersion"] },
+        { "q": "Which frames did v3 get wrong last week, and are they in the next training set?", "path": ["PredictedAsset", "Review", "DatasetVersion"] },
+        { "q": "Show me every image that looks like this defect", "path": ["Embeddings", "Data"] }
+      ]
+    },
+    "changes": {
+      "title": "What a linked data model changes",
+      "items": [
+        { "title": "Answer an auditor", "body": "Walk back from any prediction to the model version, the dataset version and the labeled images behind it" },
+        { "title": "Store once, version forever", "body": "Raw data stays in the lake and versions only reference it. A hundred dataset versions are not a hundred copies" },
+        { "title": "Rerun anything", "body": "Every experiment keeps the exact dataset version and parameters it ran with" },
+        { "title": "Close the loop without re-imports", "body": "Production images are already in the lake. Reviewed predictions join training sets by reference" }
+      ]
+    },
+    "fields": {
+      "title": "Your own fields on top of the core objects",
+      "lede": "The core objects stay fixed. What you attach to them is yours",
+      "rows": [
+        { "label": "Tags and metadata", "value": "line, camera, shift, batch" },
+        { "label": "Attributes", "value": "per shape or per image" },
+        { "label": "Labelmaps", "value": "label groups and hierarchies" },
+        { "label": "Processings", "value": "your Docker scripts, on any layer" },
+        { "label": "Storage", "value": "your S3, GCS or Azure bucket" },
+        { "label": "SDK and API", "value": "every object, read and write" }
+      ]
+    },
+    "faq": {
+      "title": "Questions about lineage and traceability",
+      "items": [
+        { "question": "Can I trace a prediction back to the images the model learned from?", "answer": "Yes. A prediction belongs to a deployment, which serves a model version. That model version keeps its source experiment and dataset version, whose assets link back to the original images in the data lake" },
+        { "question": "Are dataset versions copies of my data?", "answer": "No. Images are stored once in the data lake. A dataset version references them as assets, each one linked back to its image" },
+        { "question": "What happens to production images?", "answer": "They are stored as predicted assets, linked to their image in the data lake. Once reviewed, they can join the next dataset version through the feedback loop" },
+        { "question": "Can my images stay in our own cloud storage?", "answer": "Yes. The data lake can sit on your own S3, Google Cloud Storage or Azure bucket instead of Picsellia's storage" },
+        { "question": "Can we add our own fields?", "answer": "Yes. Tags and custom metadata on images, assets and predictions, and attributes filled during labeling, per shape or per image" },
+        { "question": "Can we query the data model from code?", "answer": "Yes. Every object, from an image to a deployment, is available through the Python SDK and the API" }
+      ]
+    },
+    "cta": { "title": "Send us your folder structure to map" }
+  }
+}

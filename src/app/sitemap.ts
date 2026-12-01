@@ -49,8 +49,8 @@ function getBlogPostsByLocale(): { slug: string; dates: Partial<Record<Locale, s
 }
 
 function getLocalizedPostPath(slug: string, locale: Locale): string {
-  const entry = routing.pathnames["/post/[slug]"] as Record<string, string>;
-  const template = entry[locale] || `/post/${slug}`;
+  const entry = routing.pathnames["/blog/[slug]"] as Record<string, string>;
+  const template = entry[locale] || `/blog/${slug}`;
   return template.replace("[slug]", slug);
 }
 

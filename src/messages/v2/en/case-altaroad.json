@@ -1,0 +1,15 @@
+{"v2_case_altaroad":{
+"bc":{"customers":"Customers"},
+"h1":"Altaroad cut model maintenance from half of its data scientists' time to a tenth",
+"lede":"Altaroad tracks material and waste flows on construction and industrial sites with computer vision on heavy goods vehicles. Its data scientists now spend their time on new models, not on keeping old ones alive",
+"chart":{"title":"Where a data scientist's time goes","before":"Before","maint":"Maintenance 50%","newModels":"New models","after":"With Picsellia","new90":"New models 90%"},
+"facts":{"industryLabel":"Industry","industry":"Construction and waste monitoring","usesLabel":"Uses","uses":"Data lake, experiment tracking, pipelines, monitoring"},
+"bandAlt":"A truck carrying construction waste",
+"challenge":{"title":"The challenge","p1":"Altaroad needed classification, detection and segmentation models running at the same time, for different sites and use cases","p2":"A major contract set a tight deadline, while half of the data scientists' time went into maintaining the models already in production"},
+"changed":{"title":"What changed","p1":"Site images moved into one data lake. Models are trained in parallel, shipped with automated pipelines and monitored across every site","p2":"Maintenance dropped to 10% of a data scientist's time, and new team members get up to speed on one platform"},
+"how":{"title":"How Altaroad works in Picsellia","s1":{"t":"Collect site data","d":"Images from construction and industrial sites in one searchable lake"},"s2":{"t":"Train several models","d":"Classification, detection and segmentation, tracked side by side"},"s3":{"t":"Deploy with pipelines","d":"Models shipped to production without manual steps"},"s4":{"t":"Monitor every site","d":"Performance followed in production, site by site"}},
+"quote":{"text":"\"Picsellia allows us to monitor all our models in production in an efficient and structured way, while constantly improving their performances to deliver the most reliable and efficient models to our clients.\"","author":"Younes, Computer Vision Expert, Altaroad"},
+"use":{"title":"What they use","see":"See the module","de":{"t":"Data Engine","d":"Data lake and dataset versions"},"af":{"t":"AI Factory","d":"Experiment tracking and training pipelines"},"re":{"t":"Reliability Engine","d":"Deployment and monitoring"}},
+"more":{"title":"More customer stories","read":"Read the story"},
+"cta":{"title":"Spend your data scientists on new models"}
+}}

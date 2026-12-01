@@ -1,0 +1,99 @@
+{
+  "v2_datasets": {
+    "bc": { "platform": "Platform", "dataEngine": "Data Engine", "current": "Dataset management" },
+    "hero": {
+      "title": "Dataset versioning for computer vision",
+      "lede": "Freeze the images and labels a model learned from. Fork to try an idea, lock what went to production, and come back to any version",
+      "docs": "Read the docs",
+      "locked": "Locked",
+      "versions": {
+        "initial": { "name": "initial", "desc": "First selection from the data lake" },
+        "v2": { "name": "v2", "desc": "Labels fixed after review", "tag": "exp-12" },
+        "v3": { "name": "v3", "desc": "Rare cracks added", "tag": "exp-14 · in production" },
+        "boxes": { "name": "v3-boxes", "desc": "Rectangles only, forked from v3" }
+      }
+    },
+    "holds": {
+      "title": "What a version holds",
+      "lede": "A version freezes four layers together. Every training and evaluation points to exactly one, so a result can always be traced back and reproduced",
+      "layers": [
+        { "title": "Attributes", "body": "Shape and image attributes, typed, required or bounded" },
+        { "title": "Labelmap", "body": "The labels this version uses, the same for every annotator" },
+        { "title": "Annotations", "body": "Boxes, polygons, masks and keypoints, with their author and date" },
+        { "title": "Images", "body": "Picked from the data lake, never copied out of your bucket" }
+      ],
+      "labelmap": "Labelmap",
+      "attributes": "Attributes",
+      "attrRows": [
+        { "label": "paint_defect · boolean", "value": "false" },
+        { "label": "station · choice", "value": "welding-2" },
+        { "label": "shift · string", "value": "night" }
+      ]
+    },
+    "ops": {
+      "title": "Six dataset operations, all logged",
+      "lede": "Import COCO, Pascal VOC, YOLO and ViaLabel. Everything else happens inside the dataset, and every job shows in the Jobs panel",
+      "items": [
+        { "title": "Fork", "body": "Start a new version from all or part of an existing one, with its labelmap, annotations, attributes and tags, or any mix" },
+        { "title": "Copy into a version", "body": "Add selected images, with their annotations and tags, to another version of the same dataset" },
+        { "title": "Import shapes", "body": "Bring shapes over from a sibling version, renaming or merging labels on the way. Build a rectangle-only version without labeling again" },
+        { "title": "Lock", "body": "Freeze a version so its images, annotations and labels cannot change. Unlock it when you need to" },
+        { "title": "Transfer", "body": "Move a version to another dataset with its images, annotations and labels. Access follows the new dataset" },
+        { "title": "Split and export", "body": "Split with a fixed seed. Export COCO, YOLO, Pascal VOC or semantic masks" }
+      ]
+    },
+    "find": {
+      "title": "Find the one box that does not belong",
+      "items": [
+        { "title": "Analytics", "body": "Quality metrics computed once the version is annotated, and campaign metrics while labeling runs" },
+        { "title": "Charts", "body": "Aggregates over images, grouped by label, shape area, tag or attribute" },
+        { "title": "Shapes view", "body": "Every box, polygon and mask on its own, filtered by label or size, mapped with embeddings" }
+      ],
+      "alt": "Shapes view of the label crack: eleven concrete cracks and one satellite image labeled crack by mistake, flagged for review"
+    },
+    "rules": {
+      "title": "A labelmap with rules",
+      "p1": "Add attributes to a label, filled shape by shape, or to the whole image. Strings, numbers, dates and booleans, with choices, bounds and required fields",
+      "p2": "Wrong values block saving, so reviewers spend their time on the hard cases. Attributes follow forks and travel in COCO exports",
+      "alt": "Car bodies on an assembly line seen from above",
+      "label": "car_body",
+      "shape": "Rectangle",
+      "rows": [
+        { "label": "paint_defect · boolean, required", "value": "false" },
+        { "label": "station · choice", "value": "welding-2" },
+        { "label": "gap_mm · float, 0 to 5", "value": "7.2" }
+      ],
+      "error": "gap_mm must be between 0 and 5. Saving is blocked"
+    },
+    "proc": {
+      "title": "Processings on a version",
+      "lede": "Code that runs on our infrastructure against a version and writes its result to a new one",
+      "items": [
+        { "title": "Pre-annotation", "body": "Run a model version and keep the shapes above the confidence you set" },
+        { "title": "Augmentation", "body": "Generate rotated or transformed copies into a new version" },
+        { "title": "Your own processing", "body": "Write it once, limit it to the version types it fits" }
+      ]
+    },
+    "related": [
+      { "kicker": "Where the images come from", "title": "Data lake" },
+      { "kicker": "Where labels are made", "title": "Labeling tool" },
+      { "kicker": "Where versions are used", "title": "AI Factory" }
+    ],
+    "faq": {
+      "title": "Questions about dataset management",
+      "items": [
+        { "question": "What is dataset versioning in computer vision?", "answer": "Saving the exact state of a dataset, its images, labels and annotations, as a version you can come back to. Models trained on a version can always be traced back to it" },
+        { "question": "Are dataset versions immutable?", "answer": "Every training and evaluation points to one specific version. Lock a version and its images, annotations and labels can no longer change, while it can still be forked" },
+        { "question": "Can two people work on the same dataset at once?", "answer": "Yes. Each one forks the version they need and works in their own, then copies the result where it belongs" },
+        { "question": "Which annotation formats can we import and export?", "answer": "Import COCO, Pascal VOC, YOLO and ViaLabel. Export COCO, YOLO, Pascal VOC and semantic masks. Attributes travel in COCO" },
+        { "question": "Can we reuse labels in a different shape type?", "answer": "Yes. Import shapes from another version of the same dataset into a version with its own type and labelmap, renaming or merging labels on the way" },
+        { "question": "Who can see a dataset?", "answer": "Access is set on the dataset and applies to all its versions. A version moved to another dataset takes on that dataset's access" }
+      ]
+    },
+    "cta": {
+      "title": "Bring one dataset and its history",
+      "lede": "We rebuild it as versions with you, so your next model can be traced back to its data",
+      "free": "Try it free"
+    }
+  }
+}

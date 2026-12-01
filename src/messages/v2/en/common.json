@@ -1,0 +1,83 @@
+{
+  "v2_common": {
+    "logoAlt": "Picsellia",
+    "nav": {
+      "ariaLabel": "Main",
+      "platform": "Platform",
+      "use": "Use",
+      "engage": "How we engage",
+      "pricing": "Pricing",
+      "developers": "Developers",
+      "company": "Company",
+      "ctaTalk": "Talk to an engineer",
+      "ctaDiagnostic": "Book a diagnostic",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "devMenu": {
+        "title": "Developers",
+        "intro": "One SDK and API across data, training and deployment.",
+        "overview": "Developer overview",
+        "groupData": "Data",
+        "groupModels": "Models",
+        "dataEngine": "Data Engine",
+        "dataEngineDesc": "Collect and curate visual data",
+        "datalake": "Datalake",
+        "datalakeDesc": "Search images and video at scale",
+        "datasets": "Dataset management",
+        "datasetsDesc": "Versioned, reproducible datasets",
+        "labeling": "Labeling tool",
+        "labelingDesc": "AI-assisted annotation",
+        "dataModel": "Data model",
+        "dataModelDesc": "How data, labels and models link",
+        "aiFactory": "AI Factory",
+        "aiFactoryDesc": "Train and compare experiments",
+        "reliability": "Reliability Engine",
+        "reliabilityDesc": "Deploy, monitor, retrain",
+        "freeTier": "Start on the free tier",
+        "docs": "Read the docs"
+      }
+    },
+    "cta": {
+      "talk": "Talk to an engineer",
+      "diagnostic": "Book a diagnostic",
+      "workshop": "Book a workshop",
+      "docs": "Read the docs"
+    },
+    "footer": {
+      "tagline": "Industrial-scale computer vision, on your terms",
+      "products": "Products",
+      "platform": "Picsellia Platform",
+      "use": "Picsellia Use",
+      "pricing": "Pricing",
+      "engage": "How we engage",
+      "industries": "Industries",
+      "manufacturing": "Manufacturing",
+      "energy": "Energy & utilities",
+      "aerospace": "Aerospace",
+      "defense": "Defense",
+      "agriculture": "Agriculture",
+      "recycling": "Waste & recycling",
+      "resources": "Resources",
+      "documentation": "Documentation",
+      "blog": "Blog",
+      "trust": "Trust center",
+      "vsCvat": "Picsellia vs CVAT",
+      "vsEncord": "Picsellia vs Encord",
+      "vsRoboflow": "Picsellia vs Roboflow",
+      "vsLabelbox": "Picsellia vs Labelbox",
+      "company": "Company",
+      "about": "About",
+      "customers": "Customers",
+      "careers": "Careers",
+      "contact": "Contact",
+      "copyright": "© 2026 Picsellia",
+      "privacy": "Privacy",
+      "cookies": "Cookies",
+      "legal": "European company · ISO 27001:2022"
+    },
+    "form": {
+      "submitting": "Sending...",
+      "error": "Something went wrong. Please try again or email contact@picsellia.com"
+    }
+  }
+}

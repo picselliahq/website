@@ -1,0 +1,82 @@
+{
+  "v2_data_engine": {
+    "metadata": {
+      "title": "Data Engine",
+      "description": "The Picsellia Data Engine indexes your buckets, finds the right images by example or by words, labels them and freezes them into versioned datasets. One data lake, no copies"
+    },
+    "hero": {
+      "bcPlatform": "Platform",
+      "bcHere": "Data Engine",
+      "title": "Computer vision data management, from raw images to training sets",
+      "lede": "The Picsellia Data Engine indexes your buckets, finds the right images by example or by words, labels them and freezes them into versioned datasets. One data lake, no copies",
+      "ctaTry": "Try it free",
+      "note": "Free up to 6,000 images, one seat",
+      "search": "Images similar to the selected crack",
+      "found": "51 found",
+      "imgAlt": "Similarity search results: cracks in concrete ranked by score"
+    },
+    "steps": {
+      "title": "One dataset, from bucket to campaign",
+      "navLabel": "Steps",
+      "connect": {
+        "nav": "Connect",
+        "title": "Connect your buckets, nothing moves",
+        "body": "Amazon S3, Google Cloud Storage, Azure Blob, or Picsellia storage in an EU region. Images and video are indexed once with their tags, custom metadata and EXIF, GPS included",
+        "link": "Explore the data lake",
+        "imgAlt": "A satellite image in the data lake with its metadata: region, season, sensor and acquisition date"
+      },
+      "find": {
+        "nav": "Find",
+        "title": "Find what to label by example or by words",
+        "body": "OpenCLIP embeddings power similarity search, text-to-image search and a UMAP map of your data, with clusters and outliers you can select",
+        "imgAlt": "Data lake of satellite images next to their UMAP embedding map"
+      },
+      "version": {
+        "nav": "Version",
+        "title": "Freeze it as a dataset version",
+        "body": "A query becomes a dataset, the dataset becomes an immutable version that experiments point to. Fork it to try an idea, split it with a fixed seed, export it as COCO, YOLO, Pascal VOC or semantic masks",
+        "link": "Explore dataset management",
+        "imgAlt": "A dataset version of 700 urban traffic images with their annotations"
+      },
+      "label": {
+        "nav": "Label",
+        "title": "Label it with AI assistance",
+        "body": "Classification, boxes, polygons, masks, points, lines, keypoints and video tracks, drafted by an AI model and corrected by your team",
+        "link": "Explore the labeling tool"
+      },
+      "review": {
+        "nav": "Review",
+        "title": "Run it as a campaign with review steps",
+        "body": "Annotation and review steps with their own sample rates, issues pinned on the image, external annotators who only see their tasks, and throughput per person",
+        "imgAlt": "Campaign workflow with an annotation step, a review step and done"
+      }
+    },
+    "compare": {
+      "title": "Data engine and labeling tool compared",
+      "colUs": "Picsellia Data Engine",
+      "colThem": "Standalone labeling tool",
+      "rows": [
+        { "label": "Where images live", "us": "Indexed in your bucket or an EU data lake", "them": "Uploaded into each labeling project" },
+        { "label": "Finding what to label", "us": "Similarity, text and metadata search", "them": "Folders and filenames" },
+        { "label": "Versions", "us": "Immutable, forkable dataset versions", "them": "Exports saved by hand" },
+        { "label": "After labeling", "us": "The same versions feed training and evaluation", "them": "Export, convert, re-import" },
+        { "label": "Production feedback", "us": "Reviewed predictions return to the lake", "them": "Separate tooling" }
+      ]
+    },
+    "faq": {
+      "title": "Questions about the Data Engine",
+      "items": [
+        { "question": "What is a computer vision data engine?", "answer": "The part of the stack that stores visual data, makes it searchable, turns it into labeled and versioned datasets, and feeds those datasets to training. In Picsellia it covers the data lake, embedding search, dataset versioning, the labeling tool and annotation campaigns" },
+        { "question": "Which annotation types does the labeling tool support?", "answer": "Classification, bounding boxes, polygons, masks, points, lines, keypoints with skeletons, and tracks on video" },
+        { "question": "Can I import existing annotations?", "answer": "Yes. Import COCO, Pascal VOC, YOLO and ViaLabel. Export COCO, YOLO, Pascal VOC and semantic masks" },
+        { "question": "Do my images have to leave my cloud?", "answer": "No. The data lake can sit on your own S3, Google Cloud Storage or Azure bucket, and Picsellia indexes the images where they are" },
+        { "question": "Can external annotators work on our data?", "answer": "Yes. Add them as Labelers: they only see the campaign tasks assigned to them" },
+        { "question": "Is there a free version?", "answer": "Yes. The free tier of the Data Engine covers up to 6,000 images for one user" }
+      ]
+    },
+    "cta": {
+      "title": "Point us at a bucket and see what's in it",
+      "bucket": "s3://your-bucket/line-3/"
+    }
+  }
+}

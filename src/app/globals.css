@@ -1,5 +1,131 @@
 @import "tailwindcss";
 
+/* Website v2 design tokens (design handoff 2026-12). Old variables in
+   :root below stay for legacy pages until they are restyled. */
+@theme {
+    --color-ink-950: #0A0A0A;
+    --color-ink-900: #0E0E0E;
+    --color-ink-850: #111111;
+    --color-ink-800: #171717;
+    --color-ink-750: #1F1F1F;
+    --color-ink-line: #262626;
+    --color-ink-line-2: #3F3F46;
+    --color-paper: #FFFFFF;
+    --color-paper-50: #FAFAF9;
+    --color-paper-100: #F3F4F6;
+    --color-paper-200: #F7F7F5;
+    --color-paper-line: #E5E7EB;
+    --color-grey-300: #D1D5DB;
+    --color-grey-400: #9CA3AF;
+    --color-grey-500: #6B7280;
+    --color-grey-600: #4B5563;
+    --color-grey-700: #374151;
+    --color-accent: #1ADE84;
+    --color-use: #1FC7FF;
+    --color-warn: #F59E0B;
+    --color-live: #EF4444;
+
+    --container-site: 1280px;
+
+    --animate-drift: drift 60s ease-in-out infinite alternate;
+    --animate-pop: pop 9s ease-out infinite both;
+    --animate-pcs-up: pcsUp 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    --animate-blink: blink 1.4s steps(1) infinite;
+
+    @keyframes drift {
+        from { transform: translate3d(0, 0, 0); }
+        to { transform: translate3d(-2.5%, -4%, 0); }
+    }
+    @keyframes pop {
+        0% { opacity: 0; transform: scale(1.08); }
+        10% { opacity: 1; transform: scale(1); }
+        80% { opacity: 1; }
+        92% { opacity: 0; }
+        100% { opacity: 0; }
+    }
+    @keyframes pcsUp {
+        from { opacity: 0; transform: translateY(18px); }
+        to { opacity: 1; transform: none; }
+    }
+    @keyframes blink {
+        0%, 60% { opacity: 1; }
+        61%, 100% { opacity: 0.25; }
+    }
+}
+
+@theme inline {
+    --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* The site nav overlays the top of every page, so each hero reserves
+   this space with the pt-nav utility (the v2 hero components do it). */
+:root {
+    --nav-h: 84px;
+}
+@media (min-width: 1024px) {
+    :root {
+        --nav-h: 92px;
+    }
+}
+@utility pt-nav {
+    padding-top: var(--nav-h);
+}
+
+/* Handoff motion utilities, all disabled under prefers-reduced-motion. */
+@utility pcs-in {
+    animation: var(--animate-pcs-up);
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+@utility pcs-d1 {
+    animation-delay: 0.12s;
+}
+@utility pcs-d2 {
+    animation-delay: 0.24s;
+}
+@utility pcs-mosaic {
+    animation: var(--animate-drift);
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+@utility pcs-pop {
+    animation: var(--animate-pop);
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+        opacity: 1;
+    }
+}
+@utility pcs-blink {
+    animation: var(--animate-blink);
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+@utility pcs-card {
+    transition: transform 0.25s ease;
+    & img {
+        transition: transform 0.6s ease;
+    }
+    &:hover {
+        transform: translateY(-2px);
+    }
+    &:hover img {
+        transform: scale(1.03);
+    }
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+        & img {
+            transition: none;
+        }
+        &:hover,
+        &:hover img {
+            transform: none;
+        }
+    }
+}
+
 @layer base {
     :root {
         /* Picsellia Brand Colors */
@@ -121,29 +247,13 @@
         padding: 0;
         width: 100%;
         min-height: 100vh;
-        background-color: var(--background);
-        color: var(--foreground);
-        font-family:
-            -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
-            sans-serif;
+        background-color: #ffffff;
+        color: #171717;
+        font-family: var(--font-sans);
         font-size: 16px;
         line-height: 1.6;
         -webkit-font-smoothing: antialiased;
         -moz-osx-font-smoothing: grayscale;
-    }
-
-    /* Textured background overlay */
-    body::before {
-        content: "";
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        pointer-events: none;
-        z-index: 9999;
-        opacity: 0.03;
-        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
     }
 
     main {
@@ -163,7 +273,7 @@
         font-weight: 600;
         line-height: 1.2;
         letter-spacing: -0.02em;
-        color: var(--label);
+        color: inherit;
     }
 
     h1 {
@@ -180,7 +290,7 @@
     }
 
     p {
-        color: var(--secondary-label);
+        color: inherit;
     }
 
     a {
@@ -206,7 +316,6 @@
     --color-muted: var(--muted);
     --color-border: var(--border);
     --color-card: var(--card);
-    --color-accent: var(--accent);
     --color-label: var(--label);
     --color-secondary-label: var(--secondary-label);
     --color-tertiary-label: var(--tertiary-label);
@@ -380,7 +489,7 @@
         color: var(--picsellia-blue);
     }
 
-    /* Card without lift — for static/non-interactive cards */
+    /* Card without lift, for static/non-interactive cards */
     .card-static {
         background-color: var(--card);
         border: 1px solid var(--border);

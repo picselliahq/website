@@ -1,0 +1,23 @@
+{"v2_use_pharma": {
+  "meta": {"title": "Video analytics for pharma packaging lines | Picsellia Use", "description": "Picsellia Use watches filling, capping and packaging stations through the cameras you already have. Every deviation is timestamped, filmed and given a reference your quality team can file"},
+  "bc": {"use": "Picsellia Use", "pharma": "Pharma"},
+  "badge": "Picsellia Use",
+  "hero": {"title": "Video analytics for pharma packaging lines", "lede": "Picsellia Use watches filling, capping and packaging stations through the cameras you already have. Every deviation is timestamped, filmed and given a reference your quality team can file", "secondary": "See how Picsellia Use works", "cam": "Cam 02 · Live", "station": "Capping station", "zone": "Capping zone", "warn": "Warning", "alert": "Capping station: 6 bottles still for 20 s", "clip": "Clip from 10 s before to 10 s after"},
+  "checks": {"title": "Four checks on a filling and packaging line", "lede": "Four examples from packaging and filling. Picsellia Use learns your own objects first, then you write the rules in your words", "kicker": "Rule, written in one sentence",
+    "r1": {"title": "Accumulation at capping", "zone": "Capping zone", "rule": "\"At <u>the capping station</u>, at least <u>6 bottles</u> still for <u>20 seconds</u> raises <u>a warning, with its clip</u>\""},
+    "r2": {"title": "Empty feeder", "zone": "Feeder bowl", "rule": "\"At <u>the tablet feeder</u>, <u>no tablets</u> in the bowl for <u>30 seconds</u> raises <u>an alert</u>\""},
+    "r3": {"title": "Line clearance", "batch": "Batch 2611 ended at 14:02", "conveyor": "Outfeed conveyor", "left": "1 vial left on the line", "rule": "\"After <u>the batch ends</u>, <u>any vial</u> seen on <u>the outfeed conveyor</u> raises <u>a line clearance alert</u>\""},
+    "r4": {"title": "Airlock doors", "gradeC": "Grade C", "gradeB": "Grade B", "open": "Door open 74 s", "rule": "\"At <u>airlock B</u>, <u>the door open</u> for more than <u>60 seconds</u> raises <u>a warning</u>\""}},
+  "evidence": {"title": "Evidence for every deviation", "lede": "Each alert carries its clip, its timestamp and the rule and model versions that raised it. Your quality team quotes the reference in the deviation report and anyone can replay what happened",
+    "frames": ["−10 s", "−5 s", "0 s", "+5 s", "+10 s"],
+    "rows": {"ref": {"label": "Reference", "value": "OBS-3104"}, "station": {"label": "Station", "value": "Capping, line 2"}, "time": {"label": "Time", "value": "Tuesday 02:14:07"}, "rule": {"label": "Rule", "value": "Accumulation at capping, version 3"}, "model": {"label": "Model", "value": "Bottles and caps, version 5"}}},
+  "privacy": {"title": "No face recognition. No operator identification", "body": "Picsellia Use detects objects and events, never who someone is. Footage stays on the machine in your plant"},
+  "diag": {"title": "A diagnostic on one packaging station", "d": {"title": "Diagnostic", "body": "Send us 24 hours of footage from one station and name the object that matters. We train a model on it, run Picsellia Use on your footage and walk you through what it found"}, "w": {"title": "Workshop", "body": "We sit down with your teams, pick the station, choose the objects to learn and write the first rules together"}, "pilot": "Then a pilot on one line for up to six weeks, with success criteria written before it starts"},
+  "faq": {"title": "Pharma questions", "items": [
+    {"q": "Does Picsellia Use replace our inspection systems?", "a": "No. It watches the flow around your machines: stops, accumulations and items left behind. Release decisions stay with your systems and your people"},
+    {"q": "Do we need new cameras?", "a": "No. Picsellia Use works with the cameras already installed on your lines"},
+    {"q": "Where does the footage go?", "a": "Nowhere. It stays on the machine in your plant, and nothing is sent outside unless you decide it"},
+    {"q": "Can we trace which rule raised an alert?", "a": "Yes. Rules and models are versioned, and every alert shows the versions that raised it"},
+    {"q": "How fast can we start?", "a": "Picsellia Use is up and running within 3 days"}]},
+  "cta": {"title": "A clip and a reference for every deviation"}
+}}

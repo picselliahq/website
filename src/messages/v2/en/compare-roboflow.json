@@ -1,0 +1,111 @@
+{
+  "v2_compare_roboflow": {
+    "hero": {
+      "breadcrumb": "Compare / Picsellia vs Roboflow",
+      "title": "A Roboflow alternative for models in production",
+      "lede": "Roboflow is a fast way from images to a deployed model, with a large public dataset hub and an active community. Picsellia is built for industrial teams who run computer vision for years, on their own data and infrastructure, built and supported in Europe",
+      "freeTier": "Try the Free Tier",
+      "updated": "Last updated November 2026, from public documentation"
+    },
+    "screens": {
+      "title": "Picsellia, from the data lake to production",
+      "items": [
+        { "caption": "Data lake and embeddings", "alt": "Data lake and embeddings screen in Picsellia" },
+        { "caption": "Labeling", "alt": "Labeling screen in Picsellia" },
+        { "caption": "Experiments", "alt": "Experiments screen in Picsellia" },
+        { "caption": "Deployments", "alt": "Deployments screen in Picsellia" }
+      ]
+    },
+    "lifecycle": {
+      "title": "Where each one fits in the lifecycle",
+      "stages": ["Data lake and curation", "Annotation", "Training", "Model registry", "Deployment", "Monitoring"],
+      "picsellia": "Picsellia",
+      "roboflow": "Roboflow",
+      "covered": "Covered",
+      "partly": "Partly",
+      "partlyAria": "Partly covered",
+      "other": "Another tool",
+      "otherAria": "Not covered",
+      "note": "Roboflow covers data preparation, training and deployment, with monitoring on its Enterprise plans"
+    },
+    "differ": {
+      "title": "Where the two platforms differ",
+      "items": [
+        { "title": "Your storage, your data lake", "body": "Connect Amazon S3, Google Cloud Storage or Azure Blob and nothing moves. Search the lake by metadata, embeddings and words before you label anything" },
+        { "title": "Every model tied to its data", "body": "Datasets are versioned and every model version points to the dataset it learned from, so any result can be traced back and reproduced" },
+        { "title": "Your training code, our GPUs or yours", "body": "Run your own code or our pipelines, track experiments, and register the best run with its parameters and metrics" },
+        { "title": "Production feeds the next model", "body": "Production predictions are watched for drift, reviewed by your experts and turned into the next training set" },
+        { "title": "The whole platform on your site", "body": "Data lake, labeling, training and serving installed on your infrastructure or air-gapped, by our team" },
+        { "title": "European vendor", "body": "ISO 27001:2022 certified, hosting in an EU region, on-prem on request" }
+      ]
+    },
+    "features": {
+      "title": "Feature by feature",
+      "picsellia": "Picsellia",
+      "roboflow": "Roboflow",
+      "groups": [
+        { "name": "Data", "rows": [
+          { "label": "Storage", "picsellia": "Connect Amazon S3, Google Cloud Storage or Azure Blob, nothing moves", "roboflow": "Upload to Roboflow projects or connect your sources" },
+          { "label": "Public datasets", "picsellia": "Bring your own data", "roboflow": "Roboflow Universe, a large hub of public datasets" },
+          { "label": "Dataset versioning", "picsellia": "Every dataset versioned, every model tied to its version", "roboflow": "Dataset versions per project" }
+        ] },
+        { "name": "Annotation", "rows": [
+          { "label": "AI-assisted labeling", "picsellia": "Pre-annotation with your own models and foundation models", "roboflow": "Assisted labeling, including SAM-based tools" },
+          { "label": "Review workflows", "picsellia": "Campaigns with annotation and review steps and sample rates", "roboflow": "Assignments and review" }
+        ] },
+        { "name": "Training", "rows": [
+          { "label": "Training", "picsellia": "Our pipelines or your own code, on our GPUs or your cloud", "roboflow": "Hosted training on Roboflow architectures" },
+          { "label": "Experiment tracking", "picsellia": "Metrics, artifacts and logs for every run", "roboflow": "Training results per model version" }
+        ] },
+        { "name": "Deployment and monitoring", "rows": [
+          { "label": "Serving", "picsellia": "Any model version on GPU or CPU, with ONNX Runtime, TensorRT or PyTorch", "roboflow": "Hosted API, dedicated deployments and self-hosted Inference, open source" },
+          { "label": "Production loop", "picsellia": "Drift watched on production predictions, reviewed predictions feed the next training", "roboflow": "Active learning from production on Enterprise plans" }
+        ] },
+        { "name": "Enterprise", "rows": [
+          { "label": "On-prem and offline", "picsellia": "The whole platform on your infrastructure, including air-gapped", "roboflow": "Self-hosted Inference, with offline mode and VPC on Enterprise plans" },
+          { "label": "Security", "picsellia": "ISO 27001:2022, SSO with SAML, audit logs", "roboflow": "SOC 2 Type II, HIPAA compliant infrastructure" }
+        ] }
+      ],
+      "note": "Roboflow details come from its public documentation in November 2026. Check current options with Roboflow"
+    },
+    "choose": {
+      "title": "Choose Roboflow if",
+      "items": [
+        "You want a first model working this week, from a public dataset or a few hundred images",
+        "Your team relies on the public dataset hub and the community tutorials",
+        "You prefer hosted training on ready-made architectures to your own training code",
+        "Your main need is deploying models to edge devices with Inference"
+      ]
+    },
+    "move": {
+      "title": "Moving from Roboflow",
+      "steps": [
+        "Export your datasets from Roboflow as COCO, YOLO or Pascal VOC",
+        "Import them into Picsellia with your label map, and connect your bucket for the raw images",
+        "Train a first model on the new dataset version and compare it with your current baseline",
+        "Plug your production predictions in with the SDK to close the loop"
+      ],
+      "diagramAria": "Export from Roboflow, convert through a standard format, import into the Picsellia data lake and datasets",
+      "from": "Roboflow",
+      "fromSub": "your projects and labels",
+      "to": "Picsellia",
+      "toSub": "data lake, dataset versions, ontology"
+    },
+    "logos": "Teams running computer vision in production on Picsellia",
+    "faq": {
+      "title": "Picsellia and Roboflow, common questions",
+      "items": [
+        { "question": "What is the main difference between Picsellia and Roboflow?", "answer": "Roboflow is built to get from images to a deployed model fast, with hosted training and a large public dataset hub. Picsellia is built for industrial teams who run models for years: a data lake on their own storage, versioned datasets, their own training code, monitoring and retraining, on-prem when needed" },
+        { "question": "Is Picsellia a good Roboflow alternative for enterprise teams?", "answer": "Yes, for teams who need their data to stay in their storage, their own training code, traceability from image to model, and a platform installed on their infrastructure" },
+        { "question": "Can I migrate my datasets from Roboflow to Picsellia?", "answer": "Yes. Export your datasets from Roboflow as COCO, YOLO or Pascal VOC and import them in Picsellia. Our team can run the first project with you" },
+        { "question": "Can Picsellia run on-prem?", "answer": "Yes. Picsellia runs in an EU region, in hybrid mode with your storage and GPUs, on your own infrastructure, or fully air-gapped" },
+        { "question": "Can we keep our own training code?", "answer": "Yes. Run your own code or our pipelines, on our GPUs or your cloud, and register the best run with its dataset version" },
+        { "question": "Is Picsellia suitable for regulated industries?", "answer": "Yes. Picsellia is ISO 27001:2022 certified, a European vendor with EU hosting, and keeps the lineage from every image to every model version" }
+      ]
+    },
+    "cta": {
+      "title": "Take your models from prototype to production",
+      "lede": "Bring one project. We look at it with your team and tell you whether Picsellia is the right move"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "v2_blog_category": {
+    "breadcrumbBlog": "Blog",
+    "breadcrumbCategory": "Category",
+    "count": "{count, plural, one {# post} other {# posts}}",
+    "readTime": "{date} · {time}",
+    "pills": {
+      "all": "All",
+      "computerVision": "Computer vision",
+      "mlops": "MLOps",
+      "dataManagement": "Data management",
+      "product": "Product",
+      "customerStories": "Customer stories",
+      "news": "News"
+    },
+    "descriptions": {
+      "mlops": "How to version, train, deploy and monitor computer vision models without losing track of which data made which model"
+    },
+    "listTitle": "All {category} posts",
+    "newsletter": {
+      "title": "New {category} posts, in your inbox",
+      "label": "Work email",
+      "placeholder": "you@company.com",
+      "submit": "Subscribe"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "v2_free_tier": {
+    "meta": {
+      "title": "Free tier",
+      "description": "The full Data Engine for one person: data lake, embedding search, dataset versions and labeling. Bring a real sample and see what's in it"
+    },
+    "bc": { "developers": "Developers", "current": "Free tier" },
+    "hero": {
+      "title": "Free Data Engine for up to 6,000 images",
+      "lede": "The full Data Engine for one person: data lake, embedding search, dataset versions and labeling. Bring a real sample and see what's in it",
+      "cta": "Start free",
+      "secondary": "See what's included"
+    },
+    "card": {
+      "label": "Free tier",
+      "number": "6,000",
+      "unit": "images in your data lake",
+      "f1": "One seat",
+      "f2": "Data Engine included",
+      "f3": "Hosted in an EU region"
+    },
+    "try": {
+      "title": "Three things to try in your first hour",
+      "search": { "query": "Images like this one", "ranked": "ranked by similarity" },
+      "t1": { "title": "Find the look-alikes", "body": "Pick one image and get every similar one, ranked. Near-duplicates, the same defect seen twice, the frames that leak between train and test" },
+      "mapLabel": "Clusters of images and a few outliers on an embedding map",
+      "t2": { "title": "See the shape of your data", "body": "Turn on embeddings and the map shows clusters, outliers and the cases you have too few of" },
+      "versions": {
+        "title": "Dataset versions",
+        "v3": "v3 · train", "v3n": "4,200 images",
+        "v2": "v2 · train", "v2n": "3,850 images",
+        "v1": "v1 · train", "v1n": "2,900 images"
+      },
+      "t3": { "title": "Freeze a version, then label it", "body": "Build a dataset from a query, version it and annotate it in the same place, with AI assistance" }
+    },
+    "included": {
+      "title": "What's in the free tier",
+      "colFree": "Free tier",
+      "colPlatform": "Picsellia Platform",
+      "yes": "Included",
+      "no": "Not included",
+      "images": { "label": "Images", "free": "Up to 6,000", "platform": "At your scale" },
+      "seats": { "label": "Seats", "free": "1", "platform": "Your whole team, with roles" },
+      "engine": { "label": "Data lake, embedding search, dataset versions, labeling" },
+      "campaigns": { "label": "Annotation campaigns with review steps" },
+      "training": { "label": "Training, experiments and evaluation" },
+      "deploy": { "label": "Deployment and model monitoring" },
+      "hosting": { "label": "Hosting", "free": "Picsellia cloud, EU region", "platform": "EU cloud, your cloud or on-prem" },
+      "support": { "label": "Support", "free": "Documentation", "platform": "Our engineers, directly" }
+    },
+    "faq": {
+      "title": "Free tier questions",
+      "q1": "Is the free tier really the full Data Engine?",
+      "a1": "Yes: data lake, embedding search, dataset versions and labeling. Training, deployment and monitoring are part of the paid platform",
+      "q2": "Can my team join?",
+      "a2": "The free tier is one seat. To work as a team, with roles and review steps, talk to us",
+      "q3": "Where is my data hosted?",
+      "a3": "In Picsellia's cloud, in an EU region. You can delete any image, or all of them, from the app"
+    },
+    "cta": {
+      "title": "Beyond 6,000 images or one seat",
+      "lede": "The next step is a pilot on your real volume, with your team and your infrastructure",
+      "engage": "See how we engage"
+    }
+  }
+}

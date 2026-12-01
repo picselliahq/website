@@ -1,0 +1,79 @@
+{
+  "v2_ai_factory": {
+    "metadata": {
+      "title": "AI Factory",
+      "description": "Train with our pipelines or your own code, on our GPUs or your cloud. The best run goes to the registry with its dataset version, parameters and metrics attached"
+    },
+    "hero": {
+      "bcPlatform": "Platform",
+      "bcHere": "AI Factory",
+      "title": "Model training and experiment tracking for computer vision",
+      "lede": "Train with our pipelines or your own code, on our GPUs or your cloud. The best run goes to the registry with its dataset version, parameters and metrics attached",
+      "docs": "Read the docs",
+      "steps": {
+        "train": { "title": "Train", "sub": "your pipelines or ours" },
+        "track": { "title": "Track", "sub": "every run, every metric" },
+        "evaluate": { "title": "Evaluate", "sub": "image by image" },
+        "registry": { "title": "Registry", "sub": "one call, full lineage" },
+        "automate": { "title": "Automate", "sub": "retrain from production" }
+      }
+    },
+    "train": {
+      "title": "Choose how much of the training you control",
+      "modes": {
+        "nocode": { "title": "No code", "body": "Pick a ready-made pipeline in the app, set the parameters, launch. Ultralytics YOLO for detection, segmentation and classification, SAM2, Grounding DINO, CLIP" },
+        "sdk": { "title": "Python SDK", "body": "Create experiments and launch runs from your scripts, notebooks or CI" },
+        "own": { "title": "Your own pipeline", "body": "Package your training code as steps with CV Engine, test it locally, run it on a GPU with one command" }
+      },
+      "gpuTitle": "Our NVIDIA A100s",
+      "gpuBody": "Allocated in one click and shut down when the run ends. CUDA environments and job queues are handled",
+      "awsTitle": "Or your AWS SageMaker account",
+      "awsBody": "Your instances and your bill. Picsellia orchestrates the runs and logs the results",
+      "frameworks": "Works with PyTorch, TensorFlow, Ultralytics and Hugging Face"
+    },
+    "track": {
+      "title": "Log everything, then compare runs side by side",
+      "lede": "Scalars, curves, images, tables, confusion matrices and artifacts, next to the dataset version each run trained on. When a score moves, you see which change moved it",
+      "lossAlt": "Training loss curve going down over 29 epochs",
+      "dashAlt": "Experiment dashboard with mAP values, per-class metrics, curves and prediction samples"
+    },
+    "evaluate": {
+      "title": "Error analysis on every image the model got wrong",
+      "lede": "mAP, precision and recall are computed for boxes, polygons, classifications and keypoints. Then filter by score, label or metadata and open each image the model got wrong",
+      "alt": "Evaluation of a segmentation model on strawberry images"
+    },
+    "registry": {
+      "title": "Model registry with full lineage",
+      "lede": "Export the best run as a model version. The version number increments, and anyone can walk back from a prediction to the images it learned from",
+      "items": {
+        "dataset": { "title": "Dataset version", "sub": "the exact images and labels" },
+        "experiment": { "title": "Experiment", "sub": "parameters, metrics, artifacts" },
+        "model": { "title": "Model version", "sub": "weights, framework, Docker" },
+        "deployment": { "title": "Deployment", "sub": "served and monitored" }
+      }
+    },
+    "automate": {
+      "title": "Production data becomes training data",
+      "lede": "Reviewed predictions flow into a dataset version. When enough pile up, a training starts on its own, and the new model proves itself next to the current one before it takes over",
+      "retrainTitle": "Retrain when your reviewers say so",
+      "retrainBody": "Set a threshold of reviewed predictions and the training parameters once",
+      "retrainAlt": "Continuous training settings with a feedback loop trigger and a threshold",
+      "promoteTitle": "Promote a model after its shadow run",
+      "promoteBody": "The new version predicts on the same live images as the champion, and only the champion's answers are used",
+      "promoteAlt": "Deployment with a champion model, a shadow model and a Promote button"
+    },
+    "faq": {
+      "items": [
+        { "question": "Can training run on our own infrastructure?", "answer": "Yes. Connect your AWS SageMaker account: your instances and your bill, Picsellia orchestrates and logs" },
+        { "question": "Do we have to change our training scripts?", "answer": "No. Add a few SDK calls to log metrics and artifacts, or plug MLflow in" }
+      ]
+    },
+    "cta": {
+      "window": "New experiment",
+      "title": "Bring a dataset and a metric to beat",
+      "dataset": "Dataset: yours",
+      "metric": "Metric: the one your team watches",
+      "status": "Status: ready to launch"
+    }
+  }
+}

@@ -1,140 +1,90 @@
-import Link from "next/link";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import SmartLink from "@/components/v2/SmartLink";
+import Container from "@/components/v2/Container";
+import LanguageSwitcher from "./LanguageSwitcher";
 
-const footerLinkData = {
-  product: [
-    { key: "overview", href: "/product-overview" },
-    { key: "datalake", href: "/datalake" },
-    { key: "datasetManagement", href: "/dataset-management" },
-    { key: "labelingTool", href: "/labeling-tool" },
-    { key: "aiLaboratory", href: "/ai-laboratory" },
-    { key: "modelDeployment", href: "/model-deployment" },
-    { key: "modelMonitoring", href: "/model-monitoring" },
-  ],
-  solutions: [
-    { key: "manufacturing", href: "/industry/manufacturing" },
-    { key: "energy", href: "/industry/energy" },
-    { key: "agriculture", href: "/industry/agriculture" },
-    { key: "wasteManagement", href: "/industry/waste-management" },
-    { key: "aerospace", href: "/industry/aerospace" },
-    { key: "defense", href: "/industry/defense" },
-  ],
-  resources: [
-    { key: "blog", href: "/blog" },
-    { key: "mlopsGuide", href: "/post/mlops-for-computer-vision-complete-guide" },
-    { key: "useCases", href: "/use-cases" },
-    { key: "documentation", href: "https://documentation.picsellia.com" },
-    { key: "faq", href: "/faq" },
-    { key: "compareHub", href: "/compare" },
-    { key: "vsRoboflow", href: "/compare/roboflow" },
-    { key: "vsLabelbox", href: "/compare/labelbox" },
-    { key: "vsEncord", href: "/compare/encord" },
-  ],
-  company: [
-    { key: "about", href: "/about-us" },
-    { key: "contact", href: "/contact" },
-    { key: "pricing", href: "/pricing" },
-    { key: "privacy", href: "/privacy" },
-  ],
-};
-
-const sectionKeys = ["product", "solutions", "resources", "company"] as const;
+const COLUMNS: { title: string; links: { key: string; href: string }[] }[] = [
+  {
+    title: "products",
+    links: [
+      { key: "platform", href: "/product-overview" },
+      { key: "use", href: "/use" },
+      { key: "pricing", href: "/pricing" },
+      { key: "engage", href: "/enterprise" },
+    ],
+  },
+  {
+    title: "industries",
+    links: [
+      { key: "manufacturing", href: "/industry/manufacturing" },
+      { key: "energy", href: "/industry/energy" },
+      { key: "aerospace", href: "/industry/aerospace" },
+      { key: "defense", href: "/industry/defense" },
+      { key: "agriculture", href: "/industry/agriculture" },
+      { key: "recycling", href: "/industry/waste-management" },
+    ],
+  },
+  {
+    title: "resources",
+    links: [
+      { key: "documentation", href: "https://documentation.picsellia.com" },
+      { key: "blog", href: "/blog" },
+      { key: "trust", href: "/security" },
+      { key: "vsCvat", href: "/compare/cvat" },
+      { key: "vsEncord", href: "/compare/encord" },
+      { key: "vsRoboflow", href: "/compare/roboflow" },
+      { key: "vsLabelbox", href: "/compare/labelbox" },
+    ],
+  },
+  {
+    title: "company",
+    links: [
+      { key: "about", href: "/about-us" },
+      { key: "customers", href: "/use-cases" },
+      { key: "careers", href: "/about-us" },
+      { key: "contact", href: "/contact" },
+    ],
+  },
+];
 
 export default function Footer() {
-  const t = useTranslations("footer");
-
+  const t = useTranslations("v2_common");
   return (
-    <footer className="border-t border-[var(--border)]">
-      <div className="max-w-6xl mx-auto px-6 py-16">
-        <div className="grid grid-cols-2 md:grid-cols-6 gap-8">
-          {/* Brand */}
-          <div className="col-span-2">
-            <Link href="/" className="flex items-center mb-4">
-              <Image
-                src="/images/Full_logo_white.svg"
-                alt="Picsellia"
-                width={103}
-                height={24}
-                className="h-6 w-auto"
-              />
-            </Link>
-            <p className="text-sm text-[var(--secondary-label)] max-w-xs mb-6">
-              {t("tagline")}
-            </p>
-            <div className="flex gap-4">
-              <a
-                href="https://github.com/picselliahq"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[var(--system-gray)] hover:text-[var(--label)] transition-colors"
-              >
-                <svg
-                  className="w-5 h-5"
-                  fill="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
-                </svg>
-              </a>
-              <a
-                href="https://www.linkedin.com/company/picsell-ia"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[var(--system-gray)] hover:text-[var(--label)] transition-colors"
-              >
-                <svg
-                  className="w-5 h-5"
-                  fill="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                </svg>
-              </a>
-            </div>
+    <footer className="border-t border-ink-line bg-ink-800 text-grey-400">
+      <Container className="flex flex-col gap-14 pt-16 pb-10 md:pt-[72px]">
+        <div className="grid grid-cols-2 gap-10 md:flex md:flex-wrap md:justify-between md:gap-12">
+          <div className="col-span-2 flex flex-col gap-4 md:flex-[1_1_260px]">
+            <Image src="/v2/img/picsellia-2.svg" alt={t("logoAlt")} width={116} height={26} className="block h-[26px] w-auto self-start" />
+            <span className="max-w-[280px] text-sm leading-[1.6]">{t("footer.tagline")}</span>
           </div>
-
-          {/* Links */}
-          {sectionKeys.map((sectionKey) => (
-            <div key={sectionKey}>
-              <h4 className="text-sm font-medium text-[var(--label)] mb-4">
-                {t(`sections.${sectionKey}`)}
-              </h4>
-              <ul className="space-y-3">
-                {footerLinkData[sectionKey].map((link) => (
-                  <li key={link.key}>
-                    <Link
-                      href={link.href}
-                      target={
-                        link.href.startsWith("http") ? "_blank" : undefined
-                      }
-                      rel={
-                        link.href.startsWith("http")
-                          ? "noopener noreferrer"
-                          : undefined
-                      }
-                      className="text-sm text-[var(--secondary-label)] hover:text-[var(--label)] transition-colors"
-                    >
-                      {t(`links.${link.key}`)}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+          {COLUMNS.map((col) => (
+            <div key={col.title} className="flex flex-col gap-3 text-sm md:flex-[0_1_160px]">
+              <span className="text-white">{t(`footer.${col.title}`)}</span>
+              {col.links.map((l) => (
+                <SmartLink key={l.key} href={l.href} newTab={false} className="text-grey-400 transition-colors hover:text-white">
+                  {t(`footer.${l.key}`)}
+                </SmartLink>
+              ))}
             </div>
           ))}
         </div>
-
-        {/* Bottom */}
-        <div className="mt-16 pt-8 border-t border-[var(--border)] flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-[var(--tertiary-label)]">
-            &copy; {new Date().getFullYear()} Picsellia. {t("copyright")}
-          </p>
-          <div className="flex items-center gap-2 text-sm text-[var(--tertiary-label)]">
-            <span className="w-2 h-2 rounded-full bg-[var(--picsellia-green)]"></span>
-            {t("isoCertified")}
-          </div>
+        <div className="flex flex-col gap-4 border-t border-ink-line pt-6 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+          <span className="flex flex-wrap items-center gap-5">
+            <span>{t("footer.copyright")}</span>
+            <SmartLink href="/privacy" className="hover:text-white">
+              {t("footer.privacy")}
+            </SmartLink>
+            <SmartLink href="/cookies" className="hover:text-white">
+              {t("footer.cookies")}
+            </SmartLink>
+            <span className="-ml-2.5 [&_button]:text-grey-400 [&_button:hover]:text-white">
+              <LanguageSwitcher />
+            </span>
+          </span>
+          <span>{t("footer.legal")}</span>
         </div>
-      </div>
+      </Container>
     </footer>
   );
 }

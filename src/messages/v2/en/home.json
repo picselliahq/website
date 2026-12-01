@@ -1,0 +1,63 @@
+{
+  "v2_home": {
+    "hero": {
+      "title": "Computer vision at industrial scale, <muted>under your control</muted>",
+      "lede": "We run computer vision for industrial teams, wherever their data has to stay",
+      "aside": "European company · ISO 27001:2022",
+      "labels": {
+        "bottle": "bottle",
+        "aircraft": "aircraft",
+        "car_body": "car_body",
+        "blade_crack": "blade_crack",
+        "pet_bottle": "pet_bottle",
+        "metal_can": "metal_can",
+        "harvester": "harvester",
+        "tower": "tower"
+      }
+    },
+    "pillars": {
+      "p1": { "title": "Your data stays where you decide", "body": "An EU region, your own cloud, your data center or a machine with no network. Where it runs is your call, and it never changes what you own" },
+      "p2": { "title": "Made for production volumes", "body": "A demo runs on a hundred images. Picsellia is built for the millions that come after" },
+      "p3": { "title": "Your constraints set the architecture", "body": "Security rules, network limits, procurement channels, works councils. We start from them, then design the system" }
+    },
+    "industries": {
+      "title": "Industries we work in",
+      "manufacturing": { "label": "Manufacturing", "alt": "Car bodies and robots on an assembly line" },
+      "energy": { "label": "Energy & utilities", "alt": "Solar panels and wind turbines" },
+      "aerospace": { "label": "Aerospace", "alt": "Aircraft on the apron during an inspection" },
+      "agriculture": { "label": "Agriculture", "alt": "Combine harvester in a field" },
+      "recycling": { "label": "Waste & recycling", "alt": "Sorting conveyor in a recycling plant" }
+    },
+    "results": {
+      "title": "Results from customer projects",
+      "r1": { "industry": "Energy", "title": "Power grid inspection by helicopter", "metric": "10 TB of new imagery every week, ingested and versioned", "alt": "Transmission tower and power lines" },
+      "r2": { "industry": "Energy", "title": "Wind turbine inspection by drone", "metric": "Human-level accuracy in 4 months", "alt": "Wind turbine blades seen from below" },
+      "r3": { "industry": "Agriculture", "title": "Drone crop monitoring", "metric": "Retraining cycles down to 48 hours", "alt": "Rows of crops in a field" },
+      "r4": { "industry": "Aerospace", "title": "Aircraft landing navigation", "metric": "20+ engineers on the same data and models", "alt": "Aircraft landing gear on a runway" }
+    },
+    "deploy": {
+      "title": "Deployment options",
+      "eu": { "title": "EU cloud", "body": "Hosted in an EU region" },
+      "cloud": { "title": "Your cloud", "body": "Your account and your storage" },
+      "dc": { "title": "Your data center", "body": "Installed on your infrastructure" },
+      "offline": { "title": "Offline", "body": "On a single machine, with no network" }
+    },
+    "never": "Some things we will never build. <mark>Face recognition</mark> is one of them",
+    "customers": {
+      "title": "Customers start with one use case",
+      "lede": "Most customers start with a single use case, then add data, teams and models. Several are now on multi-year agreements",
+      "caption": "Teams building with Picsellia"
+    },
+    "team": {
+      "title": "Founded in France by AI engineers",
+      "lede": "The engineers who build your system also support it, for customers across Europe and beyond",
+      "cta": "Join the team",
+      "ceo": { "name": "Thibaut Lucas", "role": "Co-founder · CEO", "alt": "Portrait of Thibaut Lucas" },
+      "cto": { "name": "Pierre-Nicolas Tiffreau", "role": "Co-founder · CTO", "alt": "Portrait of Pierre-Nicolas Tiffreau" }
+    },
+    "cta": {
+      "title": "Tell us your constraints",
+      "lede": "We'll tell you what's possible, and how to prove it on your own data"
+    }
+  }
+}

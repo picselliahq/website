@@ -1,0 +1,17 @@
+{"v2_platform": {
+  "hero": {"eyebrow": "Picsellia Platform", "title": "The European data platform for industrial computer vision", "lede": "Store, search and version every image your models learn from. Train, deploy and monitor them on the same platform", "imgAlt": "Picsellia datalake with a grid of inspection images"},
+  "flow": {"title": "Find the right images in terabytes of footage", "lede": "A new defect, a new site or a new camera means finding the right images and knowing which data trained which model. Picsellia keeps both in one place", "data": "Data", "dataset": "Dataset", "model": "Model", "deployment": "Deployment", "monitoring": "Monitoring", "note": "Predictions reviewed in production become the next training set"},
+  "engines": {"title": "Three engines on one data model", "link": "How the data model works",
+    "data": {"title": "Data Engine", "lede": "Your images and videos in one data lake, searchable, versioned and labeled", "free": "Free up to 6,000 images", "l1": "Datalake", "l2": "Dataset management", "l3": "Labeling tool", "l4": "Annotation campaigns", "imgAlt": "Embeddings viewer grouping similar images"},
+    "ai": {"title": "AI Factory", "lede": "Train and compare models on versioned data, with your own compute or ours", "l1": "Training", "l2": "Experiment tracking", "l3": "Retraining from production", "imgAlt": "Model evaluation comparing predictions with ground truth"},
+    "rel": {"title": "Reliability Engine", "lede": "Serve models, watch them in production and send what they miss back to training", "l1": "Model serving", "l2": "Monitoring and alerts", "imgAlt": "Deployment monitoring chart of outlier scores"}},
+  "cases": {"title": "In production at Pellenc ST and SGS", "read": "Read the story",
+    "pellenc": {"industry": "Waste sorting machines", "name": "Pellenc ST", "metric": "Time to a new model went from 6 to 9 months down to about one month"},
+    "sgs": {"industry": "Testing, inspection, certification", "name": "SGS", "metric": "Model iterations went from three days to one, with a team of four running more than ten projects"}},
+  "deploy": {"title": "Three ways to deploy", "link": "Security and compliance",
+    "saas": {"name": "SaaS", "desc": "Hosted in an EU region, managed by us"},
+    "cloud": {"name": "Your cloud", "desc": "Your storage and compute, with Picsellia on top"},
+    "onprem": {"name": "On-prem", "desc": "On your infrastructure, for data that cannot leave the site"}},
+  "build": {"title": "What a home-built pipeline costs after year one", "lede": "Your team can stitch a pipeline together in a few weeks. Keeping it alive across sites, audits, new cameras and staff turnover is the part we take on", "stackLabel": "Works with your stack", "stack": "PyTorch · TensorFlow · Hugging Face · Amazon S3 · Google Cloud · Azure · SageMaker · Snowflake · Databricks · MLflow · Weights & Biases", "link": "Python SDK and API"},
+  "cta": {"title": "Every project starts with a pilot", "lede": "A fixed scope on your real data, at real volume, with success criteria written before kick-off", "engage": "See how we engage"}
+}}
