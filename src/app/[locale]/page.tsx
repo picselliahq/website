@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { JsonLd, organizationJsonLd, softwareApplicationJsonLd, faqJsonLd, webPageJsonLd } from "@/lib/json-ld";
+import { JsonLd, organizationJsonLd, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
 import { ALL_LOGOS, ButtonLink, CtaBand, HeroFullBleed, LogoWall, Section } from "@/components/v2";
-import HomeMosaic from "@/components/v2/pages/home/HomeMosaic";
+import HomeDatalakeHero from "@/components/v2/pages/home/HomeDatalakeHero";
 
 const PAGE_LAST_UPDATED = "2026-12-01";
 const PAGE = "home";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "home.metadata" });
+  const t = await getTranslations({ locale, namespace: "v2_home.meta" });
   const canonical = localizedUrl("/", locale);
   return {
     title: t("title"),
     description: t("description"),
     alternates: { canonical, languages: localizedAlternates("/") },
-    openGraph: { title: t("ogTitle"), description: t("ogDescription"), url: canonical },
+    openGraph: { title: t("title"), description: t("description"), url: canonical },
   };
 }
 
@@ -51,24 +51,25 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "v2_home" });
   const tc = await getTranslations({ locale, namespace: "v2_common" });
-  const tAbout = await getTranslations({ locale, namespace: "home.about" });
-  const aboutFaqs = ["q1", "q2", "q3"].map((key) => ({
-    question: tAbout(`${key}.question`),
-    answer: tAbout(`${key}.answer`),
-  }));
-  const labelKeys = ["bottle", "aircraft", "car_body", "blade_crack", "pet_bottle", "metal_can", "harvester", "tower"];
-  const labels = Object.fromEntries(labelKeys.map((k) => [k, t(`hero.labels.${k}`)]));
+  const labels = {
+    assembly: t("hero.labels.assembly"),
+    power: t("hero.labels.power"),
+    surface: t("hero.labels.surface"),
+    crops: t("hero.labels.crops"),
+    search: t("hero.labels.search"),
+    aircraft: t("hero.labels.aircraft"),
+  };
 
   return (
     <>
       <JsonLd data={organizationJsonLd(locale)} />
       <JsonLd data={softwareApplicationJsonLd(locale)} />
-      <JsonLd data={faqJsonLd(aboutFaqs, locale)} />
       <JsonLd data={webPageJsonLd("/", PAGE_LAST_UPDATED, locale)} />
 
       <HeroFullBleed
-        background={<HomeMosaic labels={labels} />}
-        overlay="bottom"
+        background={<HomeDatalakeHero labels={labels} />}
+        overlay="none"
+        bgClassName="bg-ink-950"
         title={t.rich("hero.title", { muted: (c) => <span className="text-grey-400">{c}</span> })}
         lede={t("hero.lede")}
         actions={

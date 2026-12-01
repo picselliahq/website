@@ -1,18 +1,20 @@
 {
   "v2_home": {
+    "meta": {
+      "title": "Picsellia - Computer Vision Platform for Industrial Teams",
+      "description": "Picsellia runs computer vision for industrial teams: store and label images, train, deploy and monitor models in SaaS, your cloud or on-prem. ISO 27001:2022."
+    },
     "hero": {
       "title": "Computer vision at industrial scale, <muted>under your control</muted>",
       "lede": "We run computer vision for industrial teams, wherever their data has to stay",
       "aside": "European company · ISO 27001:2022",
       "labels": {
-        "bottle": "bottle",
-        "aircraft": "aircraft",
-        "car_body": "car_body",
-        "blade_crack": "blade_crack",
-        "pet_bottle": "pet_bottle",
-        "metal_can": "metal_can",
-        "harvester": "harvester",
-        "tower": "tower"
+        "assembly": "Assembly lines",
+        "power": "Power lines",
+        "surface": "Surface defects",
+        "crops": "Crop fields",
+        "search": "Similar to: engine fan blade",
+        "aircraft": "Aircraft engines"
       }
     },
     "pillars": {
