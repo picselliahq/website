@@ -155,9 +155,9 @@ export default function Navigation() {
             );
             if (it.key !== "developers") return link;
             return (
-              <div key={it.key} className="group">
+              <div key={it.key} className="group -mb-10 flex pb-10">
                 {link}
-                <div className="invisible absolute inset-x-0 top-full z-50 pt-0 opacity-0 transition-opacity duration-200 motion-reduce:transition-none group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <div className="invisible absolute inset-x-0 top-full z-50 pt-0 opacity-0 transition-[opacity,visibility] delay-100 duration-200 motion-reduce:transition-none group-hover:delay-0 group-focus-within:delay-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                   <div className="border-y border-paper-line bg-paper text-ink-800 shadow-[0_30px_60px_-30px_rgba(10,10,10,0.3)]">
                     <div className="mx-auto grid max-w-site grid-cols-[1.1fr_1fr_1fr_1.25fr] gap-10 px-10 py-10">
                       <div className="flex flex-col gap-3 pr-4">
