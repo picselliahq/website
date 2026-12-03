@@ -19,6 +19,7 @@ export { Chip, ChipRow, ZoneBox, DetectionBox, Pin, LiveTag, AlertCard, type Box
 export { RuleCard, RuleSentence, RuleToken, ruleTags } from "./Rule";
 export { default as CaseCard } from "./CaseCard";
 export { default as StatBars } from "./StatBars";
+export { default as LoopVideo } from "./LoopVideo";
 export { default as CtaBand } from "./CtaBand";
 export { default as FaqSection } from "./FaqSection";
 export { cx } from "./cx";
