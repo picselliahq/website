@@ -14,9 +14,9 @@
       "openMenu": "Open menu",
       "closeMenu": "Close menu",
       "devMenu": {
-        "title": "Developers",
-        "intro": "One SDK and API across data, training and deployment.",
-        "overview": "Developer overview",
+        "title": "Platform",
+        "intro": "The European data platform for industrial computer vision.",
+        "overview": "Platform overview",
         "groupData": "Data",
         "groupModels": "Models",
         "dataEngine": "Data Engine",
@@ -34,7 +34,13 @@
         "reliability": "Reliability Engine",
         "reliabilityDesc": "Deploy, monitor, retrain",
         "freeTier": "Start on the free tier",
-        "docs": "Read the docs"
+        "docs": "Read the docs",
+        "devOverview": "Developer overview",
+        "devOverviewDesc": "Python SDK, REST API, connectors and webhooks",
+        "freeTierShort": "Free tier",
+        "freeTierDesc": "The full Data Engine for one person",
+        "docsDesc": "Guides and API reference",
+        "freeTierShortDesc": "The full Data Engine for one person"
       }
     },
     "cta": {

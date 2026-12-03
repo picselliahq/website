@@ -42,7 +42,7 @@ const DARK_HERO_PATHS = new Set<string>([
   "/blog/category/[slug]",
 ]);
 
-// Feature detail pages listed under the Developers item (desktop dropdown,
+// Feature detail pages listed under the Platform item (desktop dropdown,
 // nested list in the mobile menu).
 const DEV_GROUPS = [
   {
@@ -57,7 +57,6 @@ const DEV_GROUPS = [
   {
     key: "groupModels",
     links: [
-      { key: "dataModel", href: "/data-model" },
       { key: "aiFactory", href: "/ai-factory" },
       { key: "reliability", href: "/reliability-engine" },
     ],
@@ -65,6 +64,13 @@ const DEV_GROUPS = [
 ] as const;
 const DEV_LINKS: readonly (typeof DEV_GROUPS)[number]["links"][number][] = [...DEV_GROUPS[0].links, ...DEV_GROUPS[1].links];
 const DOCS_URL = "https://documentation.picsellia.com";
+
+// Developer resources listed under the Developers item.
+const DEVELOPER_LINKS = [
+  { key: "devOverview", href: "/developers" },
+  { key: "dataModel", href: "/data-model" },
+  { key: "freeTierShort", href: "/trial" },
+] as const;
 
 function isDarkHero(pathname: string) {
   return DARK_HERO_PATHS.has(pathname) || /^\/blog\/category\//.test(pathname);
@@ -76,7 +82,6 @@ const PLATFORM_PATHS = [
   "/datalake",
   "/dataset-management",
   "/labeling-tool",
-  "/data-model",
   "/ai-factory",
   "/reliability-engine",
 ];
@@ -88,7 +93,7 @@ const ITEMS: { key: ItemKey; href: "/product-overview" | "/use" | "/enterprise" 
   { key: "use", href: "/use", match: (p) => p === "/use" || p.startsWith("/use/") },
   { key: "engage", href: "/enterprise", match: (p) => p === "/enterprise" },
   { key: "pricing", href: "/pricing", match: (p) => p === "/pricing" },
-  { key: "developers", href: "/developers", match: (p) => p === "/developers" || p === "/trial" },
+  { key: "developers", href: "/developers", match: (p) => p === "/developers" || p === "/trial" || p === "/data-model" },
   { key: "company", href: "/about-us", match: (p) => p === "/about-us" },
 ];
 
@@ -153,7 +158,38 @@ export default function Navigation() {
                 {t(`nav.${it.key}`)}
               </Link>
             );
-            if (it.key !== "developers") return link;
+            if (it.key === "developers") {
+              return (
+                <div key={it.key} className="group relative -mb-10 flex pb-10">
+                  {link}
+                  <div className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 opacity-0 transition-[opacity,visibility] delay-100 duration-200 motion-reduce:transition-none group-hover:visible group-hover:opacity-100 group-hover:delay-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:delay-0">
+                    <ul className="w-[320px] rounded-[10px] border border-paper-line bg-paper p-2 text-ink-800 shadow-[0_30px_60px_-30px_rgba(10,10,10,0.3)]">
+                      {DEVELOPER_LINKS.map((d) => {
+                        const on = pathname === d.href;
+                        return (
+                          <li key={d.key}>
+                            <Link href={d.href} aria-current={on ? "page" : undefined} className="block rounded-[6px] px-4 py-3 hover:bg-paper-100">
+                              <span className={cx("flex items-center gap-2 text-[15px]", on ? "font-semibold" : "font-medium")}>
+                                {on && <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />}
+                                {t(`nav.devMenu.${d.key}`)}
+                              </span>
+                              <span className="mt-0.5 block text-[13px] text-grey-500">{t(`nav.devMenu.${d.key}Desc`)}</span>
+                            </Link>
+                          </li>
+                        );
+                      })}
+                      <li className="mt-1 border-t border-paper-line pt-1">
+                        <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" className="block rounded-[6px] px-4 py-3 hover:bg-paper-100">
+                          <span className="block text-[15px] font-medium">{t("nav.devMenu.docs")} ↗</span>
+                          <span className="mt-0.5 block text-[13px] text-grey-500">{t("nav.devMenu.docsDesc")}</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              );
+            }
+            if (it.key !== "platform") return link;
             return (
               <div key={it.key} className="group -mb-10 flex pb-10">
                 {link}
@@ -163,7 +199,7 @@ export default function Navigation() {
                       <div className="flex flex-col gap-3 pr-4">
                         <p className="text-[28px] font-semibold leading-[1.05] tracking-[-0.02em]">{t("nav.devMenu.title")}</p>
                         <p className="text-[15px] leading-relaxed text-grey-600">{t("nav.devMenu.intro")}</p>
-                        <Link href="/developers" className="mt-2 inline-flex items-center gap-1.5 text-[14px] font-semibold text-ink-800 underline decoration-accent decoration-2 underline-offset-[6px] hover:decoration-ink-800">
+                        <Link href="/product-overview" className="mt-2 inline-flex items-center gap-1.5 text-[14px] font-semibold text-ink-800 underline decoration-accent decoration-2 underline-offset-[6px] hover:decoration-ink-800">
                           {t("nav.devMenu.overview")} <span aria-hidden="true">→</span>
                         </Link>
                       </div>
@@ -268,7 +304,28 @@ export default function Navigation() {
                   {t(`nav.${it.key}`)}
                 </Link>
               );
-              if (it.key !== "developers") return link;
+              if (it.key === "developers") {
+                return (
+                  <div key={it.key} className="flex flex-col">
+                    {link}
+                    <ul className="flex flex-col border-b border-ink-line py-2 pl-4">
+                      {DEVELOPER_LINKS.filter((d) => d.key !== "devOverview").map((d) => (
+                        <li key={d.key}>
+                          <Link href={d.href} className={cx("block py-2 text-base", pathname === d.href ? "text-accent" : "text-grey-300")}>
+                            {t(`nav.devMenu.${d.key}`)}
+                          </Link>
+                        </li>
+                      ))}
+                      <li>
+                        <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" className="block py-2 text-base text-grey-300">
+                          {t("nav.devMenu.docs")} ↗
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                );
+              }
+              if (it.key !== "platform") return link;
               return (
                 <div key={it.key} className="flex flex-col">
                   {link}
