@@ -48,7 +48,7 @@
         "nav": "Review",
         "title": "Run it as a campaign with review steps",
         "body": "Annotation and review steps with their own sample rates, issues pinned on the image, external annotators who only see their tasks, and throughput per person",
-        "imgAlt": "Campaign workflow with an annotation step, a review step and done"
+        "imgAlt": "Campaign workflow with a review step, a quality control step and done"
       }
     },
     "compare": {

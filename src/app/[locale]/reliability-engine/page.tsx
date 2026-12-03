@@ -179,8 +179,8 @@ export default async function ReliabilityEnginePage({ params }: { params: Promis
               <Image
                 src="/v2/img/alert-rule-with-key-avg-latency-greater-.webp"
                 alt={t("steps.s2.alt")}
-                width={869}
-                height={536}
+                width={1380}
+                height={852}
                 sizes="(min-width:768px) 640px, 100vw"
                 className="block h-auto w-full rounded-md border border-[#2A2A2A]"
               />
@@ -196,8 +196,8 @@ export default async function ReliabilityEnginePage({ params }: { params: Promis
             <Image
               src="/v2/img/a-production-prediction-on-a-satellite-i.webp"
               alt={t("steps.s3.alt")}
-              width={1372}
-              height={775}
+              width={1456}
+              height={824}
               sizes="(min-width:1280px) 1200px, 100vw"
               className="block h-auto w-full"
             />

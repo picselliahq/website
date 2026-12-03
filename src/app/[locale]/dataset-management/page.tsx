@@ -266,8 +266,8 @@ export default async function DatasetManagementPage({ params }: { params: Promis
           <Image
             src="/v2/img/shapes-view-of-the-label-crack-eleven-co.webp"
             alt={t("find.alt")}
-            width={1260}
-            height={412}
+            width={1568}
+            height={514}
             className="block h-auto w-full rounded-lg"
             sizes="(min-width:1280px) 1200px, 100vw"
           />

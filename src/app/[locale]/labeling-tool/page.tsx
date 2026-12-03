@@ -2,7 +2,7 @@ import Image from "next/image";
 import type { ReactNode } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { ButtonLink, Section, FaqSection } from "@/components/v2";
+import { ButtonLink, Section, FaqSection, LoopVideo } from "@/components/v2";
 import { JsonLd, breadcrumbJsonLd, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 
@@ -74,7 +74,7 @@ export default async function LabelingToolPage({ params }: { params: Promise<{ l
 
       {/* Hero */}
       <section className="relative flex min-h-[640px] flex-col justify-end overflow-hidden bg-ink-900 pt-nav text-white md:min-h-[760px] lg:min-h-[880px]">
-        <Image src="/v2/img/picsellia-labeling-studio-with-vehicles-.webp" alt={t("hero.imageAlt")} fill priority sizes="100vw" className="object-cover object-top" />
+        <Image src="/v2/img/labeling-studio-masks-with-attributes.webp" alt={t("hero.imageAlt")} fill priority sizes="100vw" className="object-cover object-top" />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
         <div className="relative mx-auto w-full max-w-site px-5 pb-16 md:px-10 md:pb-24">
           <p className="mb-6 text-[13px] text-grey-300">
@@ -109,9 +109,7 @@ export default async function LabelingToolPage({ params }: { params: Promise<{ l
 
       {/* AI-assisted */}
       <Section tone="lightAlt" spacing="lg" containerClassName="grid items-center gap-12 lg:grid-cols-[1fr_1fr] lg:gap-24">
-        <div className="relative aspect-[637/743] overflow-hidden rounded-[10px] border border-paper-line">
-          <Image src="/v2/img/one-example-box-drawn-on-a-crack-and-the.webp" alt={t("ai.imageAlt")} fill sizes="(min-width:1024px) 580px, 100vw" className="object-cover" />
-        </div>
+        <LoopVideo sources={[{ src: "/videos/labeling-assist-one-example-wide.webm", type: "video/webm" }, { src: "/videos/labeling-assist-one-example-wide.mp4", type: "video/mp4" }]} poster="/v2/img/labeling-assist-one-example-wide-poster.webp" width={1040} height={588} label={t("ai.imageAlt")} className="block h-auto w-full rounded-[10px] border border-paper-line" />
         <div>
           <h2 className="mb-6 text-[32px] font-medium leading-[1.1] tracking-[-0.02em] md:text-[48px]">{t("ai.title")}</h2>
           <p className="mb-10 text-[16px] leading-[1.6] text-grey-600">{t("ai.lede")}</p>
@@ -130,11 +128,11 @@ export default async function LabelingToolPage({ params }: { params: Promise<{ l
       <Section tone="light" containerClassName="grid gap-12 md:grid-cols-2 md:gap-10">
         <div>
           <h3 className="mb-5 text-[24px] font-medium tracking-[-0.01em] md:text-[28px]">{t("pair.masks")}</h3>
-          <Image src="/v2/img/a-crack-segmented-as-two-masks.webp" alt={t("pair.masksAlt")} width={665} height={460} sizes="(min-width:768px) 620px, 100vw" className="h-auto w-full rounded-[10px] border border-paper-line" />
+          <LoopVideo sources={[{ src: "/videos/labeling-masks-brush-refine.webm", type: "video/webm" }, { src: "/videos/labeling-masks-brush-refine.mp4", type: "video/mp4" }]} poster="/v2/img/labeling-masks-brush-refine-poster.webp" width={1000} height={546} label={t("pair.masksAlt")} className="h-auto w-full rounded-[10px] border border-paper-line" />
         </div>
         <div>
           <h3 className="mb-5 text-[24px] font-medium tracking-[-0.01em] md:text-[28px]">{t("pair.video")}</h3>
-          <Image src="/v2/img/two-containers-tracked-across-video-fram.webp" alt={t("pair.videoAlt")} width={701} height={657} sizes="(min-width:768px) 620px, 100vw" className="h-auto w-full rounded-[10px] border border-paper-line" />
+          <LoopVideo sources={[{ src: "/videos/labeling-video-keyframes.webm", type: "video/webm" }, { src: "/videos/labeling-video-keyframes.mp4", type: "video/mp4" }]} poster="/v2/img/labeling-video-keyframes-poster.webp" width={900} height={552} label={t("pair.videoAlt")} className="h-auto w-full rounded-[10px] border border-paper-line" />
         </div>
       </Section>
 
@@ -145,15 +143,15 @@ export default async function LabelingToolPage({ params }: { params: Promise<{ l
           <p className="text-[16px] leading-[1.6] text-grey-400">{t("review.lede")}</p>
         </div>
         <div className="overflow-x-auto">
-          <Image src="/v2/img/aerial-image-with-cars-heavy-vehicles-an.webp" alt={t("review.imageAlt")} width={1441} height={680} sizes="(min-width:1280px) 1200px, 100vw" className="h-auto w-full min-w-[640px] rounded-[10px] border border-ink-line" />
+          <LoopVideo sources={[{ src: "/videos/labeling-issue-raise-and-rework.webm", type: "video/webm" }, { src: "/videos/labeling-issue-raise-and-rework.mp4", type: "video/mp4" }]} poster="/v2/img/labeling-issue-raise-and-rework-poster.webp" width={1280} height={730} label={t("review.imageAlt")} className="block h-auto w-full min-w-[640px] rounded-[10px] border border-ink-line" />
         </div>
         <div className="grid items-center gap-10 md:grid-cols-[1.5fr_1fr] md:gap-16">
           <div>
             <h3 className="mb-5 text-[28px] font-medium tracking-[-0.01em] md:text-[32px]">{t("review.campTitle")}</h3>
             <p className="text-[16px] leading-[1.6] text-grey-400">{t("review.campBody")}</p>
           </div>
-          <div className="relative aspect-[800/762] overflow-hidden rounded-[10px] border border-ink-line">
-            <Image src="/v2/img/an-issue-pinned-on-a-zone-of-a-crack-ima.webp" alt={t("review.issueAlt")} fill sizes="(min-width:768px) 460px, 100vw" className="object-cover" />
+          <div className="relative aspect-[1288/821] overflow-hidden rounded-[10px] border border-ink-line">
+            <Image src="/v2/img/labeling-issue-thread-on-a-zone.webp" alt={t("review.issueAlt")} fill sizes="(min-width:768px) 460px, 100vw" className="object-cover" />
           </div>
         </div>
       </Section>

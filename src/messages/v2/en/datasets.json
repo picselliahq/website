@@ -53,7 +53,7 @@
         { "title": "Charts", "body": "Aggregates over images, grouped by label, shape area, tag or attribute" },
         { "title": "Shapes view", "body": "Every box, polygon and mask on its own, filtered by label or size, mapped with embeddings" }
       ],
-      "alt": "Shapes view of the label crack: eleven concrete cracks and one satellite image labeled crack by mistake, flagged for review"
+      "alt": "Shapes view of the label crack: 592 concrete cracks, each shape shown on its own with its label"
     },
     "rules": {
       "title": "A labelmap with rules",

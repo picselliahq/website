@@ -5,7 +5,7 @@
       "description": "AI-assisted image annotation for boxes, polygons, masks, keypoints and video, checked by your reviewers and versioned with every image"
     },
     "hero": {
-      "imageAlt": "Picsellia labeling studio with vehicles and pedestrians annotated on an aerial road view",
+      "imageAlt": "Picsellia labeling studio on a land cover segmentation: water bodies, agricultural land and urban land drawn as masks, with the attributes of the asset and of each shape in the side panel",
       "bcPlatform": "Platform",
       "bcDataEngine": "Data Engine",
       "bcCurrent": "Labeling tool",
@@ -24,7 +24,7 @@
       "formats": "On images, video, satellite imagery, medical scans and multispectral data, projections such as infrared included"
     },
     "ai": {
-      "imageAlt": "One example box drawn on a crack, and the AI model outlining the whole crack as a polygon",
+      "imageAlt": "Screen recording: one example box drawn on a field of a satellite image, then the AI model finds and outlines every similar field in the image",
       "title": "Labels from one example, a few clicks or a text prompt",
       "lede": "AI-assisted labeling: draw one example, click a few points or type what you're looking for. Boxes, polygons and masks come back ready to correct and approve. Or pre-label with your own trained models",
       "r1": "Click a few points", "r1v": "one object, one mask",
@@ -34,17 +34,17 @@
     },
     "pair": {
       "masks": "Masks, refined by brush and pencil",
-      "masksAlt": "A crack segmented as two masks",
+      "masksAlt": "Screen recording: an agricultural field mask selected, then its edge refined with the brush",
       "video": "Video, interpolated between keyframes",
-      "videoAlt": "Two containers tracked across video frames with a motion path"
+      "videoAlt": "Screen recording: a container tracked across a port video, its box adjusted at keyframes on the timeline and interpolated between them"
     },
     "review": {
       "title": "Review in the same tool, then lock it",
       "lede": "Accept or reject each image. Accepted labels are locked, and every change keeps its author and date",
-      "imageAlt": "Aerial image with cars, heavy vehicles and pedestrians labelled, next to the list of shapes",
+      "imageAlt": "Screen recording: from the campaign task list, a reviewer opens a task, draws a zone on the image, opens an issue on it, then sends the task back to rework",
       "campTitle": "Campaigns for large teams",
       "campBody": "Chain annotation and review steps with their own sample rates. Pin an issue on a zone of the image and send it back for rework: an asset cannot be marked done while an issue is open. External annotators join as Labelers and only see their tasks",
-      "issueAlt": "An issue pinned on a zone of a crack image"
+      "issueAlt": "An issue raised on a zone of a satellite image: the zone is outlined on the image, with the issue thread and the list of open issues in the side panel"
     },
     "keys": {
       "title": "Keyboard shortcuts for full-time annotators",
