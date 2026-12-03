@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { JsonLd, breadcrumbJsonLd, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
-import { ArrowIcon, ButtonLink, Container, Section, SmartLink, cx } from "@/components/v2";
+import { ArrowIcon, ButtonLink, Container, Section, SmartLink, LoopVideo, cx } from "@/components/v2";
 
 const PAGE_LAST_UPDATED = "2026-12-01";
 const PAGE = "platform";
@@ -115,14 +115,16 @@ export default async function ProductOverviewPage({ params }: { params: Promise<
             </div>
           </div>
           <div className="mt-8 overflow-hidden rounded-t-[12px] border border-b-0 border-ink-line md:mt-12">
-            <Image
-              src="/v2/img/picsellia-datalake-with-a-grid-of-inspec.webp"
-              alt={t("hero.imgAlt")}
-              width={900}
-              height={588}
-              priority
+            <LoopVideo
+              sources={[
+                { src: "/videos/platform-hero-datalake-umap.webm", type: "video/webm" },
+                { src: "/videos/platform-hero-datalake-umap.mp4", type: "video/mp4" },
+              ]}
+              poster="/v2/img/datalake-images-grid-and-umap-map.webp"
+              width={1200}
+              height={700}
+              label={t("hero.imgAlt")}
               className="h-auto w-full"
-              sizes="(min-width:1280px) 1200px, 100vw"
             />
           </div>
         </Container>
