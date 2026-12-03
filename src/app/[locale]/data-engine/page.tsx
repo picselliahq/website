@@ -16,11 +16,11 @@ const STEPS: {
   img?: { src: string; w: number; h: number; narrow?: boolean };
   code?: boolean;
 }[] = [
-  { key: "connect", link: "/datalake", code: true, img: { src: "/v2/img/a-satellite-image-in-the-data-lake-with-.webp", w: 1568, h: 649 } },
+  { key: "connect", link: "/datalake", code: true, img: { src: "/v2/img/a-satellite-image-in-the-data-lake-with-.webp", w: 1479, h: 612 } },
   { key: "find", img: { src: "/v2/img/data-lake-of-satellite-images-next-to-th.webp", w: 1456, h: 816 } },
   { key: "version", link: "/dataset-management", img: { src: "/v2/img/a-dataset-version-of-700-urban-traffic-i.webp", w: 1446, h: 840 } },
   { key: "label", link: "/labeling-tool" },
-  { key: "review", img: { src: "/v2/img/campaign-workflow-with-an-annotation-ste.webp", w: 860, h: 1131, narrow: true } },
+  { key: "review", img: { src: "/v2/img/campaign-workflow-with-an-annotation-ste.webp", w: 764, h: 1007, narrow: true } },
 ];
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {

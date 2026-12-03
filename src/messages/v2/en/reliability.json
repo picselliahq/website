@@ -39,7 +39,7 @@
       "s3": {
         "title": "Your experts look at the frames",
         "text": "Sort predictions by confidence, label or date. The people who know the parts correct what the model got wrong, alone or as a review campaign",
-        "alt": "A production prediction of a crack in concrete, with its confidence score, open in the review tool"
+        "alt": "A production prediction on a satellite image with two heavy vehicles detected, open in the review tool"
       },
       "s4": {
         "title": "The corrections train the next version",
