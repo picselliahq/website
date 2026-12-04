@@ -19,14 +19,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
 }
 
-const PINS = [
-  { key: "nose", x: 12, y: 69 },
-  { key: "fuselage", x: 33, y: 70 },
-  { key: "engine", x: 73, y: 82 },
-  { key: "gear", x: 48, y: 93, left: true },
-  { key: "tail", x: 79, y: 63 },
-] as const;
-
 const CASES = [
   { key: "surface", src: "/v2/img/ae_wide.webp" },
   { key: "wear", src: "/v2/img/ae_engine.webp" },
@@ -68,50 +60,26 @@ export default async function AerospacePage({ params }: { params: Promise<{ loca
       <JsonLd data={breadcrumbJsonLd([{ name: "Aerospace", url: "/industry/aerospace" }], locale)} />
       <JsonLd data={webPageJsonLd("/industry/aerospace", PAGE_LAST_UPDATED, locale)} />
 
-      <section className="bg-ink-900 pt-nav text-white">
-        <div className="relative h-[760px] overflow-hidden md:h-[820px]">
-          <Image
-            src="/v2/img/ae_plane.webp"
-            alt={t("hero.imageAlt")}
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-[center_70%] max-md:object-[62%_100%] grayscale contrast-[1.05]"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.06)_1px,transparent_1px)] bg-[size:48px_48px]"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-[linear-gradient(180deg,rgba(14,14,14,0.85)_0%,rgba(14,14,14,0.2)_38%,rgba(14,14,14,0)_60%)] max-md:bg-[linear-gradient(180deg,rgba(14,14,14,0.9)_0%,rgba(14,14,14,0.5)_55%,rgba(14,14,14,0)_75%)]"
-          />
-          <div aria-hidden="true" className="absolute inset-0 hidden sm:block">
-            {PINS.map((p) => (
-              <span
-                key={p.key}
-                className="absolute -ml-[7px] -mt-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_0_6px_rgba(26,222,132,0.25)]"
-                style={{ left: `${p.x}%`, top: `${p.y}%` }}
-              >
-                <span
-                  className={`absolute -top-3.5 whitespace-nowrap rounded border border-accent bg-ink-900/85 px-3 py-1.5 text-[13px] text-white ${"left" in p ? "right-5" : "left-5"}`}
-                >
-                  {t(`hero.pins.${p.key}`)}
-                </span>
-              </span>
-            ))}
+      <section className="relative flex min-h-[640px] flex-col justify-end overflow-hidden bg-ink-900 pt-nav text-white md:min-h-[760px] lg:min-h-[880px]">
+        <Image
+          src="/v2/img/aerospace-aircraft-assets-grid-hero.webp"
+          alt={t("hero.imageAlt")}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-top"
+        />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <div className="relative mx-auto flex w-full max-w-site flex-wrap items-end gap-x-16 gap-y-6 px-5 pb-16 pt-12 md:px-10 md:pb-24 md:pt-20">
+          <div className="flex min-w-0 flex-[1.3_1_560px] flex-col gap-[22px]">
+            <p className="text-sm font-medium text-grey-300">{t("hero.crumb")}</p>
+            <h1 className="text-[clamp(42px,6vw,88px)] font-semibold leading-[0.97] tracking-[-0.04em]">
+              {t("hero.title")}
+            </h1>
           </div>
-          <div className="absolute inset-x-0 top-0 mx-auto flex max-w-site flex-wrap items-end gap-x-16 gap-y-6 px-5 pt-10 md:px-10 md:pt-14">
-            <div className="flex min-w-0 flex-[1.3_1_560px] flex-col gap-[22px]">
-              <p className="text-sm font-medium text-grey-300">{t("hero.crumb")}</p>
-              <h1 className="text-[clamp(42px,6vw,88px)] font-semibold leading-[0.97] tracking-[-0.04em]">
-                {t("hero.title")}
-              </h1>
-            </div>
-            <div className="flex min-w-0 flex-[1_1_380px] flex-col gap-[22px]">
-              <p className="text-base leading-[1.6] text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
-              {actions("hero")}
-            </div>
+          <div className="flex min-w-0 flex-[1_1_380px] flex-col gap-[22px]">
+            <p className="text-base leading-[1.6] text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
+            {actions("hero")}
           </div>
         </div>
       </section>

@@ -1,7 +1,6 @@
 {"v2_aerospace": {
   "meta": {"title": "Aerospace - Aircraft Inspection & Maintenance AI", "description": "Computer vision for aircraft inspection: train models on your own imagery for surface defects, worn components and runway debris, each traceable to its data."},
-  "hero": {"crumb": "Industries / Aerospace", "title": "Computer vision for aircraft inspection", "lede": "Surface defects, worn components, debris on the runway. Train inspection models on your own imagery, trace every one back to its data, and run them where your data has to stay", "imageAlt": "An airliner on the apron inspected by drones", "secondary": "See Picsellia Platform",
-    "pins": {"nose": "Nose and radome", "fuselage": "Fuselage panel", "engine": "Engine inlet", "gear": "Landing gear", "tail": "Tail fin"}},
+  "hero": {"crumb": "Industries / Aerospace", "title": "Computer vision for aircraft inspection", "lede": "Surface defects, worn components, debris on the runway. Train inspection models on your own imagery, trace every one back to its data, and run them where your data has to stay", "imageAlt": "Picsellia grid of aerial images of military and civil aircraft on aprons and runways", "secondary": "See Picsellia Platform"},
   "cases": {"title": "Inspection use cases in aerospace", "lede": "Your inspectors define what a finding is. The models learn from their labels, and every new type of finding becomes a new model version",
     "surface": {"title": "Aircraft surface inspection", "body": "Dents, scratches, corrosion and paint damage, found in drone and handheld images of the airframe"},
     "wear": {"title": "Component wear", "body": "Blades, seals and panels compared from one check to the next, so wear is caught before it becomes a finding"},
