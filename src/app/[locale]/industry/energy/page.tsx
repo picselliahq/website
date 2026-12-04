@@ -87,43 +87,6 @@ const STEPS = [
   { key: "s5", href: "/reliability-engine" },
 ] as const;
 
-function GridSvg({ t }: { t: (k: string) => string }) {
-  const tower = (x: number) =>
-    `M${x} 370 L${x + 42} 60 L${x + 78} 60 L${x + 120} 370 M${x + 12} 280 L${x + 98} 200 M${x + 108} 280 L${x + 22} 200 M${x + 26} 170 L${x + 88} 120 M${x + 94} 170 L${x + 32} 120`;
-  const insulators = [170, 430, 200, 400, 770, 1030, 800, 1000];
-  const boxes = [
-    { x: 150, y: 80, w: 40, h: 54, lw: 101, label: t("hero.insulator") },
-    { x: 612, y: 206, w: 56, h: 40, lw: 74, label: t("hero.damper") },
-    { x: 870, y: 40, w: 60, h: 40, lw: 101, label: t("hero.nest") },
-  ];
-  return (
-    <svg viewBox="0 0 1200 380" width="100%" role="img" aria-label={t("hero.svgLabel")} className="block">
-      <g className="fill-none stroke-grey-500 [stroke-width:2]">
-        <path d={tower(240)} />
-        <path d={tower(840)} />
-        <path d="M170 90 H430 M200 150 H400 M770 90 H1030 M800 150 H1000" className="[stroke-width:3]" />
-        <path d="M0 154 Q85 194 170 124 M430 124 Q600 214 770 124 M1030 124 Q1115 194 1200 154" />
-        <path d="M0 214 Q85 254 170 184 M400 184 Q600 274 800 184 M1000 184 Q1115 254 1200 214" />
-      </g>
-      {insulators.map((x, i) => {
-        const y = i % 4 < 2 ? 90 : 150;
-        return <line key={i} x1={x} y1={y} x2={x} y2={y + 34} className="stroke-grey-400 [stroke-width:6] [stroke-dasharray:3_3]" />;
-      })}
-      <path d="M640 226 l-8 6 l16 0 z" className="fill-grey-400" />
-      <path d="M882 70 q18 -14 36 0" className="fill-none stroke-grey-400 [stroke-width:3]" />
-      {boxes.map((b) => (
-        <g key={b.label}>
-          <rect x={b.x} y={b.y} width={b.w} height={b.h} className="fill-none stroke-accent [stroke-width:2]" />
-          <rect x={b.x} y={b.y - 28} width={b.lw} height={26} className="fill-accent" />
-          <text x={b.x + 10} y={b.y - 10} className="fill-ink-900 text-[15px] font-semibold">
-            {b.label}
-          </text>
-        </g>
-      ))}
-    </svg>
-  );
-}
-
 export default async function EnergyPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -149,26 +112,28 @@ export default async function EnergyPage({ params }: { params: Promise<{ locale:
       <JsonLd data={webPageJsonLd("/industry/energy", PAGE_LAST_UPDATED, locale)} />
 
       {/* Hero */}
-      <section className="bg-ink-900 pt-nav text-white">
-        <Container className="flex flex-col gap-14 pb-24 pt-12 md:pt-20">
-          <div className="flex flex-wrap items-end gap-x-16 gap-y-6">
-            <div className="flex flex-[1.3_1_560px] flex-col gap-6 max-sm:basis-full">
-              <p className="text-sm font-medium text-grey-400">{t("hero.kicker")}</p>
-              <h1 className="text-[46px] font-semibold leading-[0.97] tracking-[-0.04em] md:text-[6vw] xl:text-[88px]">
-                {t("hero.title")}
-              </h1>
-            </div>
-            <div className="flex flex-[1_1_380px] flex-col gap-[22px] max-sm:basis-full">
-              <p className="text-[17px] leading-[1.6] text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
-              <div className="flex flex-wrap gap-3">
-                {talk("hero")}
-                {platform}
-              </div>
-            </div>
+      <section className="relative flex min-h-[640px] flex-col justify-end overflow-hidden bg-ink-900 pt-nav text-white md:min-h-[760px] lg:min-h-[880px]">
+        <Image
+          src="/v2/img/energy-wind-turbine-damage-hero.webp"
+          alt={t("hero.imageAlt")}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-top"
+        />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <Container className="relative flex flex-wrap items-end gap-x-16 gap-y-6 pb-16 pt-12 md:pb-24 md:pt-20">
+          <div className="flex flex-[1.3_1_560px] flex-col gap-6 max-sm:basis-full">
+            <p className="text-sm font-medium text-grey-300">{t("hero.kicker")}</p>
+            <h1 className="text-[46px] font-semibold leading-[0.97] tracking-[-0.04em] md:text-[6vw] xl:text-[88px]">
+              {t("hero.title")}
+            </h1>
           </div>
-          <div className="overflow-x-auto">
-            <div className="min-w-[640px]">
-              <GridSvg t={t} />
+          <div className="flex flex-[1_1_380px] flex-col gap-[22px] max-sm:basis-full">
+            <p className="text-[17px] leading-[1.6] text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
+            <div className="flex flex-wrap gap-3">
+              {talk("hero")}
+              {platform}
             </div>
           </div>
         </Container>

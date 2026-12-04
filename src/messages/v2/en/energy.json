@@ -9,10 +9,7 @@
       "title": "Computer vision for grid and asset inspection",
       "lede": "Helicopters, drones and fixed cameras bring back terabytes of images. Turn them into models that find defects across your network, and keep them accurate season after season",
       "platform": "See Picsellia Platform",
-      "svgLabel": "A transmission tower and power lines, with an insulator, a damper and a bird nest flagged by the model",
-      "insulator": "insulator",
-      "damper": "damper",
-      "nest": "bird nest"
+      "imageAlt": "A wind turbine seen from a drone, with damage and dirt on its nacelle and blade marked by boxes and labels in Picsellia"
     },
     "assets": {
       "title": "The assets your teams inspect",
