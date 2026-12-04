@@ -57,10 +57,10 @@
       "lede": "Reviewed predictions flow into a dataset version. When enough pile up, a training starts on its own, and the new model proves itself next to the current one before it takes over",
       "retrainTitle": "Retrain when your reviewers say so",
       "retrainBody": "Set a threshold of reviewed predictions and the training parameters once",
-      "retrainAlt": "Continuous training settings with a feedback loop trigger and a threshold",
+      "retrainAlt": "Reviewed predictions of a manufacturing deployment, with the feedback loop and continuous training tags and the reviewed status filter",
       "promoteTitle": "Promote a model after its shadow run",
       "promoteBody": "The new version predicts on the same live images as the champion, and only the champion's answers are used",
-      "promoteAlt": "Deployment with a champion model, a shadow model and a Promote button"
+      "promoteAlt": "Dashboard of a manufacturing deployment: the champion model, the shadow model with its Promote button, and the number of inferences and mean latency"
     },
     "faq": {
       "items": [

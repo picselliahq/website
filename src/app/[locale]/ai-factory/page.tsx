@@ -218,8 +218,8 @@ export default async function AiFactoryPage({ params }: { params: Promise<{ loca
           <div className="flex flex-col gap-10 lg:flex-row">
             {(
               [
-                { k: "retrain", src: "/v2/img/continuous-training-settings-with-a-feed.webp", w: 742, h: 607 },
-                { k: "promote", src: "/v2/img/deployment-with-a-champion-model-a-shado.webp", w: 1568, h: 317 },
+                { k: "retrain", src: "/v2/img/ai-factory-deployment-reviewed-predictions.webp", w: 1313, h: 371 },
+                { k: "promote", src: "/v2/img/ai-factory-champion-shadow-dashboard.webp", w: 1296, h: 212 },
               ] as const
             ).map((c) => (
               <div key={c.k} className="flex min-w-0 flex-1 flex-col gap-5">
