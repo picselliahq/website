@@ -1,0 +1,68 @@
+{
+  "v2_labeling": {
+    "meta": {
+      "title": "Outil d'annotation",
+      "description": "Annotation d'images assistée par IA pour bounding boxes, polygons, masks, keypoints et vidéo, vérifiée par vos reviewers et versionnée avec chaque image"
+    },
+    "hero": {
+      "imageAlt": "Studio d'annotation Picsellia sur une segmentation d'occupation du sol\u00a0: plans d'eau, terres agricoles et zones urbaines dessinés en masks, avec les attributs de l'asset et de chaque shape dans le panneau latéral",
+      "bcPlatform": "Plateforme",
+      "bcDataEngine": "Data Engine",
+      "bcCurrent": "Outil d'annotation",
+      "title": "L'annotation, directement dans votre data lake",
+      "lede": "Annotation d'images assistée par IA pour bounding boxes, polygons, masks, keypoints et vidéo, vérifiée par vos reviewers et versionnée avec chaque image"
+    },
+    "types": {
+      "title": "Types d'annotation et formats de données",
+      "classification": "Classification",
+      "box": "Bounding box",
+      "polygon": "Polygon",
+      "mask": "Mask",
+      "point": "Point",
+      "line": "Ligne",
+      "keypoints": "Keypoints",
+      "formats": "Sur images, vidéo, imagerie satellite, scans médicaux et données multispectrales, y compris des projections comme l'infrarouge"
+    },
+    "ai": {
+      "imageAlt": "Enregistrement d'écran\u00a0: une box exemple tracée sur un champ d'une image satellite, puis le modèle d'IA trouve et détoure tous les champs similaires de l'image",
+      "title": "Des labels à partir d'un exemple, de quelques clics ou d'un prompt texte",
+      "lede": "Annotation assistée par IA\u00a0: tracez un exemple, cliquez sur quelques points ou tapez ce que vous cherchez. Bounding boxes, polygons et masks reviennent prêts à être corrigés et validés. Ou pré-annotez avec vos propres modèles entraînés",
+      "r1": "Cliquez sur quelques points", "r1v": "un objet, un mask",
+      "r2": "Tracez un exemple", "r2v": "tous les objets similaires de l'image",
+      "r3": "Choisissez un label", "r3v": "toutes ses instances",
+      "r4": "Tapez ce que vous cherchez", "r4v": "«\u00a0isolateur fissuré\u00a0», «\u00a0carton ouvert\u00a0»"
+    },
+    "pair": {
+      "masks": "Masks, affinés au pinceau et au crayon",
+      "masksAlt": "Enregistrement d'écran\u00a0: un mask de champ agricole sélectionné, puis son contour affiné au pinceau",
+      "video": "Vidéo, interpolée entre les keyframes",
+      "videoAlt": "Enregistrement d'écran\u00a0: un conteneur suivi dans une vidéo de port, sa box ajustée aux keyframes sur la timeline et interpolée entre elles"
+    },
+    "review": {
+      "title": "Review dans le même outil, puis verrouillage",
+      "lede": "Acceptez ou rejetez chaque image. Les labels acceptés sont verrouillés, et chaque modification conserve son auteur et sa date",
+      "imageAlt": "Enregistrement d'écran\u00a0: depuis la liste des tâches de la campagne, un reviewer ouvre une tâche, dessine une zone sur l'image, y ouvre une issue, puis renvoie la tâche en rework",
+      "campTitle": "Des campagnes pour les grandes équipes",
+      "campBody": "Enchaînez des étapes d'annotation et de review avec leurs propres sample rates. Épinglez une issue sur une zone de l'image et renvoyez le travail en rework\u00a0: un asset ne peut pas être marqué terminé tant qu'une issue est ouverte. Les intervenants externes rejoignent avec le rôle d'annotateur et ne voient que leurs tâches",
+      "issueAlt": "Une issue ouverte sur une zone d'une image satellite\u00a0: la zone est cerclée sur l'image, avec le fil de discussion de l'issue et la liste des issues ouvertes dans le panneau latéral"
+    },
+    "keys": {
+      "title": "Raccourcis clavier pour les annotateurs à plein temps",
+      "lede": "Chaque raccourci peut être réassigné",
+      "draw": "Dessiner", "select": "Sélectionner", "close": "Fermer la shape", "save": "Enregistrer", "pan": "Déplacer la vue",
+      "next": "Asset suivant / précédent", "copy": "Copier / coller une shape", "delete": "Supprimer la shape"
+    },
+    "faq": {
+      "title": "Questions sur l'annotation",
+      "q1": "Peut-on utiliser l'outil d'annotation seul\u00a0?",
+      "a1": "Oui. Connectez vos données, annotez et exportez. Si vous ajoutez plus tard l'entraînement ou le déploiement, vos labels et leur historique sont déjà là",
+      "q2": "Quelles shapes sont prises en charge\u00a0?",
+      "a2": "Classification, bounding boxes, polygons, masks, points, lignes et keypoints avec squelettes, sur images, vidéo, données satellite, médicales et multispectrales",
+      "q3": "Peut-on importer nos annotations existantes\u00a0?",
+      "a3": "Oui. Imports COCO, Pascal VOC, YOLO et ViaLabel, et exports COCO, YOLO, Pascal VOC et masks sémantiques",
+      "q4": "Comment la review fonctionne-t-elle avec une grande équipe\u00a0?",
+      "a4": "Chaque campagne a ses propres étapes de review. Le travail rejeté retourne à son annotateur avec une issue sur l'image, et les labels acceptés sont verrouillés"
+    },
+    "cta": { "title": "Envoyez-nous un dataset que vous peinez à annoter" }
+  }
+}

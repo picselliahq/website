@@ -1,0 +1,72 @@
+{
+  "v2_energy": {
+    "meta": {
+      "title": "Énergie - Inspection et monitoring des infrastructures",
+      "description": "Computer vision pour l'inspection des réseaux et des ouvrages : transformez les images d'hélicoptère, de drone et de caméras fixes en modèles qui détectent les défauts sur votre réseau, saison après saison."
+    },
+    "hero": {
+      "kicker": "Industries / Énergie et utilities",
+      "title": "Computer vision pour l'inspection des réseaux et des ouvrages",
+      "lede": "Hélicoptères, drones et caméras fixes rapportent des téraoctets d'images. Transformez-les en modèles qui détectent les défauts sur l'ensemble de votre réseau, et gardez-les précis saison après saison",
+      "platform": "Découvrir la plateforme Picsellia",
+      "imageAlt": "Une éolienne vue depuis un drone, avec des dommages et de l'encrassement sur sa nacelle et sa pale, signalés par des bounding boxes et des labels dans Picsellia"
+    },
+    "assets": {
+      "title": "Les ouvrages que vos équipes inspectent",
+      "lede": "Picsellia n'a pas de modèle générique de réseau. Vos experts définissent ce qu'est un défaut pour chaque famille d'ouvrages, et les modèles apprennent de leurs labels",
+      "img": { "pylons": "Pylônes de transport d'électricité", "blade": "Pale d'éolienne", "panels": "Panneaux solaires", "pylon": "Pylône et végétation", "solarwind": "Centrale solaire et éoliennes" },
+      "items": {
+        "lines": { "title": "Lignes électriques", "text": "Isolateurs cassés, conducteurs endommagés, amortisseurs manquants, nids sur les pylônes" },
+        "vegetation": { "title": "Végétation", "text": "Arbres et végétation trop proches des lignes, avant qu'ils ne provoquent une coupure ou un risque d'incendie" },
+        "substations": { "title": "Postes électriques", "text": "État des équipements, fuites d'huile, portes ouvertes et objets oubliés dans les zones clôturées" },
+        "wind": { "title": "Éoliennes", "text": "Érosion du bord d'attaque, fissures et dommages dus à la foudre sur les pales" },
+        "solar": { "title": "Centrales solaires", "text": "Panneaux cassés, encrassés ou manquants sur des milliers de rangées" },
+        "dams": { "title": "Barrages et génie civil", "text": "Fissures, épaufrures et suintements d'eau sur le béton" }
+      }
+    },
+    "loop": {
+      "title": "Une seule boucle pour chaque campagne d'inspection",
+      "lede": "Chaque campagne améliore le modèle suivant. Picsellia garde les images, les labels et les modèles connectés, pour que rien ne soit refait à la main",
+      "more": "En savoir plus",
+      "badge": "Picsellia Platform",
+      "steps": {
+        "s1": { "title": "Capturer", "text": "Images d'hélicoptère, de drone et de caméras fixes, de chaque campagne" },
+        "s2": { "title": "Ingérer et versionner", "text": "Chaque campagne arrive dans votre data lake, interrogeable par ouvrage, date et lieu" },
+        "s3": { "title": "Annoter avec vos experts", "text": "Annotation assistée par IA, une seule ontology pour toutes les familles d'ouvrages et tous les prestataires" },
+        "s4": { "title": "Entraîner et comparer", "text": "Experiments suivis, chaque version de modèle liée à la version du dataset dont elle est issue" },
+        "s5": { "title": "Review et réentraînement", "text": "Les prédictions passées en review par vos inspecteurs alimentent le prochain cycle d'entraînement" }
+      }
+    },
+    "results": {
+      "title": "Résultats clients dans l'énergie",
+      "grid": { "label": "Inspection du réseau électrique par hélicoptère", "metric": "10 To de nouvelles images chaque semaine, ingérées et versionnées", "text": "Plus de dix familles d'ouvrages, annotées et suivies sur une seule plateforme" },
+      "wind": { "label": "Inspection d'éoliennes par drone", "metric": "Une précision de niveau humain en 4 mois", "text": "Construit sur 30 To d'images de drone" }
+    },
+    "trust": {
+      "title": "Conçu pour les exploitants d'infrastructures critiques",
+      "items": {
+        "hosting": { "title": "Hébergement dans une région de l'UE", "text": "Ou sur votre propre infrastructure. Nous sommes une entreprise européenne" },
+        "iso": { "title": "ISO 27001:2022", "text": "Certifié, avec notre documentation de sécurité disponible sur demande" },
+        "own": { "title": "Vos modèles restent les vôtres", "text": "Les données, les labels et les modèles entraînés vous appartiennent" },
+        "trace": { "title": "Chaque modèle traçable", "text": "Chaque version est liée à son dataset, à son experiment et à son historique de review" }
+      },
+      "teams": "Les équipes énergie sur Picsellia",
+      "security": "Sécurité et conformité"
+    },
+    "faq": {
+      "title": "Questions sur l'énergie et les utilities",
+      "items": [
+        { "question": "Comment la computer vision est-elle utilisée pour l'inspection des lignes électriques ?", "answer": "Les images d'hélicoptères, de drones ou de caméras fixes passent dans des modèles qui signalent les défauts sur les pylônes, les isolateurs, les conducteurs et la végétation environnante. Les inspecteurs examinent ce que le modèle signale plutôt que chaque image, et leurs reviews entraînent le modèle suivant" },
+        { "question": "Peut-on mélanger images de drone, d'hélicoptère et de caméras fixes ?", "answer": "Oui. Toutes arrivent dans le même data lake avec leurs métadonnées, ce qui permet de construire des datasets par ouvrage, source, campagne ou lieu" },
+        { "question": "Comment gérez-vous des téraoctets d'images d'inspection ?", "answer": "Picsellia stocke les images dans votre data lake et versionne chaque dataset. Vous les recherchez par métadonnées, embeddings et labels" },
+        { "question": "Picsellia peut-elle détecter des défauts sur les pales d'éoliennes ?", "answer": "Oui, une fois les modèles entraînés sur vos propres images de pales. Vos experts annotent l'érosion, les fissures et les dommages dus à la foudre comme vos équipes de maintenance les nomment" },
+        { "question": "Où sont hébergées nos données ?", "answer": "Dans une région de l'UE, ou sur votre propre infrastructure sur demande. Picsellia est une entreprise européenne, certifiée ISO 27001:2022" },
+        { "question": "Sommes-nous propriétaires des modèles que nous entraînons ?", "answer": "Oui. Les données, les labels et les modèles entraînés vous appartiennent" }
+      ]
+    },
+    "cta": {
+      "title": "Apportez une famille d'ouvrages et une campagne",
+      "lede": "Nous examinons vos images avec votre équipe d'inspection et rédigeons les critères de réussite d'un pilote avant son démarrage"
+    }
+  }
+}

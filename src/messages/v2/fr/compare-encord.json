@@ -1,0 +1,117 @@
+{
+  "v2_compare_encord": {
+    "meta": {
+      "title": "Picsellia vs Encord (2026)\u00a0: CVOps bout en bout vs data-centric",
+      "description": "Picsellia vs Encord\u00a0: les deux couvrent l'annotation, la curation et l'évaluation de modèles. Picsellia ajoute l'entraînement, le déploiement et le monitoring sur une seule plateforme développée en Europe."
+    },
+    "hero": {
+      "crumb": "Comparatifs / Picsellia vs Encord",
+      "title": "Une alternative à Encord qui entraîne, déploie et surveille aussi",
+      "lede": "Encord est une plateforme de données solide pour l'annotation, la curation et l'évaluation de modèles. Picsellia couvre le même travail sur les données et les étapes qui suivent, de l'entraînement au modèle en production, sur une seule plateforme développée en Europe",
+      "free": "Essayer l'offre gratuite",
+      "updated": "Dernière mise à jour\u00a0: novembre 2026, d'après la documentation publique"
+    },
+    "shots": {
+      "caption": "Picsellia, du data lake à la production",
+      "items": [
+        { "src": "/v2/img/p_umap.webp", "alt": "Écran data lake et embeddings dans Picsellia", "label": "Data lake et embeddings" },
+        { "src": "/v2/img/p_studio.webp", "alt": "Écran d'annotation dans Picsellia", "label": "Annotation" },
+        { "src": "/v2/img/p_metrics.webp", "alt": "Écran des experiments dans Picsellia", "label": "Experiments" },
+        { "src": "/v2/img/p_deploy.webp", "alt": "Écran des déploiements dans Picsellia", "label": "Déploiements" }
+      ]
+    },
+    "life": {
+      "title": "Où se place chaque outil dans le cycle de vie",
+      "stages": ["Data lake et curation", "Annotation", "Entraînement", "Registre de modèles", "Déploiement", "Monitoring"],
+      "picsellia": "Picsellia",
+      "encord": "Encord",
+      "covered": "Couvert",
+      "partly": "Partiel",
+      "none": "Autre outil",
+      "coveredAria": "Couvert",
+      "partlyAria": "Partiellement couvert",
+      "noneAria": "Non couvert",
+      "note": "Encord évalue les prédictions que vous importez depuis votre propre stack"
+    },
+    "diff": {
+      "title": "Ce qui distingue les deux plateformes",
+      "items": [
+        { "title": "L'entraînement fait partie de la plateforme", "body": "Encord évalue les prédictions de modèles entraînés ailleurs. Dans Picsellia, vous entraînez, comparez et enregistrez vos modèles à côté des données sur lesquelles ils ont appris" },
+        { "title": "Déploiement et serving inclus", "body": "Déployez toute version de modèle enregistrée sur GPU ou CPU, revenez en arrière en un clic et envoyez les prédictions de vos propres boîtiers edge avec le SDK" },
+        { "title": "Une seule traçabilité, de bout en bout", "body": "L'image, le label, la version de dataset, l'experiment, la version de modèle et la prédiction en production restent liés dans le même système" },
+        { "title": "La production alimente le modèle suivant", "body": "Les prédictions sont revues par vos experts et alimentent une nouvelle version de dataset qui lance l'entraînement suivant" },
+        { "title": "Conçu pour la computer vision", "body": "Picsellia se concentre sur les images et la vidéo, des lignes de fabrication aux images de drones et de satellites" },
+        { "title": "Un éditeur européen", "body": "Certifié ISO 27001:2022, hébergement dans une région de l'UE, on-prem sur demande" }
+      ]
+    },
+    "table": {
+      "title": "Fonctionnalité par fonctionnalité",
+      "picsellia": "Picsellia",
+      "encord": "Encord",
+      "groups": [
+        { "name": "Données et curation", "rows": [
+          ["Data lake", "Connectez Amazon S3, Google Cloud Storage ou Azure Blob, interrogez par métadonnées et embeddings", "Index connecte le stockage cloud et fait de la curation par métadonnées et embeddings"],
+          ["Versioning des datasets", "Chaque dataset est versionné, chaque modèle est lié à sa version", "Collections exportées comme datasets d'entraînement"],
+          ["Types de données", "Images et vidéo, dont l'imagerie satellite, médicale et multispectrale", "Multimodal\u00a0: image, vidéo, audio, texte, documents, DICOM et plus encore"]
+        ]},
+        { "name": "Annotation", "rows": [
+          ["Annotation assistée par IA", "Pré-annotation avec vos propres modèles et des modèles de fondation", "Annotation automatisée, dont la segmentation et le tracking basés sur SAM"],
+          ["Workflows de review", "Campagnes avec étapes d'annotation et de review et sample rates", "Workflows d'annotation et de review personnalisables, consensus"]
+        ]},
+        { "name": "Modèles", "rows": [
+          ["Entraînement", "Nos pipelines ou votre propre code, sur nos GPUs ou votre cloud", "Réalisé dans votre propre stack"],
+          ["Registre de modèles", "Versions avec leur dataset, leurs paramètres et leurs métriques", "Réalisé dans votre propre stack"],
+          ["Évaluation des modèles", "Métriques par experiment et par version, comparées côte à côte", "Active importe vos prédictions et les évalue par rapport à la ground truth"]
+        ]},
+        { "name": "Production", "rows": [
+          ["Serving", "Toute version de modèle sur GPU ou CPU, avec ONNX Runtime, TensorRT ou PyTorch", "Réalisé dans votre propre stack"],
+          ["Monitoring et réentraînement", "Drift surveillé sur les prédictions en production, les prédictions revues alimentent l'entraînement suivant", "Prédictions réimportées pour l'évaluation et l'active learning"]
+        ]},
+        { "name": "Enterprise", "rows": [
+          ["Options de déploiement", "SaaS dans une région de l'UE, hybride, on-prem ou air-gapped", "Cloud, VPC et on-prem pour l'offre Enterprise"],
+          ["Sécurité", "ISO 27001:2022, SSO avec SAML, journaux d'audit", "Voir la documentation de sécurité d'Encord"]
+        ]}
+      ],
+      "note": "Les informations sur Encord proviennent de sa documentation publique de novembre 2026. Vérifiez les options actuelles auprès d'Encord"
+    },
+    "choose": {
+      "title": "Choisissez Encord si",
+      "items": [
+        "Vos données vont bien au-delà des images et de la vidéo\u00a0: audio, texte, documents ou LiDAR",
+        "L'imagerie médicale DICOM est au cœur de votre travail",
+        "La curation et la qualité des labels sont votre seul point de blocage, et votre stack d'entraînement et de serving est stabilisée"
+      ]
+    },
+    "move": {
+      "title": "Migrer depuis Encord",
+      "steps": [
+        "Connectez les mêmes buckets à Picsellia\u00a0: vos images ne bougent pas",
+        "Exportez vos labels et importez-les au format COCO, avec votre ontology mappée classe par classe",
+        "Reconstruisez vos datasets clés sous forme de versions et entraînez un premier modèle face à votre baseline actuelle",
+        "Branchez vos prédictions de production avec le SDK pour fermer la boucle"
+      ],
+      "diagramAria": "Export depuis Encord, conversion via un format standard, import dans le data lake et les datasets de Picsellia",
+      "from": "Encord",
+      "fromSub": "vos projets et labels",
+      "format": "COCO",
+      "to": "Picsellia",
+      "toSub": "data lake, versions de dataset, ontology"
+    },
+    "logos": "Des équipes qui font tourner la computer vision en production sur Picsellia",
+    "faq": {
+      "title": "Picsellia et Encord\u00a0: questions fréquentes",
+      "items": [
+        { "question": "Quelle est la principale différence entre Picsellia et Encord\u00a0?", "answer": "Encord se concentre sur les données\u00a0: annotation, curation et évaluation de modèles. Picsellia couvre ce travail sur les données, et entraîne aussi, enregistre, met en production et surveille les modèles, avec une traçabilité de l'image à la prédiction en production" },
+        { "question": "Picsellia est-elle une bonne alternative à Encord\u00a0?", "answer": "Oui, pour les équipes de computer vision qui veulent l'entraînement, le déploiement et le monitoring sur la même plateforme que leurs données. Si votre travail porte surtout sur des données non visuelles ou du DICOM, Encord peut mieux convenir" },
+        { "question": "Encord peut-il entraîner ou déployer des modèles\u00a0?", "answer": "La documentation d'Encord décrit un entraînement et un déploiement qui se font dans votre propre stack, avec des prédictions réimportées dans Encord Active pour l'évaluation" },
+        { "question": "Puis-je migrer mes labels d'Encord vers Picsellia\u00a0?", "answer": "Oui. Exportez vos labels, importez-les au format COCO et mappez votre ontology classe par classe. Notre équipe peut piloter le premier projet avec vous" },
+        { "question": "Picsellia peut-elle fonctionner on-prem\u00a0?", "answer": "Oui. Picsellia s'exécute dans une région de l'UE, en mode hybride avec votre stockage et vos GPUs, sur votre propre infrastructure, ou en air-gapped complet" },
+        { "question": "Picsellia convient-elle aux industries réglementées\u00a0?", "answer": "Oui. Picsellia est un éditeur européen certifié ISO 27001:2022, avec hébergement dans l'UE, et conserve la traçabilité de chaque image à chaque version de modèle" }
+      ]
+    },
+    "cta": {
+      "title": "Voyez tout le cycle sur vos propres données",
+      "lede": "Apportez un projet. Nous l'examinons avec votre équipe et nous vous disons si Picsellia est le bon choix"
+    }
+  }
+}

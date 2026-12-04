@@ -1,0 +1,45 @@
+{
+  "v2_case_pellenc_st": {
+    "meta": { "description": "Pellenc ST construit des machines de tri de déchets à base d'IA, plus de 2\u00a0500 dans plus de 40 pays. L'entreprise a internalisé le développement de ses modèles et ramené le délai pour obtenir un modèle de 6 à 9 mois à environ 1" },
+    "bc": { "customers": "Clients", "current": "Pellenc ST" },
+    "h1": "Pellenc ST a internalisé le développement de ses modèles et ramené le délai pour obtenir un modèle de 6 à 9 mois à environ un mois",
+    "facts": {
+      "industryLabel": "Industrie", "industry": "Machines de tri de déchets",
+      "fleetLabel": "Parc", "fleet": "Plus de 2\u00a0500 machines dans plus de 40 pays",
+      "usesLabel": "Utilise", "uses": "Data Engine, AI Factory, Reliability Engine"
+    },
+    "band": { "alt": "Une ligne de tri dans un centre de recyclage", "caption": "Machines de tri optique, réentraînées sur de nouveaux matériaux en un mois environ" },
+    "results": {
+      "title": "Avant et après Picsellia",
+      "chartLabel": "Délai pour obtenir un nouveau modèle, en mois",
+      "before": "Avant", "with": "Avec Picsellia",
+      "beforeValue": "6 à 9 mois", "withValue": "Environ 1 mois",
+      "rows": {
+        "time": { "label": "Délai pour obtenir un nouveau modèle", "before": "6 à 9 mois", "after": "Environ 1 mois" },
+        "annotation": { "label": "Annotation", "before": "Environ 1 mois", "after": "2 semaines" },
+        "acquisition": { "label": "Acquisition des données", "before": "1 à 2 mois", "after": "3 à 4 jours" },
+        "deployment": { "label": "Déploiement", "before": "Référence", "after": "4 fois plus rapide" }
+      }
+    },
+    "challenge": {
+      "title": "Le défi",
+      "imgAlt": "Bouteilles et emballages sur une ligne de tri",
+      "p1": "Les clients de Pellenc ST, parmi lesquels Paprec, Veolia et Suez, demandaient un tri que les capteurs classiques ne savent pas faire\u00a0: cartouches de silicone, séparation plus nette entre papier et carton. Chaque demande nécessitait un nouveau modèle de vision, fonctionnant en temps réel sur la machine",
+      "p2": "Le développement des modèles dépendait d'un partenaire externe. Un nouveau modèle prenait de 6 à 9 mois, et l'annotation seule environ un mois"
+    },
+    "changed": {
+      "title": "Ce qui a changé",
+      "p1": "L'équipe a migré ses données, ses datasets et ses experiments sur Picsellia. L'annotation se déroule en campagnes, avec pré-annotation par IA. Les modèles sont déployés sur les machines et surveillés au même endroit, et Picsellia se connecte à l'installation Airflow et MLflow qu'elle avait déjà",
+      "p2": "Le réentraînement et le déploiement se font désormais en interne, sans dépendance externe"
+    },
+    "quote": { "text": "«\u00a0Utiliser Picsellia a changé notre façon de développer, de surveiller et de déployer nos modèles.\u00a0»", "author": "Kévin Alazet, Product Owner IA, Pellenc ST" },
+    "uses": {
+      "title": "Ce qu'ils utilisent",
+      "cta": "Voir le module",
+      "dataEngine": { "name": "Data Engine", "desc": "Data lake, annotation avec pré-annotation, campagnes", "alt": "Écran de Data Engine" },
+      "aiFactory": { "name": "AI Factory", "desc": "Experiment tracking, pipelines d'entraînement avec Airflow et MLflow", "alt": "Écran d'AI Factory" },
+      "reliability": { "name": "Reliability Engine", "desc": "Déploiement sur les machines et monitoring", "alt": "Écran de Reliability Engine" }
+    },
+    "cta": { "title": "Internalisez le développement de vos modèles" }
+  }
+}

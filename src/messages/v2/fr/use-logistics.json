@@ -1,0 +1,83 @@
+{
+  "v2_use_logistics": {
+    "metadata": {
+      "title": "Analyse vidéo pour entrepôts et quais de chargement",
+      "description": "Quais, allées, zones de préparation et issues de secours, surveillés par les caméras que vous avez déjà. Picsellia Use vous dit ce qui attend, où, et depuis combien de temps"
+    },
+    "hero": {
+      "bcUse": "Picsellia Use",
+      "bcHere": "Logistique",
+      "badge": "Picsellia Use",
+      "title": "Analyse vidéo pour entrepôts et quais de chargement",
+      "lede": "Quais, allées, zones de préparation et issues de secours, surveillés par les caméras que vous avez déjà. Picsellia Use vous dit ce qui attend, où, et depuis combien de temps",
+      "cta": "Réserver un diagnostic",
+      "secondary": "Voir comment fonctionne Picsellia Use",
+      "zone": "Allée 12 · palette laissée 6 min",
+      "forklift": "Chariot élévateur",
+      "live": "Cam 11 · En direct"
+    },
+    "plan": {
+      "title": "Votre site, zone par zone",
+      "lede": "Dessinez les zones qui comptent sur chaque caméra, et Picsellia Use tient le compte\u00a0: ce qui se trouve dans chaque zone, depuis quand, et ce qui y est depuis trop longtemps",
+      "aria": "Plan au sol d'un entrepôt avec portes de quai, zones de préparation, allées et une issue de secours, chacune avec son statut en direct",
+      "dock": "Quai {n}",
+      "dockAlert": "Quai 4\u00a0: camion en attente depuis 38 min",
+      "staging": "Préparation {n}",
+      "over": "26 palettes, limite 24",
+      "aisles": "Allées 10 à 13",
+      "pallet": "Palette laissée 6 min",
+      "exit": "Issue de secours 2, dégagée",
+      "nowTitle": "En ce moment",
+      "now": "4 quais en chargement · 1 camion en attente · zone de préparation C au-dessus de sa limite · 1 palette laissée dans une allée"
+    },
+    "rules": {
+      "title": "Des règles que vos chefs d'équipe savent lire",
+      "lede": "Chaque règle tient en une phrase\u00a0: une zone, un objet, une durée et ce qui se passe ensuite. Modifiez le threshold le matin, il s'applique dès l'équipe suivante",
+      "items": {
+        "r1": { "title": "Camions en attente au quai", "rule": "«\u00a0Aux <u>quais 1 à 8</u>, <u>un camion</u> en attente depuis plus de <u>30 minutes</u> déclenche <u>un avertissement</u>\u00a0»" },
+        "r2": { "title": "Palettes laissées dans une allée", "rule": "«\u00a0Dans l'<u>allée 12</u>, <u>une palette</u> laissée dans l'allée depuis plus de <u>5 minutes</u> déclenche <u>un avertissement</u>\u00a0»" },
+        "r3": { "title": "Zone de préparation en surcapacité", "rule": "«\u00a0Dans la <u>zone de préparation C</u>, <u>plus de 24 palettes</u> pendant <u>10 minutes</u> déclenchent <u>une alerte</u>\u00a0»" },
+        "r4": { "title": "Issues de secours dégagées", "rule": "«\u00a0Devant l'<u>issue de secours 2</u>, <u>tout objet</u> présent plus de <u>60 secondes</u> déclenche <u>une alerte</u>\u00a0»" }
+      }
+    },
+    "report": {
+      "title": "Des rapports d'équipe à partir d'une seule question",
+      "lede": "Demandez ce qui s'est passé et obtenez une réponse qui cite ses observations. Chaque chiffre renvoie aux clips qui le justifient",
+      "question": "«\u00a0Quels quais ont eu un camion en attente de plus de 30 minutes cette nuit\u00a0?\u00a0»",
+      "chartTitle": "Attente la plus longue par quai, équipe de nuit",
+      "example": "Exemple",
+      "aria": "Attente la plus longue d'un camion par quai pendant l'équipe de nuit",
+      "minutes": "{n} min",
+      "answer": "Les quais 3, 4 et 8 ont dépassé 30 minutes. L'attente la plus longue a eu lieu au quai 4, de 03:12 à 04:16. Sources\u00a0: OBS-5120, OBS-5134, OBS-5141"
+    },
+    "privacy": {
+      "title": "Pas de reconnaissance faciale. Pas d'identification des opérateurs",
+      "body": "Picsellia Use détecte des objets et des événements, jamais l'identité de quelqu'un. Les vidéos restent sur la machine de votre site"
+    },
+    "start": {
+      "title": "Un diagnostic sur un quai ou une zone",
+      "diagTitle": "Diagnostic",
+      "diagBody": "Envoyez-nous 24 heures de vidéo d'un quai ou d'une zone et nommez l'objet qui compte. Nous entraînons un modèle dessus, lançons Picsellia Use sur vos vidéos et vous présentons ce qu'il a trouvé",
+      "diagCta": "Réserver un diagnostic",
+      "workTitle": "Atelier",
+      "workBody": "Nous travaillons avec vos équipes pour choisir le quai ou la zone, définir les objets à apprendre et écrire ensemble les premières règles",
+      "workCta": "Réserver un atelier",
+      "note": "Puis un pilote sur une ligne pendant six semaines maximum, avec des critères de succès écrits avant le début"
+    },
+    "faq": {
+      "title": "Questions sur la logistique",
+      "items": [
+        { "question": "Faut-il de nouvelles caméras\u00a0?", "answer": "Non. Picsellia Use fonctionne avec les caméras déjà installées dans votre entrepôt et sur vos quais" },
+        { "question": "Lit-il les plaques d'immatriculation ou identifie-t-il les chauffeurs\u00a0?", "answer": "Non. Il détecte des objets et des événements, comme un camion à quai ou une palette dans une allée, jamais l'identité de quelqu'un" },
+        { "question": "Faut-il une connexion internet\u00a0?", "answer": "Non. Il fonctionne hors ligne, sur une machine installée sur site" },
+        { "question": "Peut-il compter les palettes d'une zone\u00a0?", "answer": "Oui, une fois que le modèle a appris vos palettes et vos charges. Chaque déploiement commence par un modèle entraîné sur vos objets" },
+        { "question": "En combien de temps peut-on démarrer\u00a0?", "answer": "Picsellia Use est opérationnel en 3 jours" }
+      ]
+    },
+    "cta": {
+      "title": "Quais, allées et zones de préparation, surveillés depuis une seule machine",
+      "primary": "Réserver un diagnostic",
+      "secondary": "Voir comment fonctionne Picsellia Use"
+    }
+  }
+}

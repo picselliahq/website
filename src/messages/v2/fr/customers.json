@@ -1,0 +1,37 @@
+{
+  "v2_customers": {
+    "meta": {
+      "title": "Clients",
+      "description": "Des équipes industrielles qui font tourner la computer vision en production sur Picsellia, dans des usines, sur des lignes de tri, sur des réseaux électriques et dans les champs"
+    },
+    "hero": {
+      "title": "Clients",
+      "lede": "Des équipes industrielles qui font tourner la computer vision en production sur Picsellia, dans des usines, sur des lignes de tri, sur des réseaux électriques et dans les champs"
+    },
+    "stories": {
+      "title": "Témoignages clients",
+      "read": "Lire le témoignage",
+      "pellenc": { "industry": "Machines de tri de déchets", "label": "Délai pour obtenir un nouveau modèle", "metric": "De 6 à 9 mois à environ 1" },
+      "altaroad": { "industry": "Construction et déchets", "label": "Temps des data scientists consacré à la maintenance", "metric": "De 50\u00a0% à 10\u00a0%" },
+      "sgs": { "industry": "Tests en laboratoire", "label": "Jours par itération de modèle", "metric": "De 3 à 1" },
+      "ficha": { "industry": "Gestion des déchets", "label": "Vitesse d'annotation", "metric": "3 fois plus vite" }
+    },
+    "anon": {
+      "title": "Résultats de clients que nous ne pouvons pas nommer",
+      "lede": "Résultats anonymisés de projets dans l'énergie, l'agriculture et l'aérospatial",
+      "grid": { "alt": "Inspection du réseau électrique par hélicoptère", "tag": "Énergie · Inspection du réseau électrique par hélicoptère", "result": "10\u00a0To de nouvelles images chaque semaine, ingérées et versionnées" },
+      "wind": { "alt": "Inspection d'éoliennes par drone", "tag": "Énergie · Inspection d'éoliennes par drone", "result": "Une précision de niveau humain en 4 mois" },
+      "crop": { "alt": "Surveillance de cultures par drone", "tag": "Agriculture · Surveillance de cultures par drone", "result": "Des cycles de réentraînement ramenés à 48 heures" },
+      "aero": { "alt": "Navigation à l'atterrissage d'un avion", "tag": "Aérospatial · Navigation à l'atterrissage d'un avion", "result": "Plus de 20 ingénieurs sur les mêmes données et les mêmes modèles" }
+    },
+    "industries": {
+      "title": "Par industrie",
+      "manufacturing": "Industrie manufacturière",
+      "recycling": "Déchets et recyclage",
+      "energy": "Énergie et utilities",
+      "aerospace": "Aérospatial",
+      "agriculture": "Agriculture"
+    },
+    "cta": { "title": "Commencez par un cas d'usage et vos propres données" }
+  }
+}

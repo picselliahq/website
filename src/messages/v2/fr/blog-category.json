@@ -1,0 +1,27 @@
+{
+  "v2_blog_category": {
+    "breadcrumbBlog": "Blog",
+    "breadcrumbCategory": "Catégorie",
+    "count": "{count, plural, one {# article} other {# articles}}",
+    "readTime": "{date} · {time}",
+    "pills": {
+      "all": "Tous",
+      "computerVision": "Computer vision",
+      "mlops": "MLOps",
+      "dataManagement": "Gestion des données",
+      "product": "Produit",
+      "customerStories": "Témoignages clients",
+      "news": "Actualités"
+    },
+    "descriptions": {
+      "mlops": "Comment versionner, entraîner, déployer et surveiller des modèles de computer vision sans perdre la trace des données qui ont produit chaque modèle"
+    },
+    "listTitle": "Tous les articles {category}",
+    "newsletter": {
+      "title": "Les nouveaux articles {category}, dans votre boîte mail",
+      "label": "E-mail professionnel",
+      "placeholder": "vous@entreprise.com",
+      "submit": "S'abonner"
+    }
+  }
+}

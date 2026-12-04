@@ -1,0 +1,119 @@
+{
+  "v2_compare_cvat": {
+    "meta": {
+      "title": "Picsellia vs CVAT (2026)\u00a0: annotation open source vs production",
+      "description": "Picsellia vs CVAT\u00a0: CVAT est un outil d'annotation open source solide. Picsellia couvre tout le cycle de vie de la computer vision, du data lake au modèle en production."
+    },
+    "hero": {
+      "crumb": "Comparatifs / Picsellia vs CVAT",
+      "title": "Une alternative à CVAT pour mettre les modèles en production",
+      "lede": "CVAT est un outil d'annotation open source solide. Picsellia couvre tout le cycle de vie de la computer vision sur une seule plateforme, du data lake au modèle en production, développée et accompagnée en Europe",
+      "free": "Essayer l'offre gratuite",
+      "updated": "Dernière mise à jour\u00a0: novembre 2026, d'après la documentation publique"
+    },
+    "shots": {
+      "caption": "Picsellia, du data lake à la production",
+      "items": [
+        { "src": "p_umap", "alt": "Écran data lake et embeddings dans Picsellia", "label": "Data lake et embeddings" },
+        { "src": "p_studio", "alt": "Écran d'annotation dans Picsellia", "label": "Annotation" },
+        { "src": "p_metrics", "alt": "Écran des experiments dans Picsellia", "label": "Experiments" },
+        { "src": "p_deploy", "alt": "Écran des déploiements dans Picsellia", "label": "Déploiements" }
+      ]
+    },
+    "lifecycle": {
+      "title": "Où se place chaque outil dans le cycle de vie",
+      "stages": ["Data lake et curation", "Annotation", "Entraînement", "Registre de modèles", "Déploiement", "Monitoring"],
+      "picsellia": "Picsellia",
+      "cvat": "CVAT",
+      "covered": "Couvert",
+      "partlyAria": "Partiellement couvert",
+      "notAria": "Non couvert",
+      "partly": "Partiel",
+      "another": "Autre outil",
+      "note": "CVAT organise les données en projets et en tâches d'annotation"
+    },
+    "why": {
+      "title": "Pourquoi les équipes dépassent CVAT",
+      "items": [
+        { "title": "Une structure qui passe à l'échelle", "text": "Un data lake, des datasets versionnés et des projets, au lieu d'un tas de tâches et d'exports. Vous savez toujours quelles données ont entraîné quel modèle" },
+        { "title": "Gestion d'équipe intégrée", "text": "Campagnes d'annotation avec étapes de review, annotateurs externes qui ne voient que leurs tâches, et rôles pour chaque équipe" },
+        { "title": "Tout le cycle au même endroit", "text": "Données, labels, entraînement, déploiement et monitoring partagent la même traçabilité, sans scripts pour recoller les outils" },
+        { "title": "Entraînement sans nouvelle infrastructure", "text": "Lancez des experiments sur nos GPUs ou votre cloud, suivez-les et enregistrez le meilleur run comme version de modèle" },
+        { "title": "Monitoring après le déploiement", "text": "Les prédictions en production sont surveillées pour détecter le drift, revues par vos experts et transformées en prochain training set" },
+        { "title": "Européen, et accompagné", "text": "Certifié ISO 27001:2022, hébergement UE ou on-prem, et des ingénieurs qui connaissent la computer vision au bout du fil" }
+      ]
+    },
+    "features": {
+      "title": "Fonctionnalité par fonctionnalité",
+      "picsellia": "Picsellia",
+      "cvat": "CVAT",
+      "groups": [
+        { "name": "Annotation", "rows": [
+          ["Types d'annotation", "Classification, bounding boxes, polygons, masks, keypoints et vidéo", "Bounding boxes, polygons, polylines, keypoints, masks et vidéo"],
+          ["Annotation assistée par IA", "Pré-annotation avec vos propres modèles et des modèles de fondation", "Annotation assistée par des modèles comme SAM"],
+          ["Workflows d'équipe", "Campagnes avec étapes d'annotation et de review, sample rates, issues épinglées sur l'image", "Assignations, reviews et rôles"]
+        ] },
+        { "name": "Gestion des données", "rows": [
+          ["Versioning des datasets", "Chaque dataset est versionné, chaque modèle est lié à sa version", "Via des exports, en dehors de CVAT"],
+          ["Recherche et curation", "Recherche par similarité, requêtes sur les métadonnées et les embeddings", "Filtres dans les projets et les tâches"],
+          ["Stockage", "Connectez Amazon S3, Google Cloud Storage ou Azure Blob, sans rien déplacer", "Connecteurs de stockage cloud"]
+        ] },
+        { "name": "Entraînement et modèles", "rows": [
+          ["Experiment tracking", "Métriques, artefacts et logs de chaque run", "Hors du périmètre de CVAT"],
+          ["Entraînement", "Nos pipelines ou votre propre code, sur nos GPUs ou votre cloud", "Hors du périmètre de CVAT"],
+          ["Registre de modèles", "Versions avec leur dataset, leurs paramètres et leurs métriques", "Hors du périmètre de CVAT"]
+        ] },
+        { "name": "Déploiement et monitoring", "rows": [
+          ["Serving", "Toute version de modèle sur GPU ou CPU, avec ONNX Runtime, TensorRT ou PyTorch", "Hors du périmètre de CVAT"],
+          ["Monitoring en production", "Drift surveillé sur les prédictions en production, revues par vos experts", "Hors du périmètre de CVAT"],
+          ["Réentraînement", "Les prédictions revues alimentent une version de dataset et l'entraînement suivant", "Hors du périmètre de CVAT"]
+        ] },
+        { "name": "Enterprise", "rows": [
+          ["Auto-hébergement", "On-prem avec Kubernetes et Helm ou Docker Compose, y compris en air-gapped, installé et accompagné par notre équipe", "Édition community exploitée par votre équipe, ou édition Enterprise"],
+          ["Sécurité", "ISO 27001:2022, SSO avec SAML, journaux d'audit", "SSO et journaux d'audit sur les offres payantes"],
+          ["Support", "Des ingénieurs solutions qui connaissent la computer vision", "Communauté, ou offres payantes"]
+        ] }
+      ],
+      "note": "Les informations sur CVAT proviennent de sa documentation publique de novembre 2026. Vérifiez les options actuelles auprès de CVAT"
+    },
+    "stay": {
+      "title": "Restez sur CVAT si",
+      "items": [
+        "Vous n'avez besoin que de l'annotation, et l'entraînement et le déploiement se font ailleurs pour de bon",
+        "Vous êtes une petite équipe encore en phase de prototypage",
+        "Vous avez des ingénieurs pour héberger, mettre à jour et sécuriser CVAT vous-mêmes",
+        "L'édition community couvre tout ce dont vous avez besoin"
+      ]
+    },
+    "move": {
+      "title": "Migrer depuis CVAT",
+      "steps": [
+        "Listez vos projets, vos label maps et vos types d'annotation, y compris la vidéo et les masks",
+        "Exportez-les depuis CVAT en COCO, YOLO ou Pascal VOC, les formats que Picsellia importe",
+        "Importez d'abord un projet représentatif et comparez le nombre de labels classe par classe",
+        "Gardez CVAT en lecture seule pendant quelques semaines, le temps que l'équipe travaille dans Picsellia, puis migrez le reste"
+      ],
+      "diagramAria": "Export depuis CVAT, conversion via un format standard, import dans le data lake et les datasets de Picsellia",
+      "cvat": "CVAT",
+      "cvatSub": "vos projets et labels",
+      "picsellia": "Picsellia",
+      "picselliaSub": "data lake, versions de dataset, ontology"
+    },
+    "logos": "Des équipes qui font tourner la computer vision en production sur Picsellia",
+    "faq": {
+      "title": "Picsellia et CVAT\u00a0: questions fréquentes",
+      "items": [
+        { "question": "Quelle est la principale différence entre Picsellia et CVAT\u00a0?", "answer": "CVAT est un outil d'annotation open source. Picsellia est une plateforme de computer vision qui couvre l'annotation, mais aussi le data lake, le versioning des datasets, l'entraînement, le déploiement et le monitoring en production, avec une traçabilité sur chaque étape" },
+        { "question": "Picsellia est-elle une bonne alternative à CVAT\u00a0?", "answer": "Oui, pour les équipes qui mènent la computer vision jusqu'à la production. Vous gardez ce pour quoi vous utilisez CVAT (types d'annotation, annotation assistée par IA, review) et vous ajoutez les étapes que CVAT ne couvre pas" },
+        { "question": "Puis-je migrer mes projets de CVAT vers Picsellia\u00a0?", "answer": "Oui. Exportez vos annotations depuis CVAT en COCO, YOLO ou Pascal VOC et importez-les dans Picsellia. Notre équipe peut piloter le premier projet avec vous" },
+        { "question": "CVAT est-il moins cher parce qu'il est open source\u00a0?", "answer": "La licence est gratuite. Auto-héberger CVAT demande tout de même du temps d'ingénierie pour l'hébergement, les mises à jour et la sécurité, et les étapes que CVAT ne couvre pas exigent d'autres outils et le temps de les connecter" },
+        { "question": "Picsellia peut-elle être auto-hébergée comme CVAT\u00a0?", "answer": "Oui. Picsellia s'exécute sur votre infrastructure avec Kubernetes et Helm ou Docker Compose, y compris en air-gapped, ou dans une région de l'UE. Notre équipe l'installe et en assure le support" },
+        { "question": "Picsellia convient-elle aux industries réglementées\u00a0?", "answer": "Oui. Picsellia est certifiée ISO 27001:2022, propose un hébergement UE ou un déploiement on-prem, et conserve la traçabilité de chaque image à chaque version de modèle" }
+      ]
+    },
+    "cta": {
+      "title": "Comparez les deux sur l'un de vos projets",
+      "lede": "Apportez un projet. Nous l'examinons avec votre équipe et nous vous disons si Picsellia est le bon choix"
+    }
+  }
+}

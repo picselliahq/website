@@ -1,0 +1,28 @@
+{"v2_aerospace": {
+  "meta": {"title": "Aérospatial - IA d'inspection et de maintenance aéronautique", "description": "Computer vision pour l'inspection des aéronefs : entraînez des modèles sur vos propres images pour détecter défauts de surface, composants usés et débris sur piste, chacun traçable jusqu'à ses données."},
+  "hero": {"crumb": "Industries / Aérospatial", "title": "Computer vision pour l'inspection des aéronefs", "lede": "Défauts de surface, composants usés, débris sur la piste. Entraînez des modèles d'inspection sur vos propres images, assurez la traçabilité de chacun jusqu'à ses données et exécutez-les là où vos données doivent rester", "imageAlt": "Grille Picsellia d'images aériennes d'avions militaires et civils sur des aires de trafic et des pistes", "secondary": "Découvrir la plateforme Picsellia"},
+  "cases": {"title": "Cas d'usage d'inspection dans l'aérospatial", "lede": "Vos inspecteurs définissent ce qu'est un constat. Les modèles apprennent de leurs labels, et chaque nouveau type de constat devient une nouvelle version de modèle",
+    "surface": {"title": "Inspection de surface des aéronefs", "body": "Bosses, rayures, corrosion et peinture endommagée, détectées sur des images de la cellule prises par drone ou avec un appareil portable"},
+    "wear": {"title": "Usure des composants", "body": "Aubes, joints et panneaux comparés d'un contrôle à l'autre, pour repérer l'usure avant qu'elle ne devienne un constat"},
+    "fod": {"title": "Débris et corps étrangers", "body": "Boulons, fragments et outils sur les pistes et les aires de trafic, détectés avant qu'ils ne rencontrent un pneu ou un moteur", "tag": "FOD"},
+    "assembly": {"title": "Vérification de l'assemblage", "body": "Fixations, faisceaux et pièces contrôlés par rapport à la référence à chaque étape d'assemblage"}},
+  "trace": {"title": "Chaque constat remonte jusqu'à ses données", "lede": "Quand un auditeur demande pourquoi le modèle a signalé un panneau, la réponse est à un clic : l'image, la personne qui l'a annotée, la version du dataset, le run d'entraînement et la version du modèle",
+    "image": {"k": "Image", "v": "IMG_0412.tif", "n": "Passage de drone, hangar 3"},
+    "label": {"k": "Label", "v": "corrosion", "n": "Par un inspecteur certifié, avec la date"},
+    "dataset": {"k": "Dataset", "v": "fuselage-v12", "n": "Verrouillé"},
+    "experiment": {"k": "Experiment", "v": "run-48", "n": "Paramètres, métriques, logs"},
+    "model": {"k": "Modèle", "v": "v7", "n": "En production"},
+    "prediction": {"k": "Prédiction", "v": "constat n° 2291", "n": "Vérifiée par un inspecteur"}},
+  "story": {"imageAlt": "Train d'atterrissage sur une piste", "kicker": "Sur le terrain · Navigation à l'atterrissage des aéronefs", "title": "Plus de 20 ingénieurs sur les mêmes données et les mêmes modèles", "body": "Une équipe navigation a entraîné des modèles sur 50 millions de points de simulation, avec chaque dataset et chaque run partagés au même endroit"},
+  "hosting": {"title": "Options d'hébergement pour les données aérospatiales", "link": "Sécurité et conformité",
+    "eu": {"title": "Hébergement dans une région de l'UE", "body": "Géré par Picsellia, mises à jour appliquées pour vous"},
+    "infra": {"title": "Sur votre infrastructure", "body": "Dans votre data center ou sur votre propre compte cloud"},
+    "air": {"title": "Air-gapped", "body": "Une installation complète hors ligne, livrée sur supports sécurisés"}},
+  "faq": {"title": "Questions sur l'aérospatial", "items": [
+    {"question": "Comment Picsellia accompagne-t-elle la computer vision dans l'aérospatial ?", "answer": "Les équipes aérospatiales utilisent Picsellia pour stocker leurs images d'inspection, les annoter avec leurs inspecteurs, entraîner et versionner des modèles d'inspection, puis en assurer le monitoring en production, chaque modèle étant traçable jusqu'à ses données"},
+    {"question": "Quelles inspections aérospatiales Picsellia peut-elle prendre en charge ?", "answer": "L'inspection de surface des aéronefs, l'analyse de l'usure des composants, la détection de corps étrangers et la vérification d'assemblage, entre autres. Picsellia n'a pas de modèle générique : vous l'entraînez sur vos propres constats"},
+    {"question": "Comment Picsellia rend-il les modèles d'inspection auditables ?", "answer": "Chaque dataset est versionné, chaque run d'entraînement est suivi avec ses paramètres et ses métriques, et chaque version de modèle pointe vers le dataset dont elle est issue"},
+    {"question": "Picsellia peut-elle fonctionner on-prem ou en air-gapped ?", "answer": "Oui. Picsellia fonctionne dans une région de l'UE, sur votre propre infrastructure ou en installation complète hors ligne, livrée sur supports sécurisés"},
+    {"question": "Peut-on utiliser des images de drone et de très grandes images ?", "answer": "Oui. Les images et vidéos de drones, de caméras portatives et de caméras fixes arrivent dans le même data lake. Les très grandes images sont affichées par tuiles, une option activée sur demande"}]},
+  "cta": {"title": "Apportez une inspection et un échantillon de vos images", "lede": "Nous l'examinons avec vos inspecteurs et rédigeons les critères de réussite d'un pilote avant son démarrage"}
+}}

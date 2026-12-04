@@ -1,0 +1,103 @@
+{
+  "v2_datasets": {
+    "meta": {
+      "title": "Gestion des datasets - Versionner et organiser",
+      "description": "Versionnement de datasets pour la computer vision\u00a0: figez les images et les labels sur lesquels un modèle a appris, forkez pour tester une idée, verrouillez ce qui est parti en production, revenez en arrière à tout moment."
+    },
+    "bc": { "platform": "Plateforme", "dataEngine": "Data Engine", "current": "Gestion des datasets" },
+    "hero": {
+      "title": "Versionnement de datasets pour la computer vision",
+      "lede": "Figez les images et les labels sur lesquels un modèle a appris. Forkez pour tester une idée, verrouillez ce qui est parti en production, et revenez à n'importe quelle version",
+      "docs": "Lire la documentation",
+      "locked": "Verrouillée",
+      "versions": {
+        "initial": { "name": "initial", "desc": "Première sélection depuis le data lake" },
+        "v2": { "name": "v2", "desc": "Labels corrigés après review", "tag": "exp-12" },
+        "v3": { "name": "v3", "desc": "Fissures rares ajoutées", "tag": "exp-14 · en production" },
+        "boxes": { "name": "v3-boxes", "desc": "Rectangles uniquement, forkée depuis v3" }
+      }
+    },
+    "holds": {
+      "title": "Ce que contient une version",
+      "lede": "Une version fige quatre couches ensemble. Chaque entraînement et chaque évaluation renvoie à une seule version, si bien qu'un résultat peut toujours être retracé et reproduit",
+      "layers": [
+        { "title": "Attributs", "body": "Attributs de shape et d'image, typés, obligatoires ou bornés" },
+        { "title": "Labelmap", "body": "Les labels utilisés par cette version, les mêmes pour tous les annotateurs" },
+        { "title": "Annotations", "body": "Bounding boxes, polygons, masks et keypoints, avec leur auteur et leur date" },
+        { "title": "Images", "body": "Choisies dans le data lake, jamais copiées hors de votre bucket" }
+      ],
+      "labelmap": "Labelmap",
+      "attributes": "Attributs",
+      "attrRows": [
+        { "label": "paint_defect · boolean", "value": "false" },
+        { "label": "station · choice", "value": "welding-2" },
+        { "label": "shift · string", "value": "night" }
+      ]
+    },
+    "ops": {
+      "title": "Six opérations sur les datasets, toutes journalisées",
+      "lede": "Importez COCO, Pascal VOC, YOLO et ViaLabel. Tout le reste se passe dans le dataset, et chaque job apparaît dans le panneau Jobs",
+      "items": [
+        { "title": "Fork", "body": "Démarrez une nouvelle version à partir de tout ou partie d'une version existante, avec sa labelmap, ses annotations, ses attributs et ses tags, ou n'importe quelle combinaison" },
+        { "title": "Copier dans une version", "body": "Ajoutez des images sélectionnées, avec leurs annotations et leurs tags, à une autre version du même dataset" },
+        { "title": "Importer des shapes", "body": "Reprenez les shapes d'une version sœur, en renommant ou en fusionnant des labels au passage. Créez une version avec des rectangles uniquement, sans réannoter" },
+        { "title": "Verrouiller", "body": "Figez une version pour que ses images, ses annotations et ses labels ne puissent plus changer. Déverrouillez-la quand vous en avez besoin" },
+        { "title": "Transférer", "body": "Déplacez une version vers un autre dataset avec ses images, ses annotations et ses labels. Les accès suivent le nouveau dataset" },
+        { "title": "Découper et exporter", "body": "Découpez avec une seed fixe. Exportez en COCO, YOLO, Pascal VOC ou en masks sémantiques" }
+      ]
+    },
+    "find": {
+      "title": "Trouvez la seule box qui n'a rien à faire là",
+      "items": [
+        { "title": "Analytics", "body": "Des métriques de qualité calculées une fois la version annotée, et des métriques de campagne pendant l'annotation" },
+        { "title": "Graphiques", "body": "Des agrégats sur les images, groupés par label, surface de la shape, tag ou attribut" },
+        { "title": "Vue des shapes", "body": "Chaque bounding box, polygon et mask pris isolément, filtrés par label ou par taille et cartographiés avec des embeddings" }
+      ],
+      "alt": "Vue des shapes du label crack\u00a0: onze fissures dans du béton et une image satellite annotée crack par erreur, signalée pour review"
+    },
+    "rules": {
+      "title": "Une labelmap avec des règles",
+      "p1": "Ajoutez des attributs à un label, renseignés shape par shape, ou à l'image entière. Chaînes, nombres, dates et booléens, avec des choix, des bornes et des champs obligatoires",
+      "p2": "Les valeurs erronées bloquent l'enregistrement, pour que les reviewers consacrent leur temps aux cas difficiles. Les attributs suivent les forks et accompagnent les exports COCO",
+      "alt": "Carrosseries de voiture sur une ligne d'assemblage, vues du dessus",
+      "label": "car_body",
+      "shape": "Rectangle",
+      "rows": [
+        { "label": "paint_defect · boolean, requis", "value": "false" },
+        { "label": "station · choice", "value": "welding-2" },
+        { "label": "gap_mm · float, 0 à 5", "value": "7.2" }
+      ],
+      "error": "gap_mm doit être compris entre 0 et 5. L'enregistrement est bloqué"
+    },
+    "proc": {
+      "title": "Processings sur une version",
+      "lede": "Du code qui s'exécute sur notre infrastructure, sur une version, et écrit son résultat dans une nouvelle",
+      "items": [
+        { "title": "Pré-annotation", "body": "Exécutez une version de modèle et conservez les shapes au-dessus du niveau de confiance que vous fixez" },
+        { "title": "Augmentation", "body": "Générez des copies pivotées ou transformées dans une nouvelle version" },
+        { "title": "Votre propre processing", "body": "Écrivez-le une fois, limitez-le aux types de version auxquels il convient" }
+      ]
+    },
+    "related": [
+      { "kicker": "D'où viennent les images", "title": "Data lake" },
+      { "kicker": "Où les labels sont créés", "title": "Outil d'annotation" },
+      { "kicker": "Où les versions sont utilisées", "title": "AI Factory" }
+    ],
+    "faq": {
+      "title": "Questions sur la gestion des datasets",
+      "items": [
+        { "question": "Qu'est-ce que le versionnement de datasets en computer vision\u00a0?", "answer": "Enregistrer l'état exact d'un dataset, ses images, ses labels et ses annotations, sous forme de version à laquelle on peut revenir. Les modèles entraînés sur une version peuvent toujours lui être rattachés" },
+        { "question": "Les versions de dataset sont-elles immuables\u00a0?", "answer": "Chaque entraînement et chaque évaluation pointe vers une version précise. Verrouillez une version et ses images, ses annotations et ses labels ne peuvent plus changer, tandis qu'elle reste forkable" },
+        { "question": "Deux personnes peuvent-elles travailler en même temps sur le même dataset\u00a0?", "answer": "Oui. Chacune forke la version dont elle a besoin et travaille dans la sienne, puis copie le résultat là où il doit aller" },
+        { "question": "Quels formats d'annotation peut-on importer et exporter\u00a0?", "answer": "Import de COCO, Pascal VOC, YOLO et ViaLabel. Export en COCO, YOLO, Pascal VOC et masks sémantiques. Les attributs sont conservés dans COCO" },
+        { "question": "Peut-on réutiliser des labels avec un autre type de shape\u00a0?", "answer": "Oui. Importez des shapes depuis une autre version du même dataset dans une version qui a son propre type et sa propre labelmap, en renommant ou en fusionnant des labels au passage" },
+        { "question": "Qui peut voir un dataset\u00a0?", "answer": "Les accès se définissent sur le dataset et s'appliquent à toutes ses versions. Une version déplacée vers un autre dataset reprend les accès de ce dataset" }
+      ]
+    },
+    "cta": {
+      "title": "Apportez un dataset et son historique",
+      "lede": "Nous le reconstruisons avec vous sous forme de versions, pour que votre prochain modèle puisse être rattaché à ses données",
+      "free": "Essayer l'offre gratuite"
+    }
+  }
+}

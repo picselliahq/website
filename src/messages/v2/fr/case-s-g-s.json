@@ -1,0 +1,49 @@
+{
+  "v2_case_sgs": {
+    "meta": { "description": "SGS automatise l'analyse visuelle dans ses laboratoires grâce à la computer vision, et est passé de 3 jours à 1 jour par itération de modèle en exécutant tous ses modèles sur Picsellia" },
+    "bc": { "customers": "Clients", "current": "SGS" },
+    "hero": {
+      "title": "SGS est passé de 3 jours à 1 jour par itération de modèle",
+      "lede": "SGS est un leader mondial du test, de l'inspection et de la certification. Son équipe computer vision automatise l'analyse visuelle dans ses laboratoires, et exécute désormais tous ses modèles sur une seule plateforme",
+      "chartLabel": "Une itération de modèle, de la préparation des données à l'évaluation",
+      "before": "Avant",
+      "after": "Avec Picsellia",
+      "day1": "Jour 1",
+      "day2": "Jour 2",
+      "day3": "Jour 3",
+      "industryLabel": "Industrie",
+      "industry": "Test, inspection et certification",
+      "usesLabel": "Utilise",
+      "uses": "Data lake, annotation, experiment tracking, déploiement",
+      "bandAlt": "Une paillasse de laboratoire avec des échantillons et des pipettes"
+    },
+    "story": {
+      "challengeTitle": "Le défi",
+      "challenge1": "L'équipe passait d'un outil à l'autre pour les données, l'annotation, l'entraînement et le déploiement, et perdait du temps à chaque passage de relais",
+      "challenge2": "Sans versions de datasets, personne ne pouvait dire quelles données avaient entraîné quel modèle. Quatre ingénieurs menaient plus de dix projets, sans espace commun pour les datasets, les modèles ou les résultats",
+      "changedTitle": "Ce qui a changé",
+      "changed1": "Les datasets, les annotations et les métadonnées sont désormais réunis au même endroit, avec un historique complet des versions, et chaque entraînement est consigné avec ses paramètres et ses métriques",
+      "changed2": "Une itération de modèle prend un jour au lieu de trois, et chaque modèle peut être rattaché aux données exactes qui l'ont produit, ce qui compte pour les travaux de certification"
+    },
+    "how": {
+      "title": "Comment SGS travaille dans Picsellia",
+      "s1": { "title": "Data lake", "body": "Images et annotations avec historique complet des versions" },
+      "s2": { "title": "Annotation", "body": "Annotation avec review et contrôles qualité" },
+      "s3": { "title": "Experiments", "body": "Métriques, paramètres et artefacts consignés automatiquement" },
+      "s4": { "title": "Déploiement", "body": "Des modèles livrés avec leur traçabilité" }
+    },
+    "quote": {
+      "text": "«\u00a0Picsellia a unifié tout notre workflow. Ce qui nous prenait 3 jours en prend désormais 1. Nous pouvons enfin nous concentrer sur la résolution de problèmes de computer vision plutôt que de nous battre avec notre chaîne d'outils.\u00a0»",
+      "author": "Tristan Cotte, ingénieur computer vision, SGS"
+    },
+    "use": {
+      "title": "Ce qu'ils utilisent",
+      "see": "Voir le module",
+      "m1": { "title": "Data Engine", "body": "Data lake, versions et annotation" },
+      "m2": { "title": "AI Factory", "body": "Experiment tracking" },
+      "m3": { "title": "Reliability Engine", "body": "Déploiement avec traçabilité" }
+    },
+    "more": { "title": "Autres témoignages clients", "read": "Lire le témoignage" },
+    "cta": { "title": "Réduisez le temps par itération de modèle" }
+  }
+}

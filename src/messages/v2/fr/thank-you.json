@@ -1,0 +1,27 @@
+{
+  "v2_thank_you": {
+    "metadata": {
+      "title": "Merci | Picsellia",
+      "description": "Merci. Un ingénieur a bien reçu votre message"
+    },
+    "hero": {
+      "title": "Merci. Un ingénieur a bien reçu votre message",
+      "lede": "Si vous préférez ne pas attendre de réponse, choisissez vous-même un créneau",
+      "cta": "Réserver 30 minutes"
+    },
+    "steps": [
+      { "kicker": "Maintenant", "title": "Un ingénieur vous lit", "body": "Votre message arrive chez quelqu'un qui construit des systèmes de computer vision, pas dans une file de leads" },
+      { "kicker": "Étape 2", "title": "Un premier appel sur vos contraintes", "body": "Vos données, vos volumes, où le système doit tourner et à quoi ressemble le succès. Trente minutes" },
+      { "kicker": "Étape 3", "title": "Une proposition écrite", "body": "Si le projet s'y prête\u00a0: périmètre, critères de succès et calendrier d'un pilote sur vos propres données" }
+    ],
+    "wait": {
+      "title": "En attendant",
+      "read": "Lire",
+      "cards": [
+        { "title": "Témoignages clients", "body": "Comment Pellenc ST est passé de plusieurs mois à environ un mois par modèle" },
+        { "title": "Sécurité et conformité", "body": "Hébergement, certifications et les documents demandés par les achats" },
+        { "title": "Le guide MLOps", "body": "Notre guide complet du MLOps pour la computer vision" }
+      ]
+    }
+  }
+}

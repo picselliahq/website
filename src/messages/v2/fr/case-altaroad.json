@@ -1,0 +1,16 @@
+{"v2_case_altaroad":{
+"meta": { "description": "Altaroad suit les flux de déchets sur les chantiers grâce à la computer vision embarquée sur des camions, et a ramené la maintenance des modèles de la moitié du temps de ses data scientists à un dixième" },
+"bc":{"customers":"Clients"},
+"h1":"Altaroad a ramené la maintenance des modèles de la moitié du temps de ses data scientists à un dixième",
+"lede":"Altaroad suit les flux de matériaux et de déchets sur des chantiers et des sites industriels grâce à la computer vision installée sur des poids lourds. Ses data scientists consacrent désormais leur temps à de nouveaux modèles, plutôt qu'à maintenir les anciens à flot",
+"chart":{"title":"Où passe le temps d'un data scientist","before":"Avant","maint":"Maintenance 50\u00a0%","newModels":"Nouveaux modèles","after":"Avec Picsellia","new90":"Nouveaux modèles 90\u00a0%"},
+"facts":{"industryLabel":"Industrie","industry":"Construction et suivi des déchets","usesLabel":"Utilise","uses":"Data lake, experiment tracking, pipelines, monitoring"},
+"bandAlt":"Un camion transportant des déchets de chantier",
+"challenge":{"title":"Le défi","p1":"Altaroad avait besoin de modèles de classification, de détection et de segmentation fonctionnant en même temps, pour des sites et des cas d'usage différents","p2":"Un contrat majeur imposait un délai serré, alors que la moitié du temps des data scientists passait à maintenir les modèles déjà en production"},
+"changed":{"title":"Ce qui a changé","p1":"Les images de chantier sont réunies dans un seul data lake. Les modèles sont entraînés en parallèle, livrés par des pipelines automatisés et surveillés sur tous les sites","p2":"La maintenance est tombée à 10\u00a0% du temps d'un data scientist, et les nouveaux arrivants montent en compétence sur une seule plateforme"},
+"how":{"title":"Comment Altaroad travaille dans Picsellia","s1":{"t":"Collecter les données des sites","d":"Les images des chantiers et des sites industriels dans un seul data lake interrogeable"},"s2":{"t":"Entraîner plusieurs modèles","d":"Classification, détection et segmentation, suivies côte à côte"},"s3":{"t":"Déployer avec des pipelines","d":"Des modèles livrés en production sans étape manuelle"},"s4":{"t":"Surveiller chaque site","d":"Performances suivies en production, site par site"}},
+"quote":{"text":"«\u00a0Picsellia nous permet de surveiller tous nos modèles en production de façon efficace et structurée, tout en améliorant sans cesse leurs performances pour offrir à nos clients les modèles les plus fiables et les plus efficaces.\u00a0»","author":"Younes, expert computer vision, Altaroad"},
+"use":{"title":"Ce qu'ils utilisent","see":"Voir le module","de":{"t":"Data Engine","d":"Data lake et versions de datasets"},"af":{"t":"AI Factory","d":"Experiment tracking et pipelines d'entraînement"},"re":{"t":"Reliability Engine","d":"Déploiement et monitoring"}},
+"more":{"title":"Autres témoignages clients","read":"Lire le témoignage"},
+"cta":{"title":"Consacrez vos data scientists aux nouveaux modèles"}
+}}

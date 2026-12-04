@@ -1,0 +1,79 @@
+{
+  "v2_ai_factory": {
+    "metadata": {
+      "title": "AI Factory",
+      "description": "Entraînez avec nos pipelines ou votre propre code, sur nos GPUs ou dans votre cloud. Le meilleur run va au registre avec la version du dataset, les paramètres et les métriques associés"
+    },
+    "hero": {
+      "bcPlatform": "Plateforme",
+      "bcHere": "AI Factory",
+      "title": "Entraînement de modèles et experiment tracking pour la computer vision",
+      "lede": "Entraînez avec nos pipelines ou votre propre code, sur nos GPUs ou dans votre cloud. Le meilleur run va au registre avec la version du dataset, les paramètres et les métriques associés",
+      "docs": "Lire la documentation",
+      "steps": {
+        "train": { "title": "Entraîner", "sub": "vos pipelines ou les nôtres" },
+        "track": { "title": "Suivre", "sub": "chaque run, chaque métrique" },
+        "evaluate": { "title": "Évaluer", "sub": "image par image" },
+        "registry": { "title": "Registre", "sub": "un appel, traçabilité complète" },
+        "automate": { "title": "Automatiser", "sub": "réentraîner depuis la production" }
+      }
+    },
+    "train": {
+      "title": "Choisissez quelle part de l'entraînement vous contrôlez",
+      "modes": {
+        "nocode": { "title": "Sans code", "body": "Choisissez un pipeline prêt à l'emploi dans l'app, réglez les paramètres, lancez. Ultralytics YOLO pour la détection, la segmentation et la classification, SAM2, Grounding DINO, CLIP" },
+        "sdk": { "title": "SDK Python", "body": "Créez des experiments et lancez des runs depuis vos scripts, vos notebooks ou votre CI" },
+        "own": { "title": "Votre propre pipeline", "body": "Packagez votre code d'entraînement en étapes avec CV Engine, testez-le en local, exécutez-le sur un GPU en une commande" }
+      },
+      "gpuTitle": "Nos NVIDIA A100",
+      "gpuBody": "Allouées en un clic et arrêtées à la fin du run. Les environnements CUDA et les files d'attente de jobs sont gérés",
+      "awsTitle": "Ou votre compte AWS SageMaker",
+      "awsBody": "Vos instances, votre facture. Picsellia orchestre les runs et journalise les résultats",
+      "frameworks": "Compatible avec PyTorch, TensorFlow, Ultralytics et Hugging Face"
+    },
+    "track": {
+      "title": "Tout journaliser, puis comparer les runs côte à côte",
+      "lede": "Scalaires, courbes, images, tableaux, matrices de confusion et artefacts, à côté de la version du dataset sur laquelle chaque run a été entraîné. Quand un score bouge, vous voyez quel changement l'a fait bouger",
+      "lossAlt": "Courbe de loss d'entraînement qui descend sur 29 epochs",
+      "dashAlt": "Dashboard d'experiment avec des valeurs de mAP, des métriques par classe, des courbes et des exemples de prédictions"
+    },
+    "evaluate": {
+      "title": "Analyse d'erreurs sur chaque image où le modèle s'est trompé",
+      "lede": "mAP, precision et recall sont calculés pour les bounding boxes, polygons, classifications et keypoints. Filtrez ensuite par score, label ou métadonnées et ouvrez chaque image où le modèle s'est trompé",
+      "alt": "Visionneuse d'évaluation sur une image de fraises : les prédictions de deux experiments et la ground truth dessinées sur chaque fruit, avec le sélecteur d'experiment ouvert"
+    },
+    "registry": {
+      "title": "Registre de modèles avec traçabilité complète",
+      "lede": "Exportez le meilleur run en version de modèle. Le numéro de version s'incrémente, et chacun peut remonter d'une prédiction aux images sur lesquelles le modèle a appris",
+      "items": {
+        "dataset": { "title": "Version du dataset", "sub": "les images et labels exacts" },
+        "experiment": { "title": "Experiment", "sub": "paramètres, métriques, artefacts" },
+        "model": { "title": "Version du modèle", "sub": "poids, framework, Docker" },
+        "deployment": { "title": "Déploiement", "sub": "servi et surveillé" }
+      }
+    },
+    "automate": {
+      "title": "Les données de production deviennent des données d'entraînement",
+      "lede": "Les prédictions passées en review alimentent une version de dataset. Quand il y en a assez, un entraînement démarre tout seul, et le nouveau modèle fait ses preuves à côté du modèle actuel avant de prendre le relais",
+      "retrainTitle": "Réentraîner quand vos reviewers le décident",
+      "retrainBody": "Définissez une fois un threshold de prédictions passées en review et les paramètres d'entraînement",
+      "retrainAlt": "Prédictions passées en review d'un déploiement en industrie manufacturière, avec les tags feedback loop et continuous training et le filtre de statut reviewed",
+      "promoteTitle": "Promouvoir un modèle après son run en shadow",
+      "promoteBody": "La nouvelle version prédit sur les mêmes images de production que le champion, et seules les réponses du champion sont utilisées",
+      "promoteAlt": "Dashboard d'un déploiement en industrie manufacturière : le modèle champion, le modèle shadow avec son bouton Promote, le nombre d'inférences et la latence moyenne"
+    },
+    "faq": {
+      "items": [
+        { "question": "L'entraînement peut-il tourner sur notre propre infrastructure ?", "answer": "Oui. Connectez votre compte AWS SageMaker : vos instances, votre facture, Picsellia orchestre et journalise" },
+        { "question": "Devons-nous modifier nos scripts d'entraînement ?", "answer": "Non. Ajoutez quelques appels au SDK pour journaliser les métriques et les artefacts, ou branchez MLflow" }
+      ]
+    },
+    "cta": {
+      "window": "Nouvel experiment",
+      "title": "Apportez un dataset et une métrique à battre",
+      "dataset": "Dataset : le vôtre",
+      "metric": "Métrique : celle que suit votre équipe",
+      "status": "Statut : prêt à lancer"
+    }
+  }
+}

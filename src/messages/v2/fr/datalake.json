@@ -1,0 +1,107 @@
+{
+  "v2_datalake": {
+    "meta": {
+      "title": "Data lake pour images et vidéos de computer vision",
+      "description": "Data lake Picsellia\u00a0: indexez images et vidéos dans votre bucket ou une région de l'UE, cherchez par métadonnées, tags, similarité ou mots, et transformez une sélection en dataset."
+    },
+    "hero": {
+      "bcPlatform": "Plateforme",
+      "bcEngine": "Data Engine",
+      "bcHere": "Data lake",
+      "title": "Data lake pour images et vidéos de computer vision",
+      "lede": "Indexez images et vidéos là où elles se trouvent déjà, dans votre bucket ou dans une région de l'UE. Cherchez-les par métadonnées, tags, similarité ou mots, et transformez n'importe quelle sélection en dataset",
+      "docs": "Lire la documentation",
+      "imgAlt": "Carte d'un data lake\u00a0: images regroupées selon ce qu'elles montrent, avec trafic routier, terres agricoles, fissures dans le béton et outliers",
+      "chips": {
+        "road": "Trafic routier",
+        "farmland": "Terres agricoles",
+        "cracks": "Fissures dans le béton",
+        "mixed": "Parcelles mixtes",
+        "dry": "Terres sèches et villes",
+        "outlier": "Outlier"
+      },
+      "sitsOn": "Repose sur",
+      "s3": "Amazon S3",
+      "gcs": "Google Cloud Storage",
+      "azure": "Azure Blob",
+      "eu": "Stockage Picsellia dans une région de l'UE"
+    },
+    "find": {
+      "title": "Trouvez les images qui comptent avant d'en annoter une seule",
+      "lede": "Le défaut rare, l'équipe de nuit, le nouveau fournisseur. Trois entrées, sur le même lake",
+      "example": {
+        "label": "Par l'exemple",
+        "imgAlt": "La fissure exemple",
+        "body": "Choisissez une image. Les embeddings OpenCLIP renvoient ses semblables, classés par similarité",
+        "stripAlt": "Huit fissures dans le béton renvoyées comme semblables, avec leurs scores de similarité"
+      },
+      "words": {
+        "label": "Par les mots",
+        "query": "«\u00a0une rivière qui traverse les champs\u00a0»",
+        "body": "Tapez ce que vous cherchez et obtenez les images correspondantes, avant d'annoter quoi que ce soit",
+        "stripAlt": "Images satellite montrant des rivières qui traversent des terres agricoles"
+      },
+      "meta": {
+        "label": "Par métadonnées",
+        "f1": "time_of_day = night",
+        "f2": "camera = drone-02",
+        "f3": "30 derniers jours",
+        "body": "Filtrez sur les métadonnées standard et personnalisées, les tags et les dates. Ou écrivez-le dans le langage de requête",
+        "stripAlt": "Images de nuit prises par drone sur du trafic routier"
+      }
+    },
+    "metadata": {
+      "title": "Des métadonnées sur chaque image, de l'EXIF aux champs personnalisés",
+      "lede": "Un schéma fixe pour la localisation, l'orientation, l'acquisition, la caméra et le contexte, rempli depuis l'EXIF à l'import ou depuis votre pipeline. Des champs personnalisés par-dessus, typés et vérifiés. Les tags organisent le lake, les labels vivent dans les datasets",
+      "imgAlt": "Image satellite de terres agricoles et de villages dans le delta du Nil",
+      "tagK": "Tag", "tagV": "uc-land-cover",
+      "regionK": "Région · métadonnée personnalisée", "regionV": "Delta du Nil",
+      "seasonK": "Saison · métadonnée personnalisée", "seasonV": "hiver",
+      "sizeK": "Taille", "sizeV": "512 × 512\u00a0px",
+      "sensorK": "Capteur · métadonnée personnalisée", "sensorV": "PlanetScope",
+      "acqK": "Acquisition", "acqV": "2026-03-31 15:40",
+      "cloudK": "Couverture nuageuse · métadonnée personnalisée", "cloudV": "18,64\u00a0%"
+    },
+    "storage": {
+      "title": "Connectez votre stockage, rien ne bouge",
+      "own": { "title": "Votre propre bucket", "body": "Amazon S3, Google Cloud Storage ou Azure Blob. Les fichiers restent où ils sont, vous ne les stockez donc jamais deux fois" },
+      "pcs": { "title": "Stockage Picsellia", "body": "Un bucket hébergé pour vous dans une région de l'UE, alimenté depuis l'interface ou le SDK" },
+      "several": { "title": "Plusieurs data lakes", "body": "Un par usine, par équipe ou par client, chacun sur son propre bucket" },
+      "images": { "title": "Images", "badge": "2048 × 1536", "body": "Photos, scans et frames, indexés avec leur EXIF" },
+      "video": { "title": "Vidéo", "body": "Lue dans le navigateur et annotée image par image" },
+      "multi": { "title": "Fichiers multicouches", "ir": "Infrarouge", "rgb": "Projection RGB", "body": "Une projection RGB que vous pouvez voir et annoter, tandis que l'entraînement lit l'original" },
+      "large": { "title": "Très grandes images", "badge": "Chargées à votre niveau de zoom", "tiling": "Tiling", "body": "Seule la partie que vous regardez se charge, à la résolution de votre zoom. Activé sur demande" }
+    },
+    "charts": {
+      "title": "Graphiques et code sur le lake",
+      "p1": "Comptage, moyenne, min, max ou somme, groupés par date, taille, tag, source, métadonnée ou version de dataset. Voyez les conditions qui vous manquent",
+      "p2": "Des processings s'exécutent sur notre infrastructure, sur vos données\u00a0: taguez chaque image avec un modèle CLIP choisi dans une liste, ou écrivez le vôtre",
+      "chartTitle": "Images par tag",
+      "chartQuery": "COUNT · group by TAG"
+    },
+    "next": {
+      "nextK": "Ensuite", "nextTitle": "Transformez une sélection en dataset versionné", "nextLink": "Gestion des datasets",
+      "thenK": "Puis", "thenTitle": "Annotez avec l'aide de l'IA", "thenLink": "Outil d'annotation"
+    },
+    "faq": {
+      "title": "Questions sur le data lake",
+      "q1": "Qu'est-ce qu'un data lake pour la computer vision\u00a0?",
+      "a1": "Un seul endroit qui indexe toutes vos images et vidéos avec leurs métadonnées, pour que vous puissiez les rechercher, les organiser avec des tags et en construire des datasets. Dans Picsellia, le data lake repose sur votre propre bucket ou sur un stockage dans l'UE",
+      "q2": "Mes images doivent-elles quitter mon cloud\u00a0?",
+      "a2": "Non. Connectez votre bucket Amazon S3, Google Cloud Storage ou Azure Blob et importez les objets du bucket\u00a0: les fichiers restent dans votre bucket et Picsellia les indexe",
+      "q3": "Quels formats de fichiers sont pris en charge\u00a0?",
+      "a3": "Images en JPEG, PNG, TIFF, WebP, HEIC et DICOM, et vidéo en MP4, WebM, QuickTime, Ogg et AVI. Les fichiers multicouches comme HDF5 ou TIFF infrarouge peuvent être affichés via une projection RGB",
+      "q4": "Peut-on chercher avec nos propres métadonnées\u00a0?",
+      "a4": "Oui. Les métadonnées standard se recherchent avec le langage de requête, les métadonnées personnalisées avec des filtres. Les deux peuvent être renseignées à l'import avec le SDK",
+      "q5": "Comment fonctionne la recherche par similarité\u00a0?",
+      "a5": "Picsellia calcule des embeddings OpenCLIP pour vos images. Vous cherchez par l'exemple ou par des mots, et vous explorez les clusters et les outliers sur une carte UMAP",
+      "q6": "Peut-on avoir plusieurs data lakes\u00a0?",
+      "a6": "Oui. Une organisation peut avoir plusieurs data lakes, chacun connecté à son propre bucket"
+    },
+    "cta": {
+      "title": "Connectez un bucket et voyez ce qu'il contient",
+      "lede": "Nous indexons avec vous un échantillon de vos images et nous vous montrons les clusters, les outliers et les manques",
+      "try": "Essayer l'offre gratuite"
+    }
+  }
+}

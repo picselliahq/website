@@ -1,0 +1,62 @@
+{
+  "v2_reliability": {
+    "meta": {
+      "title": "Reliability Engine",
+      "description": "Picsellia Reliability Engine journalise chaque prédiction de vos modèles de computer vision et lui attribue un score. Drift, outliers et latence s'affichent sur un seul dashboard par déploiement."
+    },
+    "hero": {
+      "breadcrumbPlatform": "Plateforme",
+      "breadcrumbCurrent": "Reliability Engine",
+      "title": "Déploiement et monitoring de modèles pour la computer vision",
+      "lede": "Chaque prédiction est journalisée et reçoit un score. Drift, outliers et latence s'affichent sur un seul dashboard par déploiement",
+      "docs": "Lire la documentation"
+    },
+    "serve": {
+      "title": "Mettez en production n'importe quelle version de modèle du registre",
+      "lede": "Sur GPU ou CPU, avec ONNX Runtime, TensorRT ou PyTorch. Sécurisé par des clés d'API, et retour arrière en un clic",
+      "fileName": "serve.py",
+      "codeComment": "# Model served somewhere else? Log its predictions anyway",
+      "targets": {
+        "cloud": { "title": "Cloud Picsellia", "text": "Région UE, géré pour vous" },
+        "yourCloud": { "title": "Votre cloud", "text": "Votre compte, notre orchestration" },
+        "onPrem": { "title": "On-prem", "text": "Sur demande, dans votre usine ou votre data center" },
+        "elsewhere": { "title": "Ailleurs", "text": "Votre boîtier edge envoie ses prédictions avec le SDK" }
+      }
+    },
+    "steps": {
+      "title": "De la détection d'un drift à un modèle réentraîné en quatre étapes",
+      "lede": "Les mêmes quatre étapes, quelle que soit la ligne, la caméra ou le modèle",
+      "s1": {
+        "title": "Un drift apparaît dans les images",
+        "text": "Un nouveau fournisseur, un objectif encrassé, la lumière de l'hiver. Les images de production ne ressemblent plus aux données d'entraînement du modèle, et un test KS entre les deux montre l'ampleur de l'écart",
+        "alt": "Graphique de drift KS comparant les distributions d'entraînement et de production"
+      },
+      "s2": {
+        "title": "Une règle se déclenche",
+        "text": "Des règles surveillent les métriques du déploiement, comme une latence moyenne supérieure à 1 000 ms, et vous préviennent quand l'une est franchie",
+        "alt": "Évolution de l'ap_50_95 dans le temps pour les modèles champion et shadow, avec la valeur 0,90 au point sélectionné"
+      },
+      "s3": {
+        "title": "Vos experts examinent les images",
+        "text": "Triez les prédictions par confiance, label ou date. Ceux qui connaissent les pièces corrigent les erreurs du modèle, seuls ou dans le cadre d'une campagne de review",
+        "alt": "Une prédiction de production sur une image satellite avec deux véhicules lourds détectés, ouverte dans l'outil de review"
+      },
+      "s4": {
+        "title": "Les corrections entraînent la prochaine version",
+        "text": "Les images passées en review rejoignent la feedback loop. Quand il y en a assez, un nouvel entraînement démarre, et la nouvelle version tourne en shadow à côté de la version actuelle avant de prendre le relais",
+        "link": "Comment fonctionne le réentraînement"
+      }
+    },
+    "faq": {
+      "q1": "Faut-il des labels pour surveiller un modèle ?",
+      "a1": "Non. Le drift, les outliers et la latence se mesurent sur les images brutes de production. Les métriques de performance apparaissent à mesure que votre équipe passe les prédictions en review",
+      "q2": "Peut-on tester un nouveau modèle sans risque ?",
+      "a2": "Oui. Lancez-le en modèle shadow sur les mêmes images de production, comparez, puis promouvez-le en un clic"
+    },
+    "cta": {
+      "status": "Nouvelle alerte sur votre modèle le moins fiable",
+      "title": "Apportez le modèle auquel vous faites le moins confiance",
+      "lede": "Nous le branchons au monitoring sur vos propres images et nous vous montrons où il décroche"
+    }
+  }
+}

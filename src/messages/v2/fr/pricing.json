@@ -1,0 +1,195 @@
+{
+  "v2_pricing": {
+    "meta": {
+      "title": "Tarifs : comment Picsellia est tarifé",
+      "description": "Comment Picsellia est tarifé : un devis selon les modules et le volume de données que vous exploitez, des utilisateurs tarifés par rôle, et l'hébergement, en SaaS, dans votre cloud ou on-prem.",
+      "modules": [
+        {"name": "Data Engine", "description": "Le module de base : stockez, recherchez, annotez et versionnez les images et vidéos de votre data lake"},
+        {"name": "AI Factory", "description": "Entraînez et évaluez des modèles sur des datasets versionnés"},
+        {"name": "Reliability Engine", "description": "Déployez et surveillez des modèles en production"}
+      ]
+    },
+    "breadcrumb": "Tarifs",
+    "hero": {
+      "eyebrow": "Tarifs",
+      "title": "Comment Picsellia est tarifé",
+      "lede": "Un devis dépend de ce que vous exploitez, de qui l'utilise et de l'endroit où il s'exécute. Un seul appel suffit",
+      "factors": [
+        {
+          "label": "Ce que vous exploitez",
+          "value": "Modules et volume de données"
+        },
+        {
+          "label": "Qui l'utilise",
+          "value": "Utilisateurs, tarifés par rôle"
+        },
+        {
+          "label": "Où il s'exécute",
+          "value": "SaaS, votre cloud ou on-prem"
+        }
+      ],
+      "cta": "Obtenir un devis",
+      "note": "Annuel ou pluriannuel · Entreprise européenne"
+    },
+    "quote": {
+      "title": "Ce que comprend un devis",
+      "modules": {
+        "title": "Modules",
+        "body": "Data Engine est la base. Ajoutez AI Factory pour entraîner et évaluer, et Reliability Engine pour déployer et surveiller"
+      },
+      "users": {
+        "title": "Utilisateurs par rôle",
+        "body": "Data engineers, data scientists, équipes d'observabilité et annotateurs disposent chacun de l'accès dont ils ont besoin, tarifé par rôle"
+      },
+      "volume": {
+        "title": "Volume de données",
+        "body": "Vous payez les images et vidéos stockées dans votre data lake. Plus il grossit, plus le prix unitaire baisse"
+      },
+      "resultLabel": "Résultat",
+      "result": "Votre devis",
+      "countKicker": "Comment les données sont comptées",
+      "countTitle": "Une image est comptée une fois, où qu'elle soit",
+      "countBody": "Utilisez-la dans dix datasets, elle ne compte qu'une fois. Les vidéos et les fichiers multispectraux ont leur propre ratio, précisé dans votre devis",
+      "frame": "frame_00184",
+      "datasets": [
+        "dataset · inspection v3",
+        "dataset · entraînement v4",
+        "dataset · audit 2026"
+      ],
+      "countedOnce": "Compté une fois"
+    },
+    "deploy": {
+      "title": "Tarifs selon le déploiement",
+      "saas": {
+        "tag": "Multi-tenant · région UE",
+        "title": "SaaS",
+        "body": "Hébergé dans une région de l'UE. Modules, utilisateurs et volume de données, facturés annuellement",
+        "region": "Région UE",
+        "picsellia": "Picsellia",
+        "data": "vos données",
+        "browser": "Votre équipe travaille dans le navigateur"
+      },
+      "dedicated": {
+        "tag": "Single-tenant",
+        "title": "Dédié : votre cloud ou on-prem",
+        "body": "Une licence de déploiement qui inclut un nombre d'utilisateurs et un volume de données, à étendre au fil de votre croissance",
+        "site": "Votre usine ou data center",
+        "picsellia": "Picsellia",
+        "storage": "stockage",
+        "gpus": "GPUs",
+        "data": "vos données"
+      }
+    },
+    "use": {
+      "title": "Comment s'achète Picsellia Use",
+      "steps": [
+        {
+          "kicker": "01 · Démarrage",
+          "title": "Un diagnostic ou un atelier",
+          "body": "Sur vos propres vidéos, avec un périmètre fixe"
+        },
+        {
+          "kicker": "02 · Pilote",
+          "title": "Votre premier modèle, sur une ligne",
+          "body": "Pendant six semaines maximum, avec des critères de succès écrits avant le début"
+        },
+        {
+          "kicker": "03 · Exploitation",
+          "title": "Un abonnement annuel",
+          "body": "Selon le périmètre que vous surveillez et le niveau de service dont vous avez besoin. Les nouveaux objets s'ajoutent à la demande"
+        }
+      ],
+      "diagramLabel": "Six lignes de production : les deux premières sont surveillées au démarrage, deux autres s'ajoutent à l'extension, les deux dernières plus tard",
+      "line": "ligne {n}",
+      "legend": {
+        "start": "Démarrage : une ligne",
+        "expand": "Extension ligne par ligne",
+        "later": "Plus tard"
+      }
+    },
+    "pilot": {
+      "title": "Vous connaissez le prix de la production avant le début du pilote",
+      "lede": "Chaque pilote est accompagné de critères de succès écrits et du prix de l'exploitation. Si les critères sont atteints, la production démarre à ce prix",
+      "card": "Accord de pilote",
+      "signed": "Signé avant le kick-off",
+      "rows": [
+        {
+          "label": "Critères de succès",
+          "value": "Écrits avant le kick-off"
+        },
+        {
+          "label": "Prix de l'exploitation",
+          "value": "Écrit avant le kick-off"
+        },
+        {
+          "label": "Critères atteints",
+          "value": "Production à ce prix"
+        }
+      ]
+    },
+    "procurement": {
+      "title": "Acheter via votre processus achats",
+      "items": [
+        "Contrats annuels ou pluriannuels",
+        "Disponible via vos partenaires d'achat référencés",
+        "Entreprise européenne, certifiée ISO 27001:2022",
+        "Documentation de sécurité prête à être examinée"
+      ]
+    },
+    "faq": {
+      "title": "Questions sur les tarifs",
+      "items": [
+        {
+          "question": "Pourquoi n'y a-t-il pas de grille tarifaire publique ?",
+          "answer": "Le volume de données, la taille de l'équipe et l'hébergement font varier le prix d'un client à l'autre. Un devis tient en un appel"
+        },
+        {
+          "question": "Comment les données sont-elles comptées ?",
+          "answer": "Ce sont les images et vidéos stockées dans votre data lake. Chaque fichier compte une fois, même s'il est utilisé dans plusieurs datasets"
+        },
+        {
+          "question": "Peut-on commencer petit ?",
+          "answer": "Oui. La plupart des clients commencent avec une équipe et un cas d'usage, puis montent en charge"
+        },
+        {
+          "question": "L'on-prem coûte-t-il plus cher ?",
+          "answer": "L'on-prem est tarifé comme une licence de déploiement plutôt que comme un abonnement par module. Votre devis peut présenter les deux si vous voulez comparer"
+        },
+        {
+          "question": "Peut-on acheter via notre circuit d'achats ?",
+          "answer": "Oui, via des partenaires d'achat référencés"
+        },
+        {
+          "question": "Qu'est-ce qui détermine le prix de Picsellia Use ?",
+          "answer": "Le périmètre que vous surveillez et le niveau de service dont vous avez besoin"
+        }
+      ]
+    },
+    "form": {
+      "title": "Obtenez votre devis en un appel",
+      "lede": "Annuel ou pluriannuel · SaaS, votre cloud ou on-prem",
+      "email": "E-mail professionnel",
+      "company": "Entreprise",
+      "product": "Produit",
+      "productOptions": [
+        "Picsellia Platform",
+        "Picsellia Use",
+        "Les deux"
+      ],
+      "hosting": "Hébergement",
+      "hostingOptions": [
+        "SaaS dans une région de l'UE",
+        "Votre cloud",
+        "On-prem"
+      ],
+      "volume": "Images et vidéos aujourd'hui",
+      "volumeOptions": [
+        "Moins de 1 million",
+        "1 à 10 millions",
+        "Plus de 10 millions",
+        "Je ne sais pas encore"
+      ],
+      "submit": "Obtenir un devis"
+    }
+  }
+}

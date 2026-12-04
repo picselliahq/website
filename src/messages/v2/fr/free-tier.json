@@ -1,0 +1,66 @@
+{
+  "v2_free_tier": {
+    "meta": {
+      "title": "Offre gratuite",
+      "description": "Le Data Engine complet pour une personne : data lake, recherche par embeddings, versions de dataset et annotation. Apportez un vrai échantillon et voyez ce qu'il contient"
+    },
+    "bc": { "developers": "Développeurs", "current": "Offre gratuite" },
+    "hero": {
+      "title": "Data Engine gratuit jusqu'à 6 000 images",
+      "lede": "Le Data Engine complet pour une personne : data lake, recherche par embeddings, versions de dataset et annotation. Apportez un vrai échantillon et voyez ce qu'il contient",
+      "cta": "Démarrer gratuitement",
+      "secondary": "Voir ce qui est inclus"
+    },
+    "card": {
+      "label": "Offre gratuite",
+      "number": "6 000",
+      "unit": "images dans votre data lake",
+      "f1": "Un utilisateur",
+      "f2": "Data Engine inclus",
+      "f3": "Hébergé dans une région de l'UE"
+    },
+    "try": {
+      "title": "Trois choses à essayer dès la première heure",
+      "search": { "query": "Images comme celle-ci", "ranked": "classées par similarité" },
+      "t1": { "title": "Trouvez les images similaires", "body": "Choisissez une image et obtenez toutes les images similaires, classées. Quasi-doublons, le même défaut vu deux fois, les frames qui fuient entre training set et test set" },
+      "mapLabel": "Clusters d'images et quelques outliers sur une carte d'embeddings",
+      "t2": { "title": "Voyez la forme de vos données", "body": "Activez les embeddings et la carte montre les clusters, les outliers et les cas dont vous avez trop peu" },
+      "versions": {
+        "title": "Versions de dataset",
+        "v3": "v3 · train", "v3n": "4 200 images",
+        "v2": "v2 · train", "v2n": "3 850 images",
+        "v1": "v1 · train", "v1n": "2 900 images"
+      },
+      "t3": { "title": "Figez une version, puis annotez-la", "body": "Construisez un dataset à partir d'une requête, versionnez-le et annotez-le au même endroit, avec l'aide de l'IA" }
+    },
+    "included": {
+      "title": "Ce que comprend l'offre gratuite",
+      "colFree": "Offre gratuite",
+      "colPlatform": "Picsellia Platform",
+      "yes": "Inclus",
+      "no": "Non inclus",
+      "images": { "label": "Images", "free": "Jusqu'à 6 000", "platform": "À votre échelle" },
+      "seats": { "label": "Utilisateurs", "free": "1", "platform": "Toute votre équipe, avec des rôles" },
+      "engine": { "label": "Data lake, recherche par embeddings, versions de dataset, annotation" },
+      "campaigns": { "label": "Campagnes d'annotation avec étapes de review" },
+      "training": { "label": "Entraînement, experiments et évaluation" },
+      "deploy": { "label": "Déploiement et monitoring de modèles" },
+      "hosting": { "label": "Hébergement", "free": "Cloud Picsellia, région UE", "platform": "EU cloud, votre cloud ou on-prem" },
+      "support": { "label": "Support", "free": "Documentation", "platform": "Nos ingénieurs, en direct" }
+    },
+    "faq": {
+      "title": "Questions sur l'offre gratuite",
+      "q1": "L'offre gratuite est-elle vraiment le Data Engine complet ?",
+      "a1": "Oui : data lake, recherche par embeddings, versions de dataset et annotation. L'entraînement, le déploiement et le monitoring font partie de la plateforme payante",
+      "q2": "Mon équipe peut-elle s'y joindre ?",
+      "a2": "L'offre gratuite est limitée à un utilisateur. Pour travailler en équipe, avec des rôles et des étapes de review, contactez-nous",
+      "q3": "Où mes données sont-elles hébergées ?",
+      "a3": "Dans le cloud de Picsellia, dans une région de l'UE. Vous pouvez supprimer une image, ou toutes, depuis l'app"
+    },
+    "cta": {
+      "title": "Au-delà de 6 000 images ou d'un utilisateur",
+      "lede": "L'étape suivante est un pilote sur votre volume réel, avec votre équipe et votre infrastructure",
+      "engage": "Découvrir notre accompagnement"
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "v2_compare_labelbox": {
+    "meta": {
+      "title": "Picsellia vs Labelbox (2026)\u00a0: plateforme complète vs annotation",
+      "description": "Picsellia vs Labelbox\u00a0: Labelbox annote de nombreux types de données. Picsellia se concentre sur la computer vision et couvre l'entraînement, le déploiement et le monitoring après les labels."
+    },
+    "hero": {
+      "breadcrumb": "Comparatifs / Picsellia vs Labelbox",
+      "title": "Une alternative à Labelbox pour la computer vision en production",
+      "lede": "Labelbox est une plateforme de données pour l'annotation, la curation et l'évaluation de modèles sur de nombreux types de données, avec des services d'annotation à la demande. Picsellia, développée en Europe, se concentre sur la computer vision et couvre les étapes qui suivent les labels, de l'entraînement au modèle en production",
+      "freeTier": "Essayer l'offre gratuite",
+      "updated": "Dernière mise à jour\u00a0: novembre 2026, d'après la documentation publique"
+    },
+    "screens": {
+      "caption": "Picsellia, du data lake à la production",
+      "items": [
+        { "alt": "Écran data lake et embeddings dans Picsellia", "label": "Data lake et embeddings" },
+        { "alt": "Écran d'annotation dans Picsellia", "label": "Annotation" },
+        { "alt": "Écran des experiments dans Picsellia", "label": "Experiments" },
+        { "alt": "Écran des déploiements dans Picsellia", "label": "Déploiements" }
+      ]
+    },
+    "lifecycle": {
+      "title": "Où se place chaque outil dans le cycle de vie",
+      "stages": ["Data lake et curation", "Annotation", "Entraînement", "Registre de modèles", "Déploiement", "Monitoring"],
+      "picsellia": "Picsellia",
+      "competitor": "Labelbox",
+      "covered": "Couvert",
+      "partly": "Partiel",
+      "partlyAria": "Partiellement couvert",
+      "other": "Autre outil",
+      "notCovered": "Non couvert",
+      "note": "Labelbox évalue les modèles et propose l'annotation assistée par modèle avec Foundry"
+    },
+    "differ": {
+      "title": "Ce qui distingue les deux plateformes",
+      "items": [
+        { "title": "L'entraînement fait partie de la plateforme", "body": "Entraînez avec votre propre code ou nos pipelines, comparez les runs et enregistrez le meilleur à côté des données sur lesquelles il a appris" },
+        { "title": "Déploiement et serving inclus", "body": "Déployez toute version de modèle enregistrée sur GPU ou CPU, revenez en arrière en un clic et envoyez les prédictions de vos propres boîtiers edge avec le SDK" },
+        { "title": "Une seule traçabilité, de bout en bout", "body": "L'image, le label, la version de dataset, l'experiment, la version de modèle et la prédiction en production restent liés dans le même système" },
+        { "title": "La production alimente le modèle suivant", "body": "Les prédictions sont revues par vos experts et alimentent une nouvelle version de dataset qui lance l'entraînement suivant" },
+        { "title": "Votre stockage, sans rien déplacer", "body": "Connectez Amazon S3, Google Cloud Storage ou Azure Blob, ou installez toute la plateforme sur votre infrastructure" },
+        { "title": "Un éditeur européen", "body": "Certifié ISO 27001:2022, hébergement dans une région de l'UE, on-prem sur demande" }
+      ]
+    },
+    "features": {
+      "title": "Fonctionnalité par fonctionnalité",
+      "picsellia": "Picsellia",
+      "competitor": "Labelbox",
+      "groups": [
+        { "name": "Données et curation", "rows": [
+          { "label": "Data lake", "picsellia": "Connectez vos buckets, interrogez par métadonnées et embeddings", "competitor": "Catalog\u00a0: recherche sémantique et curation" },
+          { "label": "Types de données", "picsellia": "Images et vidéo, dont l'imagerie satellite, médicale et multispectrale", "competitor": "Images, vidéo, texte, documents, audio, données géospatiales et plus encore" }
+        ] },
+        { "name": "Annotation", "rows": [
+          { "label": "Éditeurs d'annotation", "picsellia": "Classification, bounding boxes, polygons, masks, keypoints et vidéo", "competitor": "Plus de dix éditeurs intégrés, dont l'évaluation de LLM" },
+          { "label": "Annotation assistée par IA", "picsellia": "Pré-annotation avec vos propres modèles et des modèles de fondation", "competitor": "Annotation assistée par modèle avec Foundry" },
+          { "label": "Équipes d'annotation", "picsellia": "Votre équipe, ou nos partenaires d'annotation quand le périmètre l'exige", "competitor": "Services d'annotation à la demande" }
+        ] },
+        { "name": "Modèles", "rows": [
+          { "label": "Entraînement", "picsellia": "Nos pipelines ou votre propre code, sur nos GPUs ou votre cloud", "competitor": "Réalisé dans votre propre stack" },
+          { "label": "Évaluation des modèles", "picsellia": "Métriques par experiment et par version, comparées côte à côte", "competitor": "Analyse des erreurs et évaluation des modèles" }
+        ] },
+        { "name": "Production", "rows": [
+          { "label": "Serving", "picsellia": "Toute version de modèle sur GPU ou CPU, avec ONNX Runtime, TensorRT ou PyTorch", "competitor": "Réalisé dans votre propre stack" },
+          { "label": "Monitoring et réentraînement", "picsellia": "Drift surveillé sur les prédictions en production, les prédictions revues alimentent l'entraînement suivant", "competitor": "Réalisé dans votre propre stack" }
+        ] },
+        { "name": "Enterprise", "rows": [
+          { "label": "Options de déploiement", "picsellia": "SaaS dans une région de l'UE, hybride, on-prem ou air-gapped", "competitor": "Cloud, vérifiez les autres options auprès de Labelbox" },
+          { "label": "Sécurité", "picsellia": "ISO 27001:2022, SSO avec SAML, journaux d'audit", "competitor": "Voir la documentation de sécurité de Labelbox" }
+        ] }
+      ],
+      "note": "Les informations sur Labelbox proviennent de sa documentation publique de novembre 2026. Vérifiez les options actuelles auprès de Labelbox"
+    },
+    "choose": {
+      "title": "Choisissez Labelbox si",
+      "items": [
+        "Vous avez besoin d'une importante équipe d'annotateurs gérée pour vous, en plus de l'outil",
+        "Votre activité est centrée sur l'IA générative\u00a0: évaluation de LLM, données de préférence ou RLHF",
+        "Vos données mélangent texte, documents, audio et images dans les mêmes projets"
+      ]
+    },
+    "move": {
+      "title": "Migrer depuis Labelbox",
+      "steps": [
+        "Connectez les mêmes buckets à Picsellia\u00a0: vos images ne bougent pas",
+        "Exportez vos labels et importez-les au format COCO, avec votre ontology mappée classe par classe",
+        "Reconstruisez vos datasets clés sous forme de versions et entraînez un premier modèle face à votre baseline actuelle",
+        "Branchez vos prédictions de production avec le SDK pour fermer la boucle"
+      ],
+      "diagramAria": "Export depuis Labelbox, conversion via un format standard, import dans le data lake et les datasets de Picsellia",
+      "from": "Labelbox",
+      "fromSub": "vos projets et labels",
+      "format": "COCO",
+      "to": "Picsellia",
+      "toSub": "data lake, versions de dataset, ontology"
+    },
+    "logos": "Des équipes qui font tourner la computer vision en production sur Picsellia",
+    "faq": {
+      "title": "Picsellia et Labelbox\u00a0: questions fréquentes",
+      "items": [
+        { "question": "Quelle est la principale différence entre Picsellia et Labelbox\u00a0?", "answer": "Labelbox se concentre sur l'annotation, la curation et l'évaluation sur de nombreux types de données, avec des services d'annotation. Picsellia se concentre sur la computer vision et entraîne aussi, enregistre, met en production et surveille les modèles, avec une traçabilité de l'image à la prédiction en production" },
+        { "question": "Picsellia est-elle une bonne alternative à Labelbox\u00a0?", "answer": "Oui, pour les équipes de computer vision qui veulent l'entraînement, le déploiement et le monitoring sur la même plateforme que leurs données. Si votre travail porte surtout sur l'évaluation de LLM ou sur des données mixtes texte et audio, Labelbox peut mieux convenir" },
+        { "question": "Puis-je migrer mes labels de Labelbox vers Picsellia\u00a0?", "answer": "Oui. Exportez vos labels, importez-les au format COCO et mappez votre ontology classe par classe. Notre équipe peut piloter le premier projet avec vous" },
+        { "question": "Picsellia propose-t-elle des services d'annotation\u00a0?", "answer": "Votre équipe annote dans Picsellia, et nos partenaires d'annotation peuvent intervenir quand le périmètre l'exige" },
+        { "question": "Picsellia peut-elle fonctionner on-prem\u00a0?", "answer": "Oui. Picsellia s'exécute dans une région de l'UE, en mode hybride avec votre stockage et vos GPUs, sur votre propre infrastructure, ou en air-gapped complet" },
+        { "question": "Picsellia convient-elle aux industries réglementées\u00a0?", "answer": "Oui. Picsellia est un éditeur européen certifié ISO 27001:2022, avec hébergement dans l'UE, et conserve la traçabilité de chaque image à chaque version de modèle" }
+      ]
+    },
+    "cta": {
+      "title": "Voyez tout le cycle sur vos propres données",
+      "lede": "Apportez un projet. Nous l'examinons avec votre équipe et nous vous disons si Picsellia est le bon choix"
+    }
+  }
+}

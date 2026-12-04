@@ -1,0 +1,50 @@
+{
+  "v2_case_ficha": {
+    "meta": { "description": "Ficha embarque la computer vision dans des camions-bennes et des bacs pour mesurer la qualité du recyclage. Avec Picsellia, elle annote ses images de déchets 3 fois plus vite et a divisé par deux son cycle d'itération" },
+    "bc": { "customers": "Clients", "current": "Ficha" },
+    "hero": {
+      "title": "Ficha annote ses images de déchets 3 fois plus vite et a divisé par deux ses cycles d'itération",
+      "lede": "Ficha embarque la computer vision dans des camions-bennes et des bacs de collecte pour fournir aux villes et aux bailleurs sociaux des données sur la qualité du recyclage. Son équipe est passée de scripts éparpillés à un workflow structuré",
+      "chartLabel": "Vitesse d'annotation",
+      "before": "Avant",
+      "beforeValue": "1x",
+      "after": "Avec Picsellia",
+      "afterValue": "3 fois plus vite",
+      "industryLabel": "Industrie",
+      "industry": "Gestion des déchets",
+      "usesLabel": "Utilise",
+      "uses": "Data lake, campagnes d'annotation, experiments, monitoring"
+    },
+    "band": { "alt": "Déchets en mélange dans une zone de collecte" },
+    "challenge": {
+      "title": "Le défi",
+      "p1": "Ficha connaissait une croissance rapide et disposait de plus de données que jamais, mais ses modèles progressaient lentement",
+      "p2": "Les scripts et les transferts manuels ralentissaient l'équipe, les annotations étaient difficiles à suivre et les prédictions ne pouvaient pas être rattachées à leurs images"
+    },
+    "changed": {
+      "title": "Ce qui a changé",
+      "p1": "Les images des camions et des bacs arrivent désormais dans un seul data lake interrogeable. L'annotation se déroule en campagnes, avec suivi de l'avancement et contrôle qualité",
+      "p2": "Chaque experiment est suivi des données jusqu'aux métriques, de sorte que toute prédiction ramène à ses images et à ses labels d'origine"
+    },
+    "how": {
+      "title": "Comment Ficha travaille dans Picsellia",
+      "s1": { "title": "Centraliser", "body": "Les images des camions et des bacs dans un seul data lake" },
+      "s2": { "title": "Annoter en campagnes", "body": "Avancement et qualité suivis pour chaque campagne" },
+      "s3": { "title": "Expérimenter", "body": "Chaque run tracé des données aux métriques" },
+      "s4": { "title": "Surveiller", "body": "Performances des modèles suivies sur les flux de déchets réels" }
+    },
+    "quote": {
+      "text": "«\u00a0Nous avons soudain eu accès à beaucoup de données, mais nos modèles progressaient assez lentement. Sans processus solide, nous ne pouvions pas en tirer pleinement parti. Picsellia nous a donné la structure dont nous avions besoin pour itérer plus vite et continuer à innover.\u00a0»",
+      "author": "L'équipe data science de Ficha"
+    },
+    "uses": {
+      "title": "Ce qu'ils utilisent",
+      "cta": "Voir le module",
+      "m1": { "title": "Data Engine", "body": "Data lake, annotation et campagnes" },
+      "m2": { "title": "AI Factory", "body": "Experiment tracking" },
+      "m3": { "title": "Reliability Engine", "body": "Monitoring en production" }
+    },
+    "more": { "title": "Autres témoignages clients", "cta": "Lire le témoignage" },
+    "cta": { "title": "Transformez plus de données en meilleurs modèles", "button": "Parler à un ingénieur" }
+  }
+}

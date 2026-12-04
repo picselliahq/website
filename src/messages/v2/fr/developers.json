@@ -1,0 +1,50 @@
+{
+  "v2_developers": {
+    "metadata": {
+      "title": "Developer Hub",
+      "description": "Picsellia pour les développeurs : SDK Python, API REST, connecteurs de stockage et webhooks. Tout ce que vous faites dans l'app est disponible depuis le code, avec des guides pour démarrer."
+    },
+    "breadcrumb": "Développeurs",
+    "hero": {
+      "eyebrow": "Developer Hub",
+      "title": "SDK, API et guides développeurs Picsellia",
+      "lede": "SDK Python, API REST, connecteurs de stockage et webhooks. Tout ce qui se fait dans l'app est disponible depuis le code",
+      "docs": "Lire la documentation",
+      "free": "Essayer l'offre gratuite",
+      "file": "quickstart.py",
+      "lang": "SDK Python"
+    },
+    "resources": {
+      "title": "SDK, API, connecteurs et webhooks",
+      "items": [
+        { "title": "Documentation", "body": "Concepts, guides et chaque écran expliqué" },
+        { "title": "SDK Python et API", "body": "Référence du client SDK, recettes et API REST sous-jacente" },
+        { "title": "Connecteurs de stockage", "body": "Amazon S3, Google Cloud Storage, Azure Blob" },
+        { "title": "Intégrations d'entraînement", "body": "Journalisez depuis vos propres scripts, ou branchez MLflow" },
+        { "title": "Processings personnalisés", "body": "Vos propres scripts Docker sur les datasets et les modèles" },
+        { "title": "Webhooks", "body": "Notifications quand les données, les datasets ou les déploiements changent" }
+      ]
+    },
+    "guides": {
+      "title": "Guides",
+      "lede": "Rédigés par les ingénieurs qui ont conçu la plateforme",
+      "read": "Lire le guide",
+      "items": [
+        "Connecter Picsellia à votre propre stockage cloud",
+        "Intégrer Picsellia dans vos scripts d'entraînement",
+        "Apporter un modèle existant dans Picsellia",
+        "Surveiller un modèle qui tourne en dehors de Picsellia",
+        "Évaluer un modèle de détection",
+        "Utiliser MLflow avec Picsellia"
+      ]
+    },
+    "free": {
+      "stat": "6 000",
+      "statLabel": "images gratuites, un utilisateur",
+      "title": "Essayez le Data Engine sur vos propres données",
+      "lede": "Data lake, recherche par embeddings, versions de dataset et annotation. De quoi auditer un vrai dataset avant de parler à qui que ce soit",
+      "start": "Démarrer gratuitement",
+      "included": "Voir ce qui est inclus"
+    }
+  }
+}
