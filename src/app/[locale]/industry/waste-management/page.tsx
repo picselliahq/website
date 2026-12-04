@@ -4,7 +4,6 @@ import { JsonLd, breadcrumbJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { ArrowIcon, ButtonLink, Container, FaqSection, Logo, ProductBadge, Section, SmartLink, cx } from "@/components/v2";
 import type { LogoName } from "@/components/v2";
-import ConveyorOverlay from "@/components/v2/pages/recycling/ConveyorOverlay";
 
 const PAGE_LAST_UPDATED = "2026-12-01";
 const PAGE = "recycling";
@@ -60,40 +59,32 @@ export default async function WasteManagementPage({ params }: { params: Promise<
       <JsonLd data={webPageJsonLd("/industry/waste-management", PAGE_LAST_UPDATED, locale)} />
 
       {/* Hero */}
-      <section className="bg-ink-900 pt-nav text-white">
-        <Container className="flex flex-col gap-16 pb-20 pt-12 md:pb-28 md:pt-20">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:gap-16">
-            <div className="flex flex-col gap-6 lg:flex-[1.3_1_560px]">
-              <p className="m-0 text-sm font-medium text-grey-400">{t("hero.crumb")}</p>
-              <h1 className="m-0 text-[46px] font-semibold leading-[0.97] tracking-[-0.04em] md:text-[64px] xl:text-[86px]">
-                {t("hero.title")}
-              </h1>
-            </div>
-            <div className="flex flex-col gap-[22px] lg:flex-[1_1_380px]">
-              <p className="m-0 text-[17px] leading-[1.6] text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
-              <div className="flex flex-wrap gap-3">
-                <ButtonLink href="/contact" track={{ event: "cta_talk_to_engineer", page: PAGE, section: "hero" }}>
-                  {tc("cta.talk")}
-                </ButtonLink>
-                <ButtonLink href="/product-overview" variant="secondary" theme="dark">
-                  {t("hero.platform")}
-                </ButtonLink>
-              </div>
-            </div>
+      <section className="relative flex min-h-[640px] flex-col justify-end overflow-hidden bg-ink-900 pt-nav text-white md:min-h-[760px] lg:min-h-[880px]">
+        <Image
+          src="/v2/img/waste-detection-dataset-canvas-hero.webp"
+          alt={t("hero.imageAlt")}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-top"
+        />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <Container className="relative flex flex-col gap-6 pb-16 pt-12 md:pb-24 md:pt-20 lg:flex-row lg:items-end lg:gap-16">
+          <div className="flex flex-col gap-6 lg:flex-[1.3_1_560px]">
+            <p className="m-0 text-sm font-medium text-grey-300">{t("hero.crumb")}</p>
+            <h1 className="m-0 text-[46px] font-semibold leading-[0.97] tracking-[-0.04em] md:text-[64px] xl:text-[86px]">
+              {t("hero.title")}
+            </h1>
           </div>
-          <div className="relative overflow-hidden rounded-[6px] bg-ink-750">
-            <div className="relative aspect-[4/3] sm:aspect-[21/8]">
-              <Image
-                src="/v2/img/sorting-conveyor-in-a-recycling-plant.webp"
-                alt={t("hero.imageAlt")}
-                fill
-                priority
-                sizes="(min-width:1280px) 1200px, 100vw"
-                className="object-cover grayscale contrast-[1.05] brightness-[0.55]"
-              />
-            </div>
-            <div className="absolute inset-x-0 bottom-0 px-3 pb-3 md:px-8 md:pb-5">
-              <ConveyorOverlay label={t("hero.svgLabel")} battery={t("hero.battery")} pet={t("hero.pet")} />
+          <div className="flex flex-col gap-[22px] lg:flex-[1_1_380px]">
+            <p className="m-0 text-[17px] leading-[1.6] text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
+            <div className="flex flex-wrap gap-3">
+              <ButtonLink href="/contact" track={{ event: "cta_talk_to_engineer", page: PAGE, section: "hero" }}>
+                {tc("cta.talk")}
+              </ButtonLink>
+              <ButtonLink href="/product-overview" variant="secondary" theme="dark">
+                {t("hero.platform")}
+              </ButtonLink>
             </div>
           </div>
         </Container>

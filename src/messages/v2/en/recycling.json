@@ -9,10 +9,7 @@
       "title": "Computer vision for recycling and sorting",
       "lede": "For the companies that build sorting machines and the ones that run recycling sites. Train models on your own materials, keep them accurate as the input changes",
       "platform": "See Picsellia Platform",
-      "imageAlt": "Sorting conveyor in a recycling plant",
-      "svgLabel": "Mixed waste moving on a conveyor, with a battery and a clear PET bottle flagged by the model",
-      "battery": "battery",
-      "pet": "PET clear"
+      "imageAlt": "Picsellia dataset for waste detection: bottles and cartons on a sorting belt, each with its bounding box and label, next to the details of the asset"
     },
     "audience": {
       "title": "Built for machine builders and site operators",
