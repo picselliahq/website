@@ -14,6 +14,7 @@ import _common from './common.json';
 import _company from './company.json';
 import _compare_cvat from './compare-cvat.json';
 import _compare_encord from './compare-encord.json';
+import _compare_hub from './compare-hub.json';
 import _compare_labelbox from './compare-labelbox.json';
 import _compare_roboflow from './compare-roboflow.json';
 import _contact from './contact.json';
@@ -41,5 +42,5 @@ import _use_logistics from './use-logistics.json';
 import _use_pharma from './use-pharma.json';
 import _use from './use.json';
 
-const messages: Record<string, unknown> = { ..._aerospace, ..._agriculture, ..._ai_factory, ..._blog_category, ..._blog_post, ..._blog, ..._book, ..._case_altaroad, ..._case_ficha, ..._case_pellenc_st, ..._case_s_g_s, ..._common, ..._company, ..._compare_cvat, ..._compare_encord, ..._compare_labelbox, ..._compare_roboflow, ..._contact, ..._customers, ..._data_engine, ..._data_model, ..._datalake, ..._datasets, ..._defense, ..._developers, ..._energy, ..._engage, ..._free_tier, ..._home, ..._labeling, ..._manufacturing, ..._platform, ..._pricing, ..._recycling, ..._reliability, ..._security, ..._thank_you, ..._use_automotive, ..._use_logistics, ..._use_pharma, ..._use };
+const messages: Record<string, unknown> = { ..._aerospace, ..._agriculture, ..._ai_factory, ..._blog_category, ..._blog_post, ..._blog, ..._book, ..._case_altaroad, ..._case_ficha, ..._case_pellenc_st, ..._case_s_g_s, ..._common, ..._company, ..._compare_cvat, ..._compare_encord, ..._compare_hub, ..._compare_labelbox, ..._compare_roboflow, ..._contact, ..._customers, ..._data_engine, ..._data_model, ..._datalake, ..._datasets, ..._defense, ..._developers, ..._energy, ..._engage, ..._free_tier, ..._home, ..._labeling, ..._manufacturing, ..._platform, ..._pricing, ..._recycling, ..._reliability, ..._security, ..._thank_you, ..._use_automotive, ..._use_logistics, ..._use_pharma, ..._use };
 export default messages;
