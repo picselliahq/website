@@ -121,8 +121,8 @@ export default async function ProductOverviewPage({ params }: { params: Promise<
                 { src: "/videos/platform-hero-datalake-umap.mp4", type: "video/mp4" },
               ]}
               poster="/v2/img/datalake-images-grid-and-umap-map.webp"
-              width={1200}
-              height={700}
+              width={1600}
+              height={934}
               label={t("hero.imgAlt")}
               className="h-auto w-full"
             />
