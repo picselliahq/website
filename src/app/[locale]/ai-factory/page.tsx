@@ -154,18 +154,18 @@ export default async function AiFactoryPage({ params }: { params: Promise<{ loca
       {/* Evaluate */}
       <section id="evaluate" className="bg-ink-900 pb-20 text-white md:pb-[136px]">
         <div className="mx-auto max-w-[1440px]">
-          <div className="relative overflow-hidden">
+          <div className="relative overflow-hidden md:pb-[80px]">
             <Image
-              src="/v2/img/evaluation-of-a-segmentation-model-on-st.webp"
+              src="/v2/img/ai-factory-evaluation-strawberry-comparison.webp"
               alt={t("evaluate.alt")}
-              width={1568}
-              height={686}
+              width={1814}
+              height={746}
               sizes="100vw"
               className="block h-auto w-full"
             />
             <div
               aria-hidden="true"
-              className="absolute inset-0 hidden bg-[linear-gradient(0deg,rgba(14,14,14,0.96)_0%,rgba(14,14,14,0.6)_38%,rgba(14,14,14,0)_64%)] md:block"
+              className="absolute inset-x-0 bottom-0 hidden h-[58%] bg-[linear-gradient(0deg,rgba(14,14,14,0.96)_0%,rgba(14,14,14,0.7)_35%,rgba(14,14,14,0)_100%)] md:block"
             />
             <div className="relative mx-auto flex max-w-site flex-col gap-5 px-5 pt-8 md:absolute md:inset-x-0 md:bottom-0 md:flex-row md:items-end md:gap-16 md:px-10 md:pb-14 md:pt-0">
               <h2 className={cx(h2, "md:flex-[1_1_480px]")}>{t("evaluate.title")}</h2>

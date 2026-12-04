@@ -40,7 +40,7 @@
     "evaluate": {
       "title": "Error analysis on every image the model got wrong",
       "lede": "mAP, precision and recall are computed for boxes, polygons, classifications and keypoints. Then filter by score, label or metadata and open each image the model got wrong",
-      "alt": "Evaluation of a segmentation model on strawberry images"
+      "alt": "Evaluation viewer on a strawberry image: the predictions of two experiments and the ground truth drawn on each fruit, with the experiment selector open"
     },
     "registry": {
       "title": "Model registry with full lineage",
