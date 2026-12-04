@@ -35,7 +35,7 @@ const HERO_BOXES = [
 const FLOW_STEPS = [
   { key: "fly", src: "/v2/img/ag_story.webp" },
   { key: "index", src: "/v2/img/f_tile.webp" },
-  { key: "label", src: "/v2/img/agriculture-label-strawberries.webp" },
+  { key: "label", src: "/v2/img/agriculture-label-urban-barren.webp" },
   { key: "season", src: "/v2/img/meta.webp" },
 ] as const;
 
