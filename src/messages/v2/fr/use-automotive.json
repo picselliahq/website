@@ -1,0 +1,22 @@
+{"v2_use_automotive":{
+"meta":{"title":"Analyse vidéo pour les lignes d'assemblage automobile","description":"Picsellia Use surveille cellules d'assemblage, zones robots et zones tampon via vos caméras existantes, et signale ralentissements, pièces manquantes et caisses qui attendent trop longtemps."},
+"bc":{"use":"Picsellia Use","current":"Automobile"},
+"badge":"Picsellia Use",
+"hero":{"title":"Analyse vidéo pour les lignes d'assemblage automobile","lede":"Cellules d'assemblage, zones robots et zones tampon, surveillées par les caméras déjà installées sur votre ligne. Picsellia Use signale le ralentissement, la pièce manquante et la caisse qui attend trop longtemps, chacun avec son clip","how":"Voir comment fonctionne Picsellia Use","zone":"Cellule 3 · caisse en poste","live":"Cam 07 · En direct","cycle":"Cycle 71\u00a0s, référence 62\u00a0s","warn":"Avertissement","alert":"Cellule 3\u00a0: cycle 14\u00a0% au-dessus de la référence depuis 20 min","clip":"Clip de 10\u00a0s avant à 10\u00a0s après"},
+"drift":{"title":"Drift de cycle, repéré au poste où il démarre","lede":"Picsellia Use mesure chaque cycle qu'il voit. Quand un poste dépasse sa référence plus longtemps que votre règle ne l'autorise, l'alerte nomme le poste et apporte les clips","aria":"Temps de cycle au poste 7 durant une équipe, passant au-dessus de sa référence après 36 cycles","band":"Plage de référence","raised":"Avertissement déclenché, OBS-7702"},
+"checks":{"title":"Quatre contrôles sur une ligne d'assemblage","lede":"Picsellia Use apprend vos caisses, vos pièces et vos outillages, nommés comme le font vos équipes. Ensuite, vous écrivez les règles","kicker":"Règle, écrite en une phrase",
+"r1":{"title":"Pièce manquante à son poste","rule":"«\u00a0Au <u>poste 4</u>, <u>une caisse</u> qui sort <u>sans son joint de porte</u> déclenche <u>une alerte, avec son clip</u>\u00a0»"},
+"r2":{"title":"Caisses en attente dans une zone tampon","rule":"«\u00a0Dans la <u>zone tampon 2</u>, <u>plus de 6 caisses</u> en attente depuis <u>10 minutes</u> déclenchent <u>un avertissement</u>\u00a0»"},
+"r3":{"title":"Objets oubliés dans une cellule robotisée","zone":"Cellule 3","rule":"«\u00a0Dans la <u>cellule robotisée 3</u>, <u>un outil ou une pièce</u> laissé dans la cellule à <u>la fin d'un cycle</u> déclenche <u>une alerte</u>\u00a0»"},
+"r4":{"title":"Drift de cycle","station":"Poste {n}","rule":"«\u00a0Au <u>poste 7</u>, <u>un cycle 10\u00a0% au-dessus de la référence</u> pendant <u>15 minutes</u> déclenche <u>un avertissement</u>\u00a0»"}},
+"safety":{"title":"À côté de vos systèmes de sécurité, jamais à leur place","body":"Picsellia Use ne remplace ni les automates de sécurité, ni les barrières immatérielles, ni les scrutateurs. Il enregistre ce qui s'est passé dans une cellule pour que vos équipes méthodes et maintenance puissent l'analyser, avec le clip"},
+"privacy":{"title":"Pas de reconnaissance faciale. Pas d'identification des opérateurs","body":"Picsellia Use détecte des objets et des événements, jamais l'identité de quelqu'un. Les vidéos restent sur la machine de votre usine"},
+"diag":{"title":"Un diagnostic sur un poste d'assemblage","d_title":"Diagnostic","d_body":"Envoyez-nous 24 heures de vidéo d'un poste et nommez l'objet qui compte. Nous entraînons un modèle dessus, lançons Picsellia Use sur vos vidéos et vous présentons ce qu'il a trouvé","w_title":"Atelier","w_body":"Nous travaillons avec vos équipes pour choisir le poste, définir les objets à apprendre et écrire ensemble les premières règles","note":"Puis un pilote sur une ligne pendant six semaines maximum, avec des critères de succès écrits avant le début"},
+"faq":{"title":"Questions sur l'automobile",
+"q1":{"q":"Picsellia Use est-il un système de sécurité\u00a0?","a":"Non. Il n'arrête pas les machines et ne remplace pas vos équipements de sécurité. Il détecte des événements et les enregistre avec leur clip"},
+"q2":{"q":"Faut-il de nouvelles caméras\u00a0?","a":"Non. Picsellia Use fonctionne avec les caméras déjà installées sur vos lignes"},
+"q3":{"q":"Peut-il mesurer les temps de cycle\u00a0?","a":"Oui, aux postes où une caméra voit la pièce arriver et partir. Le cycle est mesuré à partir de ce que le modèle détecte"},
+"q4":{"q":"Identifie-t-il les opérateurs\u00a0?","a":"Non. Il détecte des objets et des événements, jamais l'identité des personnes"},
+"q5":{"q":"En combien de temps peut-on démarrer\u00a0?","a":"Picsellia Use est opérationnel en 3 jours"}},
+"cta":{"title":"Des temps de cycle mesurés à chaque poste qu'une caméra voit"}
+}}

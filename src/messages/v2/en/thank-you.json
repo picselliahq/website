@@ -1,0 +1,27 @@
+{
+  "v2_thank_you": {
+    "metadata": {
+      "title": "Thank you | Picsellia",
+      "description": "Thanks. An engineer has your message"
+    },
+    "hero": {
+      "title": "Thanks. An engineer has your message",
+      "lede": "If you would rather not wait for a reply, pick a slot yourself",
+      "cta": "Book 30 minutes"
+    },
+    "steps": [
+      { "kicker": "Now", "title": "An engineer reads it", "body": "Your message goes to someone who builds computer vision systems, not to a lead queue" },
+      { "kicker": "Step 2", "title": "A first call on your constraints", "body": "Your data, your volumes, where the system has to run and what success looks like. Thirty minutes" },
+      { "kicker": "Step 3", "title": "A written proposal", "body": "If there is a fit: scope, success criteria and timeline for a pilot on your own data" }
+    ],
+    "wait": {
+      "title": "While you wait",
+      "read": "Read",
+      "cards": [
+        { "title": "Customer stories", "body": "How Pellenc ST went from months to about a month per model" },
+        { "title": "Security and compliance", "body": "Hosting, certifications and the documents procurement asks for" },
+        { "title": "The MLOps guide", "body": "Our complete guide to MLOps for computer vision" }
+      ]
+    }
+  }
+}

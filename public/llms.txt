@@ -1,70 +1,74 @@
 # Picsellia
 
-> Picsellia is an end-to-end MLOps platform built specifically for computer vision teams. Instead of stitching together separate tools for data management, annotation, model training, deployment, and production monitoring, Picsellia keeps every stage of the pipeline in one system with shared lineage from raw image to production prediction.
+> Picsellia runs computer vision for industrial teams, wherever their data has to stay. Two offers: Picsellia Platform, the data platform to store, search and version every image your models learn from, then train, deploy and monitor them; and Picsellia Use, video analytics on the cameras you already have.
 
-Picsellia is ISO 27001 certified and supports on-premise or hybrid deployment for teams with strict data residency or compliance requirements. It's used across manufacturing, agriculture, energy, waste management, aerospace, and defense.
+Picsellia is a European company, ISO 27001:2022 certified. Hosting in an EU region, on-prem on request. Used across manufacturing, waste management and recycling, energy, aerospace, agriculture and defense.
 
-## Platform
+## Picsellia Platform
 
-- [Product Overview](https://www.picsellia.com/product-overview): What a computer vision platform is and how Picsellia's five stages fit together
-- [Datalake](https://www.picsellia.com/datalake): Centralized storage and organization for images and video at scale
-- [Dataset Management](https://www.picsellia.com/dataset-management): Versioning and organizing datasets used to train models
-- [Labeling Tool](https://www.picsellia.com/labeling-tool): AI-assisted annotation — bounding boxes, polygons, segmentation, keypoints
-- [Annotation Campaigns](https://www.picsellia.com/annotation-campaigns): Structured labeling workflows with review and quality control
-- [AI Laboratory](https://www.picsellia.com/ai-laboratory): Experimentation environment for training computer vision models
-- [Experiment Tracking](https://www.picsellia.com/experiment-tracking): Reproducible experiment and model versioning
-- [Automated Pipelines](https://www.picsellia.com/automated-pipelines): Automating retraining and data processing workflows
-- [Model Deployment](https://www.picsellia.com/model-deployment): Shipping models to cloud, edge, or on-premise infrastructure
-- [Model Monitoring](https://www.picsellia.com/model-monitoring): Production drift detection and performance monitoring
+- [Platform overview](https://www.picsellia.com/product-overview): Store, search and version every image your models learn from. Train, deploy and monitor them on the same platform
+- [Data Engine](https://www.picsellia.com/data-engine): Indexes your buckets, finds the right images by example or by words, labels them and freezes them into versioned datasets
+- [Datalake](https://www.picsellia.com/datalake): Index images and video where they already sit, in your bucket or in an EU region, and search them by metadata, tags, similarity or words
+- [Dataset management](https://www.picsellia.com/dataset-management): Freeze the images and labels a model learned from, fork to try an idea, lock what went to production
+- [Labeling tool](https://www.picsellia.com/labeling-tool): AI-assisted image annotation for boxes, polygons, masks, keypoints and video, checked by your reviewers and versioned with every image
+- [Data model](https://www.picsellia.com/data-model): Links each image to its versions, its labels, the models trained on it and the predictions made on it
+- [AI Factory](https://www.picsellia.com/ai-factory): Train with our pipelines or your own code, on our GPUs or your cloud; the best run goes to the registry with its dataset version, parameters and metrics
+- [Reliability Engine](https://www.picsellia.com/reliability-engine): Every prediction is logged and scored; drift, outliers and latency show on one dashboard per deployment
+- [Developers](https://www.picsellia.com/developers): Python SDK, REST API, storage connectors and webhooks; everything in the app is available from code
+- [Free tier](https://www.picsellia.com/trial): The full Data Engine for one person: data lake, embedding search, dataset versions and labeling
 
-## Comparisons
+## Picsellia Use
 
-- [Picsellia vs Roboflow](https://www.picsellia.com/compare/roboflow)
-- [Picsellia vs Labelbox](https://www.picsellia.com/compare/labelbox)
-- [Picsellia vs Encord](https://www.picsellia.com/compare/encord)
-- [Picsellia vs CVAT](https://www.picsellia.com/compare/cvat)
+- [Picsellia Use](https://www.picsellia.com/use): Runs on one machine in your plant; our team trains it on your parts, you write the rules in one sentence, and every alert comes with its clip
+- [Pharma](https://www.picsellia.com/use/pharma): Watches filling, capping and packaging stations through the cameras you already have; every deviation is timestamped and filmed
+- [Logistics](https://www.picsellia.com/use/logistics): Docks, lanes, staging areas and fire exits; tells you what has been waiting, where, and for how long
+- [Automotive](https://www.picsellia.com/use/automotive): Assembly cells, robot zones and buffers; flags the slowdown, the missing part and the body waiting too long
 
-## Resources
+## Working with Picsellia
 
-- [Pricing](https://www.picsellia.com/pricing)
+- [How we engage](https://www.picsellia.com/enterprise): How a Picsellia project runs: a fixed scope, your real data and success criteria written before the project starts
+- [Pricing](https://www.picsellia.com/pricing): A quote depends on what you run, who uses it and where it runs
+- [Security](https://www.picsellia.com/security): What we certify, how data is protected, who can see what, and where Picsellia runs
+- [Book a demo](https://www.picsellia.com/demo): Bring your use case and your constraints
+- [Contact](https://www.picsellia.com/contact): Tell us your constraints; we answer with what's possible and how to prove it on your own data
+- [About](https://www.picsellia.com/about-us): Founded in 2020, Picsellia builds computer vision infrastructure for industrial teams and runs it with them in production
 - [FAQ](https://www.picsellia.com/faq)
-- [Blog](https://www.picsellia.com/blog): MLOps and computer vision guides
-- [Use Cases](https://www.picsellia.com/use-cases): Customer case studies by industry
+
+## Customers and case studies
+
+- [Customers](https://www.picsellia.com/use-cases): Industrial teams who run computer vision in production on Picsellia
+- [Pellenc ST](https://www.picsellia.com/use-cases/pellencst): Brought model development in-house and cut time to model from 6 to 9 months to about one
+- [Altaroad](https://www.picsellia.com/use-cases/altaroad): Cut model maintenance from half of its data scientists' time to a tenth
+- [Ficha](https://www.picsellia.com/use-cases/ficha): Computer vision in garbage trucks and collection bins; moved from scattered scripts to one structured workflow
+- [SGS](https://www.picsellia.com/use-cases/sgs): Automates visual analysis in its laboratories and runs every model on one platform
 
 ## Industries
 
-- [Manufacturing](https://www.picsellia.com/industry/manufacturing): Computer vision for quality control, defect detection and visual inspection on production lines
-- [Energy](https://www.picsellia.com/industry/energy): Computer vision for energy infrastructure inspection, predictive maintenance and asset monitoring
-- [Agriculture](https://www.picsellia.com/industry/agriculture): Computer vision for crop monitoring, disease detection and precision farming
-- [Waste Management](https://www.picsellia.com/industry/waste-management): Computer vision for automated waste sorting, recycling and material recognition
-- [Aerospace](https://www.picsellia.com/industry/aerospace): Computer vision for aircraft inspection, component wear analysis and FOD detection in MRO workflows
-- [Defense](https://www.picsellia.com/industry/defense): Secure, on-premise computer vision for surveillance, threat detection and situational awareness
+- [Manufacturing](https://www.picsellia.com/industry/manufacturing): Find the defects your inspectors miss and see what stops the line, with the cameras already on it
+- [Waste management](https://www.picsellia.com/industry/waste-management): For sorting machine builders and recycling site operators; train models on your own materials
+- [Energy](https://www.picsellia.com/industry/energy): Turn helicopter, drone and fixed camera imagery into models that find defects across your network
+- [Aerospace](https://www.picsellia.com/industry/aerospace): Surface defects, worn components, debris on the runway; inspection models traced back to their data
+- [Agriculture](https://www.picsellia.com/industry/agriculture): Drone and satellite imagery with GPS metadata intact, turned into models that follow the crop through the season
+- [Defense](https://www.picsellia.com/industry/defense): Detect drones, vehicles and vessels in your own imagery and deploy models to the edge, air-gapped when it has to be
 
-## Customer stories
+## Compare
 
-- [PellencST](https://www.picsellia.com/use-cases/pellencst): Cut time-to-model by 90%, from 6 to 9 months down to 1 month, for AI-powered waste sorting machines
-- [Altaroad](https://www.picsellia.com/use-cases/altaroad): Saved 50% of time operating models in production, cutting model maintenance from 50% to 10% of data scientist time
-- [SGS](https://www.picsellia.com/use-cases/sgs): Cut model development time by 66%, from 3 days to 1 day, for testing, inspection and certification workflows
-- [Ficha](https://www.picsellia.com/use-cases/ficha): 3x faster annotation and 20% weekly time savings for waste classification and recycling AI
-- [Abelio](https://www.picsellia.com/use-cases/abelio): 48-hour retraining cycles from image acquisition to farmer insights, on dozens of terabytes of drone imagery
+- [Compare overview](https://www.picsellia.com/compare)
+- [Picsellia vs CVAT](https://www.picsellia.com/compare/cvat)
+- [Picsellia vs Encord](https://www.picsellia.com/compare/encord)
+- [Picsellia vs Roboflow](https://www.picsellia.com/compare/roboflow)
+- [Picsellia vs Labelbox](https://www.picsellia.com/compare/labelbox)
 
-## Guides
+## Blog
 
-- [MLOps for Computer Vision: The Complete Guide](https://www.picsellia.com/post/mlops-for-computer-vision-complete-guide): What CVOps means and how the six stages of a computer vision pipeline fit together in production
-- [Roboflow Alternatives for Enterprise Computer Vision Teams](https://www.picsellia.com/post/roboflow-alternatives-for-enterprise-computer-vision-teams): The alternatives teams evaluate once they need enterprise deployment, on-premise infrastructure or a full MLOps pipeline
-- [Learn Computer Vision: Beginner's Guide](https://www.picsellia.com/post/resources-computer-vision-beginner-guide): Resources for learning computer vision, from OpenCV tutorials to online courses
-- [Top Datasets for Computer Vision](https://www.picsellia.com/post/public-datasets-computer-vision): A guide to the main public datasets used in computer vision
-- [Best Object Detection Datasets](https://www.picsellia.com/post/object-detection-datasets): Public datasets for training object detection models
-- [Top Computer Vision Datasets for Manufacturing](https://www.picsellia.com/post/manufacturing-datasets): Datasets for manufacturing AI and visual inspection projects
-- [COCO Evaluation Metrics Explained](https://www.picsellia.com/post/coco-evaluation-metrics-explained): Precision, recall, IoU and the COCO metrics used to evaluate object detection
-- [Image Embeddings Explained](https://www.picsellia.com/post/image-embeddings-explained): What image embeddings are and how they reduce high-dimensional image features to vectors
-- [DINOv2 Explained Step by Step](https://www.picsellia.com/post/dinov2-steps-by-steps-explanations-picsellia): How DINOv2 applies self-supervised learning to Vision Transformers for all-purpose visual features
-- [Best Practices for Fine-Tuning Computer Vision Models](https://www.picsellia.com/post/best-practices-for-fine-tuning-computer-vision-models): Hyperparameter tuning best practices, shown on a typical computer vision task
-
-## Key facts
-
-- ISO 27001:2022 certified
-- Deployment: SaaS, EU hosting, on-premise on Kubernetes or Docker, air-gapped
-- Imports CVAT XML, CVAT for video, COCO, YOLO and Pascal VOC
-- Python SDK and full API
-- [Enterprise](https://www.picsellia.com/enterprise) and [Security](https://www.picsellia.com/security) pages
+- [Blog](https://www.picsellia.com/blog): Practical guides on computer vision, MLOps workflows and building production AI, written by the Picsellia team
+- [MLOps for Computer Vision: The Complete Guide](https://www.picsellia.com/blog/mlops-for-computer-vision-complete-guide)
+- [Roboflow Alternatives for Enterprise Computer Vision Teams](https://www.picsellia.com/blog/roboflow-alternatives-for-enterprise-computer-vision-teams)
+- [Learn Computer Vision: Beginner's Guide](https://www.picsellia.com/blog/resources-computer-vision-beginner-guide)
+- [Top Datasets for Computer Vision](https://www.picsellia.com/blog/public-datasets-computer-vision)
+- [Best Object Detection Datasets](https://www.picsellia.com/blog/object-detection-datasets)
+- [Top Computer Vision Datasets for Manufacturing](https://www.picsellia.com/blog/manufacturing-datasets)
+- [COCO Evaluation Metrics Explained](https://www.picsellia.com/blog/coco-evaluation-metrics-explained)
+- [Image Embeddings Explained](https://www.picsellia.com/blog/image-embeddings-explained)
+- [DINOv2 Explained Step by Step](https://www.picsellia.com/blog/dinov2-steps-by-steps-explanations-picsellia)
+- [Best Practices for Fine-Tuning Computer Vision Models](https://www.picsellia.com/blog/best-practices-for-fine-tuning-computer-vision-models)

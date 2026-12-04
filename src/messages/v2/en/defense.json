@@ -1,0 +1,91 @@
+{
+  "v2_defense": {
+    "meta": {
+      "title": "Defense - Computer Vision Inside Your Perimeter",
+      "description": "Computer vision for defense inside your perimeter: detect drones, vehicles and vessels in your imagery, train on your network, deploy to the edge, air-gapped."
+    },
+    "hero": {
+      "crumb": "Industries / Defense",
+      "title": "Computer vision for defense, inside your perimeter",
+      "lede": "Detect drones, vehicles and vessels in your own imagery, train the models on your own network and deploy them to the edge. Air-gapped when it has to be",
+      "security": "See security and compliance",
+      "imgAlt": "A drone flying at dusk",
+      "det": "Drone, quadcopter",
+      "conf": "Confidence 0.94",
+      "track": "Track 014",
+      "model": "Model counter-uas v7 · dataset v12",
+      "running": "Running on ground station, offline"
+    },
+    "cdds": "CDDS builds AI counter-drone defense systems, and works with Picsellia on the computer vision behind them",
+    "build": {
+      "title": "What defense teams build on Picsellia",
+      "lede": "Every model is trained on your own imagery and labeled by your own analysts. Picsellia has no generic model to sell you",
+      "aerial": { "alt": "Aerial view of a site with parked trucks", "z1": "Vehicles counted", "z2": "New structure", "title": "Aerial and satellite imagery", "text": "Count vehicles, spot new structures and follow activity on a site from one pass to the next" },
+      "port": { "alt": "Aerial view of a harbor", "z1": "Vessels in harbor", "title": "Maritime surveillance", "text": "Detect and classify vessels in harbors and along coastlines" },
+      "fence": { "alt": "A fence line with barbed wire", "z1": "Zone · north fence", "title": "Site and perimeter security", "text": "Find intrusions, breaches and left objects along a fence line. Objects and events, never faces" },
+      "vehicle": { "alt": "An armored vehicle", "p1": "Tires and running gear", "p2": "Sensor mast", "p3": "Front armor", "title": "Fleet and equipment inspection", "text": "Check vehicles and equipment for wear and damage at every return to base" },
+      "drone": { "title": "Counter-drone detection", "text": "Detect, classify and track small drones in visible and thermal video, and retrain as new airframes appear" }
+    },
+    "loop": {
+      "title": "The whole loop runs on a closed network",
+      "lede": "Collect, label, train, deploy and monitor without a single packet leaving your site. Updates arrive the way your data does, on secure media",
+      "aria": "Air-gapped deployment: sensor data enters the isolated network on secure media, Picsellia runs the full loop inside it, and models are deployed to edge devices",
+      "d": {
+        "sensors": "Sensors", "drones": "Drones", "aircraft": "Aircraft and satellites", "cameras": "Fixed cameras", "vehicles": "Vehicles",
+        "network": "Your network", "noInternet": "No internet connection required", "secure": "Secure", "media": "media",
+        "lake": "Data lake", "lakeSub": "Images and video", "labeling": "Labeling", "labelingSub": "Your analysts",
+        "training": "Training", "trainingSub": "Your GPUs", "registry": "Registry", "registrySub": "Versioned models",
+        "monitoring": "Monitoring", "monitoringSub": "Drift and alerts", "feedback": "New field data feeds the next version",
+        "edge": "Edge deployment", "edgeSub": "Ground stations, vehicles, drones", "updates": "Picsellia updates", "updatesSub": "Images and charts delivered on secure media"
+      },
+      "f1": { "title": "No outbound connection", "text": "The platform runs without an outbound connection. Nothing leaves the network unless you export it" },
+      "f2": { "title": "Your infrastructure", "text": "Installed on your servers and GPUs with Kubernetes and Helm, or Docker Compose" },
+      "f3": { "title": "Your access rules", "text": "Single sign-on with your directory, roles at three levels and audit logs on every action" }
+    },
+    "rare": {
+      "title": "Threats are rare. Find more of them",
+      "lede": "The events that matter are the ones you have the fewest images of. Picsellia helps your team find them in the footage you already have",
+      "s1": { "title": "Search by example", "text": "Pick one frame with a new airframe and pull every look-alike from months of footage" },
+      "s2": { "title": "Label with AI assistance", "text": "Your analysts correct pre-labels instead of drawing every box" },
+      "s3": { "title": "Freeze the version", "text": "Each dataset version is fixed, so a model can be retrained on exactly the same data" },
+      "umapAlt": "Similarity search across a data lake in Picsellia",
+      "studioAlt": "AI-assisted labeling in Picsellia"
+    },
+    "record": {
+      "head": "Model record", "status": "In production",
+      "rows": [
+        { "label": "Model", "value": "counter-uas detector, version 7" },
+        { "label": "Trained on", "value": "Dataset counter-uas, version 12, frozen" },
+        { "label": "Labels", "value": "Reviewed and approved by two analysts" },
+        { "label": "Training run", "value": "Parameters, metrics and artifacts logged" },
+        { "label": "Evaluated on", "value": "Held-out test set, version 12" },
+        { "label": "Deployed to", "value": "Ground station 3, since its last update" }
+      ],
+      "title": "Every model can explain where it came from",
+      "lede": "When a detection is questioned, you can show the exact data, labels and training run behind the model that made it"
+    },
+    "principles": {
+      "title": "Principles for defense customers",
+      "items": [
+        { "title": "No face recognition", "text": "Picsellia does not build face recognition or biometric identification, for any customer. Models detect objects, vehicles and events, never who someone is" },
+        { "title": "A European company", "text": "Hosting in an EU region, on-prem on request, air-gapped when required" },
+        { "title": "Certified", "text": "ISO 27001:2022 certified information security management, with the documentation shared before a pilot starts" }
+      ]
+    },
+    "faq": {
+      "title": "Defense questions",
+      "items": [
+        { "question": "Can Picsellia run with no internet connection?", "answer": "Yes. Picsellia can be installed as a complete offline platform, with images and charts delivered on secure media. Data collection, labeling, training, deployment and monitoring all run inside your network" },
+        { "question": "Who at Picsellia can see our data?", "answer": "On-prem and air-gapped installations run on your infrastructure, and Picsellia has no access to them unless you grant it" },
+        { "question": "Does Picsellia do face recognition?", "answer": "No. Picsellia does not build face recognition or biometric identification features. Models trained on Picsellia detect objects, vehicles and events" },
+        { "question": "Can models run at the edge?", "answer": "Yes. Model versions can be exported from the registry and deployed on your own hardware, from ground stations to embedded computers on vehicles and drones" },
+        { "question": "Which imagery can Picsellia handle?", "answer": "Images and video from drones, aircraft, satellites, vehicles and fixed cameras, visible or thermal, land in the same data lake. Very large images are viewed with tiling, enabled on request" },
+        { "question": "Can we buy through our procurement channel?", "answer": "Yes, through approved purchasing partners" }
+      ]
+    },
+    "cta": {
+      "title": "Bring one mission and a sample of your imagery",
+      "lede": "We scope a pilot on your infrastructure with your analysts, and write its success criteria before it starts"
+    }
+  }
+}

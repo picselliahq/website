@@ -1,0 +1,22 @@
+{"v2_use_automotive":{
+"meta":{"title":"Video analytics for automotive assembly lines","description":"Picsellia Use watches assembly cells, robot zones and buffers through your existing cameras, and flags slowdowns, missing parts and bodies waiting too long."},
+"bc":{"use":"Picsellia Use","current":"Automotive"},
+"badge":"Picsellia Use",
+"hero":{"title":"Video analytics for automotive assembly lines","lede":"Assembly cells, robot zones and buffers, watched through the cameras already on your line. Picsellia Use flags the slowdown, the missing part and the body waiting too long, each with its clip","how":"See how Picsellia Use works","zone":"Cell 3 · body in station","live":"Cam 07 · Live","cycle":"Cycle 71 s, baseline 62 s","warn":"Warning","alert":"Cell 3: cycle 14% above baseline for 20 min","clip":"Clip from 10 s before to 10 s after"},
+"drift":{"title":"Cycle drift, caught at the station where it starts","lede":"Picsellia Use measures every cycle it sees. When a station runs above its baseline for longer than your rule allows, the alert names the station and brings the clips","aria":"Cycle time at station 7 during a shift, rising above its baseline after 36 cycles","band":"Baseline band","raised":"Warning raised, OBS-7702"},
+"checks":{"title":"Four checks on an assembly line","lede":"Picsellia Use learns your bodies, parts and fixtures, named the way your teams name them. Then you write the rules","kicker":"Rule, written in one sentence",
+"r1":{"title":"Part missing at its station","rule":"\"At <u>station 4</u>, <u>a body</u> leaving <u>without its door seal</u> raises <u>an alert, with its clip</u>\""},
+"r2":{"title":"Bodies waiting in a buffer","rule":"\"In <u>buffer 2</u>, <u>more than 6 bodies</u> waiting for <u>10 minutes</u> raises <u>a warning</u>\""},
+"r3":{"title":"Objects left in a robot cell","zone":"Cell 3","rule":"\"In <u>robot cell 3</u>, <u>a tool or a part</u> left in the cell at <u>the end of a cycle</u> raises <u>an alert</u>\""},
+"r4":{"title":"Cycle drift","station":"Station {n}","rule":"\"At <u>station 7</u>, <u>a cycle 10% above baseline</u> for <u>15 minutes</u> raises <u>a warning</u>\""}},
+"safety":{"title":"Next to your safety systems, never instead of them","body":"Picsellia Use does not replace safety PLCs, light curtains or scanners. It records what happened in a cell so your methods and maintenance teams can review it, with the clip"},
+"privacy":{"title":"No face recognition. No operator identification","body":"Picsellia Use detects objects and events, never who someone is. Footage stays on the machine in your plant"},
+"diag":{"title":"A diagnostic on one assembly station","d_title":"Diagnostic","d_body":"Send us 24 hours of footage from one station and name the object that matters. We train a model on it, run Picsellia Use on your footage and walk you through what it found","w_title":"Workshop","w_body":"We sit down with your teams, pick the station, choose the objects to learn and write the first rules together","note":"Then a pilot on one line for up to six weeks, with success criteria written before it starts"},
+"faq":{"title":"Automotive questions",
+"q1":{"q":"Is Picsellia Use a safety system?","a":"No. It does not stop machines and does not replace your safety equipment. It detects events and records them with their clip"},
+"q2":{"q":"Do we need new cameras?","a":"No. Picsellia Use works with the cameras already installed on your lines"},
+"q3":{"q":"Can it measure cycle times?","a":"Yes, at stations where a camera sees the part arrive and leave. The cycle is measured from what the model detects"},
+"q4":{"q":"Does it identify operators?","a":"No. It detects objects and events, never people's identities"},
+"q5":{"q":"How fast can we start?","a":"Picsellia Use is up and running within 3 days"}},
+"cta":{"title":"Cycle times measured at every station a camera sees"}
+}}

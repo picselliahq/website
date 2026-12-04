@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/thank-you', '/thank-you-demo', '/thank-you-trial', '/thank-you-pricing'],
+        disallow: ['/api/', '/thank-you', '/fr/merci'],
       },
     ],
     sitemap: 'https://www.picsellia.com/sitemap.xml',

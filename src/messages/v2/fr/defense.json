@@ -1,0 +1,91 @@
+{
+  "v2_defense": {
+    "meta": {
+      "title": "Défense - Computer vision dans votre périmètre",
+      "description": "Computer vision pour la défense dans votre périmètre : détectez drones, véhicules et navires dans vos images, entraînez sur votre réseau, déployez en edge, en air-gapped."
+    },
+    "hero": {
+      "crumb": "Industries / Défense",
+      "title": "Computer vision pour la défense, dans votre périmètre",
+      "lede": "Détectez des drones, des véhicules et des navires dans vos propres images, entraînez les modèles sur votre propre réseau et déployez-les en edge. En air-gapped quand il le faut",
+      "security": "Voir la sécurité et la conformité",
+      "imgAlt": "Un drone en vol au crépuscule",
+      "det": "Drone, quadricoptère",
+      "conf": "Confiance 0,94",
+      "track": "Piste 014",
+      "model": "Modèle counter-uas v7 · dataset v12",
+      "running": "En fonctionnement sur une station sol, hors ligne"
+    },
+    "cdds": "CDDS conçoit des systèmes de défense anti-drones à base d'IA, et travaille avec Picsellia sur la computer vision qui les sous-tend",
+    "build": {
+      "title": "Ce que les équipes de défense construisent sur Picsellia",
+      "lede": "Chaque modèle est entraîné sur vos propres images et annoté par vos propres analystes. Picsellia n'a aucun modèle générique à vous vendre",
+      "aerial": { "alt": "Vue aérienne d'un site avec des camions stationnés", "z1": "Véhicules comptés", "z2": "Nouvelle structure", "title": "Imagerie aérienne et satellitaire", "text": "Comptez les véhicules, repérez les nouvelles structures et suivez l'activité d'un site d'un passage à l'autre" },
+      "port": { "alt": "Vue aérienne d'un port", "z1": "Navires au port", "title": "Surveillance maritime", "text": "Détectez et classez les navires dans les ports et le long des côtes" },
+      "fence": { "alt": "Une clôture surmontée de fils barbelés", "z1": "Zone · clôture nord", "title": "Sûreté des sites et des périmètres", "text": "Repérez les intrusions, les brèches et les objets abandonnés le long d'une clôture. Des objets et des événements, jamais des visages" },
+      "vehicle": { "alt": "Un véhicule blindé", "p1": "Pneumatiques et train de roulement", "p2": "Mât de capteurs", "p3": "Blindage avant", "title": "Inspection de flottes et d'équipements", "text": "Contrôlez l'usure et les dommages des véhicules et des équipements à chaque retour à la base" },
+      "drone": { "title": "Détection pour la lutte anti-drones", "text": "Détectez, classez et suivez de petits drones en vidéo visible et thermique, et réentraînez à mesure que de nouveaux types d'appareils apparaissent" }
+    },
+    "loop": {
+      "title": "Toute la boucle tourne sur un réseau fermé",
+      "lede": "Collectez, annotez, entraînez, déployez et surveillez sans qu'un seul paquet quitte votre site. Les mises à jour arrivent comme vos données, sur supports sécurisés",
+      "aria": "Déploiement air-gapped : les données des capteurs entrent dans le réseau isolé sur supports sécurisés, Picsellia fait tourner toute la boucle à l'intérieur, et les modèles sont déployés sur des appareils edge",
+      "d": {
+        "sensors": "Capteurs", "drones": "Drones", "aircraft": "Aéronefs et satellites", "cameras": "Caméras fixes", "vehicles": "Véhicules",
+        "network": "Votre réseau", "noInternet": "Aucune connexion internet requise", "secure": "Support", "media": "sécurisé",
+        "lake": "Data lake", "lakeSub": "Images et vidéos", "labeling": "Annotation", "labelingSub": "Vos analystes",
+        "training": "Entraînement", "trainingSub": "Vos GPUs", "registry": "Registre", "registrySub": "Modèles versionnés",
+        "monitoring": "Monitoring", "monitoringSub": "Drift et alertes", "feedback": "Les nouvelles données terrain alimentent la version suivante",
+        "edge": "Déploiement edge", "edgeSub": "Stations sol, véhicules, drones", "updates": "Mises à jour Picsellia", "updatesSub": "Images et charts livrés sur supports sécurisés"
+      },
+      "f1": { "title": "Aucune connexion sortante", "text": "La plateforme fonctionne sans connexion sortante. Rien ne quitte le réseau sauf si vous l'exportez" },
+      "f2": { "title": "Votre infrastructure", "text": "Installée sur vos serveurs et vos GPUs avec Kubernetes et Helm, ou Docker Compose" },
+      "f3": { "title": "Vos règles d'accès", "text": "Authentification unique (SSO) avec votre annuaire, rôles à trois niveaux et journaux d'audit sur chaque action" }
+    },
+    "rare": {
+      "title": "Les menaces sont rares. Trouvez-en davantage",
+      "lede": "Les événements qui comptent sont ceux dont vous avez le moins d'images. Picsellia aide votre équipe à les retrouver dans les vidéos que vous avez déjà",
+      "s1": { "title": "Recherche par l'exemple", "text": "Choisissez une image avec un nouveau type d'appareil et retrouvez toutes les images similaires dans des mois d'enregistrements" },
+      "s2": { "title": "Annotation assistée par IA", "text": "Vos analystes corrigent des pré-annotations au lieu de dessiner chaque bounding box" },
+      "s3": { "title": "Figer la version", "text": "Chaque version de dataset est fixe, pour qu'un modèle puisse être réentraîné sur exactement les mêmes données" },
+      "umapAlt": "Recherche par similarité dans un data lake Picsellia",
+      "studioAlt": "Annotation assistée par IA dans Picsellia"
+    },
+    "record": {
+      "head": "Fiche du modèle", "status": "En production",
+      "rows": [
+        { "label": "Modèle", "value": "détecteur counter-uas, version 7" },
+        { "label": "Entraîné sur", "value": "Dataset counter-uas, version 12, figé" },
+        { "label": "Labels", "value": "Vérifiés et approuvés par deux analystes" },
+        { "label": "Run d'entraînement", "value": "Paramètres, métriques et artefacts enregistrés" },
+        { "label": "Évalué sur", "value": "Test set réservé, version 12" },
+        { "label": "Déployé sur", "value": "Station sol 3, depuis sa dernière mise à jour" }
+      ],
+      "title": "Chaque modèle peut expliquer d'où il vient",
+      "lede": "Quand une détection est contestée, vous pouvez montrer les données, les labels et le run d'entraînement exacts derrière le modèle qui l'a produite"
+    },
+    "principles": {
+      "title": "Principes pour les clients de la défense",
+      "items": [
+        { "title": "Pas de reconnaissance faciale", "text": "Picsellia ne développe ni reconnaissance faciale ni identification biométrique, pour aucun client. Les modèles détectent des objets, des véhicules et des événements, jamais l'identité de quelqu'un" },
+        { "title": "Une entreprise européenne", "text": "Hébergement dans une région de l'UE, on-prem sur demande, air-gapped si nécessaire" },
+        { "title": "Certifié", "text": "Système de management de la sécurité de l'information certifié ISO 27001:2022, avec la documentation partagée avant le démarrage d'un pilote" }
+      ]
+    },
+    "faq": {
+      "title": "Questions sur la défense",
+      "items": [
+        { "question": "Picsellia peut-elle fonctionner sans connexion internet ?", "answer": "Oui. Picsellia peut être installé comme une plateforme complète hors ligne, avec images et charts livrés sur supports sécurisés. La collecte de données, l'annotation, l'entraînement, le déploiement et le monitoring fonctionnent tous à l'intérieur de votre réseau" },
+        { "question": "Qui chez Picsellia peut voir nos données ?", "answer": "Les installations on-prem et air-gapped fonctionnent sur votre infrastructure, et Picsellia n'y a aucun accès sauf si vous le lui accordez" },
+        { "question": "Picsellia fait-elle de la reconnaissance faciale ?", "answer": "Non. Picsellia ne développe pas de fonctionnalités de reconnaissance faciale ni d'identification biométrique. Les modèles entraînés sur Picsellia détectent des objets, des véhicules et des événements" },
+        { "question": "Les modèles peuvent-ils fonctionner en edge ?", "answer": "Oui. Les versions de modèle peuvent être exportées depuis le registre et déployées sur votre propre matériel, des stations sol aux ordinateurs embarqués sur les véhicules et les drones" },
+        { "question": "Quelles images Picsellia peut-elle prendre en charge ?", "answer": "Les images et vidéos de drones, d'aéronefs, de satellites, de véhicules et de caméras fixes, visibles ou thermiques, arrivent dans le même data lake. Les très grandes images sont affichées par tuiles, une option activée sur demande" },
+        { "question": "Peut-on acheter via notre circuit d'achats ?", "answer": "Oui, via des partenaires d'achat référencés" }
+      ]
+    },
+    "cta": {
+      "title": "Apportez une mission et un échantillon de vos images",
+      "lede": "Nous cadrons un pilote sur votre infrastructure avec vos analystes, et en rédigeons les critères de réussite avant son démarrage"
+    }
+  }
+}

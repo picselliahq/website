@@ -1,0 +1,119 @@
+{
+  "v2_compare_cvat": {
+    "meta": {
+      "title": "Picsellia vs CVAT (2026): Open-Source Labeling vs Production Computer Vision",
+      "description": "Picsellia vs CVAT: CVAT is a solid open-source annotation tool. Picsellia covers the whole computer vision lifecycle, from data lake to model in production."
+    },
+    "hero": {
+      "crumb": "Compare / Picsellia vs CVAT",
+      "title": "A CVAT alternative for taking models to production",
+      "lede": "CVAT is a solid open-source annotation tool. Picsellia covers the whole computer vision lifecycle in one platform, from the data lake to the model in production, built and supported in Europe",
+      "free": "Try the Free Tier",
+      "updated": "Last updated November 2026, from public documentation"
+    },
+    "shots": {
+      "caption": "Picsellia, from the data lake to production",
+      "items": [
+        { "src": "p_umap", "alt": "Data lake and embeddings screen in Picsellia", "label": "Data lake and embeddings" },
+        { "src": "p_studio", "alt": "Labeling screen in Picsellia", "label": "Labeling" },
+        { "src": "p_metrics", "alt": "Experiments screen in Picsellia", "label": "Experiments" },
+        { "src": "p_deploy", "alt": "Deployments screen in Picsellia", "label": "Deployments" }
+      ]
+    },
+    "lifecycle": {
+      "title": "Where each one fits in the lifecycle",
+      "stages": ["Data lake and curation", "Annotation", "Training", "Model registry", "Deployment", "Monitoring"],
+      "picsellia": "Picsellia",
+      "cvat": "CVAT",
+      "covered": "Covered",
+      "partlyAria": "Partly covered",
+      "notAria": "Not covered",
+      "partly": "Partly",
+      "another": "Another tool",
+      "note": "CVAT organizes data in projects and tasks for labeling"
+    },
+    "why": {
+      "title": "Why teams outgrow CVAT",
+      "items": [
+        { "title": "Structure that scales", "text": "A data lake, versioned datasets and projects, instead of a pile of tasks and exports. You always know which data trained which model" },
+        { "title": "Team management built in", "text": "Labeling campaigns with review steps, external annotators who only see their tasks, and roles for every team" },
+        { "title": "The whole cycle in one place", "text": "Data, labels, training, deployment and monitoring share the same lineage, with no scripts gluing tools together" },
+        { "title": "Training without new infrastructure", "text": "Run experiments on our GPUs or your cloud, track them, and register the best run as a model version" },
+        { "title": "Monitoring after deployment", "text": "Production predictions are watched for drift, reviewed by your experts and turned into the next training set" },
+        { "title": "European, and supported", "text": "ISO 27001:2022 certified, EU hosting or on-prem, and engineers who know computer vision on the other end of the line" }
+      ]
+    },
+    "features": {
+      "title": "Feature by feature",
+      "picsellia": "Picsellia",
+      "cvat": "CVAT",
+      "groups": [
+        { "name": "Annotation and labeling", "rows": [
+          ["Annotation types", "Classification, boxes, polygons, masks, keypoints and video", "Boxes, polygons, polylines, keypoints, masks and video"],
+          ["AI-assisted labeling", "Pre-annotation with your own models and foundation models", "Assisted labeling with models such as SAM"],
+          ["Team workflows", "Campaigns with annotation and review steps, sample rates, issues pinned on the image", "Assignments, reviews and roles"]
+        ] },
+        { "name": "Data management", "rows": [
+          ["Dataset versioning", "Every dataset versioned, every model tied to its version", "Through exports, outside CVAT"],
+          ["Search and curation", "Similarity search, metadata and embedding queries", "Filters inside projects and tasks"],
+          ["Storage", "Connect Amazon S3, Google Cloud Storage or Azure Blob, nothing moves", "Cloud storage connectors"]
+        ] },
+        { "name": "Training and models", "rows": [
+          ["Experiment tracking", "Metrics, artifacts and logs for every run", "Not part of CVAT"],
+          ["Training", "Our pipelines or your own code, on our GPUs or your cloud", "Not part of CVAT"],
+          ["Model registry", "Versions with their dataset, parameters and metrics", "Not part of CVAT"]
+        ] },
+        { "name": "Deployment and monitoring", "rows": [
+          ["Serving", "Any model version on GPU or CPU, with ONNX Runtime, TensorRT or PyTorch", "Not part of CVAT"],
+          ["Production monitoring", "Drift watched on production predictions, reviewed by your experts", "Not part of CVAT"],
+          ["Retraining", "Reviewed predictions flow into a dataset version and the next training", "Not part of CVAT"]
+        ] },
+        { "name": "Enterprise", "rows": [
+          ["Self-hosting", "On-prem with Kubernetes and Helm or Docker Compose, including air-gapped, installed and supported by our team", "Community edition run by your team, or an Enterprise edition"],
+          ["Security", "ISO 27001:2022, SSO with SAML, audit logs", "SSO and audit logs on paid plans"],
+          ["Support", "Solution engineers who know computer vision", "Community, or paid plans"]
+        ] }
+      ],
+      "note": "CVAT details come from its public documentation in November 2026. Check current options with CVAT"
+    },
+    "stay": {
+      "title": "Stay on CVAT if",
+      "items": [
+        "You only need annotation, and training and deployment live elsewhere for good",
+        "You are a small team still prototyping",
+        "You have engineers to host, upgrade and secure CVAT yourselves",
+        "The community edition covers everything you need"
+      ]
+    },
+    "move": {
+      "title": "Moving from CVAT",
+      "steps": [
+        "List your projects, label maps and annotation types, including video and masks",
+        "Export them from CVAT as COCO, YOLO or Pascal VOC, the formats Picsellia imports",
+        "Bring one representative project over first and compare label counts class by class",
+        "Keep CVAT read-only for a few weeks while the team works in Picsellia, then move the rest"
+      ],
+      "diagramAria": "Export from CVAT, convert through a standard format, import into the Picsellia data lake and datasets",
+      "cvat": "CVAT",
+      "cvatSub": "your projects and labels",
+      "picsellia": "Picsellia",
+      "picselliaSub": "data lake, dataset versions, ontology"
+    },
+    "logos": "Teams running computer vision in production on Picsellia",
+    "faq": {
+      "title": "Picsellia and CVAT, common questions",
+      "items": [
+        { "question": "What is the main difference between Picsellia and CVAT?", "answer": "CVAT is an open-source annotation tool. Picsellia is a computer vision platform that covers annotation plus the data lake, dataset versioning, training, deployment and production monitoring, with lineage across every stage" },
+        { "question": "Is Picsellia a good CVAT alternative?", "answer": "Yes, for teams taking computer vision to production. You keep what you use CVAT for, annotation types, AI-assisted labeling and review, and add the stages CVAT does not cover" },
+        { "question": "Can I migrate my projects from CVAT to Picsellia?", "answer": "Yes. Export your annotations from CVAT as COCO, YOLO or Pascal VOC and import them in Picsellia. Our team can run the first project with you" },
+        { "question": "Is CVAT cheaper because it is open source?", "answer": "The license is free. Self-hosting CVAT still takes engineering time for hosting, upgrades and security, and the stages CVAT does not cover need other tools and the time to connect them" },
+        { "question": "Can Picsellia be self-hosted like CVAT?", "answer": "Yes. Picsellia runs on your infrastructure with Kubernetes and Helm or Docker Compose, including air-gapped installs, or in an EU region. Our team installs and supports it" },
+        { "question": "Is Picsellia suitable for regulated industries?", "answer": "Yes. Picsellia is ISO 27001:2022 certified, offers EU hosting or on-prem deployment, and keeps the lineage from every image to every model version" }
+      ]
+    },
+    "cta": {
+      "title": "Compare both on one of your projects",
+      "lede": "Bring one project. We look at it with your team and tell you whether Picsellia is the right move"
+    }
+  }
+}

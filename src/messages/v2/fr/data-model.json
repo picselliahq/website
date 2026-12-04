@@ -1,0 +1,87 @@
+{
+  "v2_data_model": {
+    "meta": {
+      "title": "Data model",
+      "description": "Le Data model de Picsellia relie chaque image à ses versions, à ses labels, aux modèles entraînés dessus et à leurs prédictions, pour que chaque question ait une réponse auditable."
+    },
+    "hero": {
+      "bcPlatform": "Plateforme",
+      "bcCurrent": "Data model",
+      "id": "id 01a1…c7f3",
+      "title": "Traçabilité des données pour la computer vision, de l'image à la prédiction",
+      "lede": "Le Data model de Picsellia relie chaque image à ses versions, à ses labels, aux modèles entraînés dessus et aux prédictions faites dessus. Posez une question sur toute la chaîne et obtenez une réponse auditable",
+      "glossary": "Lire le glossaire"
+    },
+    "diagram": {
+      "aria": "Data model de Picsellia\u00a0: Data, DatasetVersion, Asset, Experiment, ModelVersion, Deployment et PredictedAsset, reliés par le même id d'image",
+      "layers": ["Couche données", "Couche dataset", "Couche modèle", "Couche production"],
+      "edges": { "inherits": "hérite de", "contains": "contient", "trains": "entraîne", "exports": "exporte", "serves": "sert", "predicts": "prédit" },
+      "loop": "même id · renvoie à sa Data",
+      "nodes": {
+        "data": { "title": "Data", "rows": [["id", "01a1…c7f3"], ["file", "image_0423.jpg"], ["tags", "line-3"], ["camera", "CAM04"]] },
+        "datasetVersion": { "title": "DatasetVersion", "rows": [["dataset", "defects"], ["version", "v4"]] },
+        "asset": { "title": "Asset", "rows": [["data_id", "01a1…c7f3"], ["annotation", "2 shapes"], ["label", "scratch"]] },
+        "experiment": { "title": "Experiment", "rows": [["name", "run-12"], ["dataset_version", "v4"], ["mAP@50", "enregistré"]] },
+        "modelVersion": { "title": "ModelVersion", "rows": [["version", "v3"], ["source", "run-12"], ["docker", "image définie"]] },
+        "deployment": { "title": "Deployment", "rows": [["name", "line-3"], ["model_version", "v3"]] },
+        "predictedAsset": { "title": "PredictedAsset", "rows": [["data_id", "01a1…c7f3"], ["prediction", "2 shapes"], ["review", "corrigée"]] }
+      }
+    },
+    "steps": {
+      "title": "Un enregistrement d'image en six étapes",
+      "lede": "Rien n'est copié d'un outil à l'autre. Chaque étape ajoute un lien vers la même image",
+      "id": "id 01a1…c7f3",
+      "items": [
+        { "kicker": "01 · Import", "title": "Data", "body": "image_0423.jpg arrive dans le data lake avec ses tags et ses métadonnées. Stockée une seule fois", "id": true, "accent": true },
+        { "kicker": "02 · Sélection", "title": "Asset", "body": "Une requête l'ajoute à la DatasetVersion v4. Même image, désormais avec sa propre annotation", "id": true, "accent": false },
+        { "kicker": "03 · Entraînement", "title": "Experiment", "body": "run-12 s'entraîne sur v4. GroundTruth rencontre Prediction sur des Assets réservés", "id": false, "accent": false },
+        { "kicker": "04 · Livraison", "title": "ModelVersion", "body": "v3 porte ses poids, sa labelmap, son image Docker et sa DatasetVersion source", "id": false, "accent": false },
+        { "kicker": "05 · Prédiction", "title": "PredictedAsset", "body": "Déployée sur la ligne 3, v3 prédit sur de nouvelles frames. Chacune renvoie à sa Data", "id": true, "accent": true },
+        { "kicker": "06 · Apprentissage", "title": "Feedback loop", "body": "Un reviewer corrige une détection manquée. L'image rejoint la prochaine DatasetVersion, et la boucle repart", "id": false, "accent": false }
+      ]
+    },
+    "query": {
+      "title": "Interrogez toute la chaîne en une seule question",
+      "lede": "Chaque objet est relié, donc une seule requête suffit. Dans l'app avec le langage de requête, ou depuis le SDK et l'API",
+      "items": [
+        { "q": "Quelles images de la caméra 4 n'ont jamais été annotées\u00a0?", "path": ["Data", "Asset"] },
+        { "q": "Quelle version de dataset a entraîné le modèle qui tourne sur la ligne 3\u00a0?", "path": ["Deployment", "ModelVersion", "DatasetVersion"] },
+        { "q": "Quelles frames v3 a ratées la semaine dernière, et sont-elles dans le prochain training set\u00a0?", "path": ["PredictedAsset", "Review", "DatasetVersion"] },
+        { "q": "Montrez-moi toutes les images qui ressemblent à ce défaut", "path": ["Embeddings", "Data"] }
+      ]
+    },
+    "changes": {
+      "title": "Ce que change un modèle de données relié",
+      "items": [
+        { "title": "Répondre à un auditeur", "body": "Remontez de n'importe quelle prédiction à la version de modèle, à la version de dataset et aux images annotées qui sont derrière elle" },
+        { "title": "Stocker une fois, versionner pour toujours", "body": "Les données brutes restent dans le lake et les versions ne font que les référencer. Cent versions de dataset ne sont pas cent copies" },
+        { "title": "Tout rejouer", "body": "Chaque experiment conserve la version exacte du dataset et les paramètres avec lesquels il a tourné" },
+        { "title": "Boucler sans réimport", "body": "Les images de production sont déjà dans le lake. Les prédictions vérifiées rejoignent les training sets par référence" }
+      ]
+    },
+    "fields": {
+      "title": "Vos propres champs par-dessus les objets de base",
+      "lede": "Les objets de base restent fixes. Ce que vous leur attachez vous appartient",
+      "rows": [
+        { "label": "Tags et métadonnées", "value": "ligne, caméra, équipe, lot" },
+        { "label": "Attributs", "value": "par shape ou par image" },
+        { "label": "Labelmaps", "value": "groupes et hiérarchies de labels" },
+        { "label": "Processings", "value": "vos scripts Docker, sur n'importe quelle couche" },
+        { "label": "Stockage", "value": "votre bucket S3, GCS ou Azure" },
+        { "label": "SDK et API", "value": "chaque objet, en lecture et en écriture" }
+      ]
+    },
+    "faq": {
+      "title": "Questions sur le lineage et la traçabilité",
+      "items": [
+        { "question": "Puis-je remonter d'une prédiction aux images sur lesquelles le modèle a appris\u00a0?", "answer": "Oui. Une prédiction appartient à un déploiement, qui sert une version de modèle. Cette version de modèle conserve son experiment source et sa version de dataset, dont les assets renvoient aux images d'origine dans le data lake" },
+        { "question": "Les versions de dataset sont-elles des copies de mes données\u00a0?", "answer": "Non. Les images sont stockées une seule fois dans le data lake. Une version de dataset les référence sous forme d'assets, chacun relié à son image" },
+        { "question": "Que deviennent les images de production\u00a0?", "answer": "Elles sont stockées comme predicted assets, reliés à leur image dans le data lake. Une fois vérifiées, elles peuvent rejoindre la prochaine version de dataset via la feedback loop" },
+        { "question": "Mes images peuvent-elles rester dans notre propre stockage cloud\u00a0?", "answer": "Oui. Le data lake peut reposer sur votre propre bucket S3, Google Cloud Storage ou Azure plutôt que sur le stockage de Picsellia" },
+        { "question": "Peut-on ajouter nos propres champs\u00a0?", "answer": "Oui. Des tags et des métadonnées personnalisées sur les images, les assets et les prédictions, et des attributs renseignés pendant l'annotation, par shape ou par image" },
+        { "question": "Peut-on interroger le Data model depuis le code\u00a0?", "answer": "Oui. Chaque objet, d'une image à un déploiement, est disponible via le SDK Python et l'API" }
+      ]
+    },
+    "cta": { "title": "Envoyez-nous votre arborescence de dossiers à cartographier" }
+  }
+}

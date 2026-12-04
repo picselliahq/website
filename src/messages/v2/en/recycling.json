@@ -1,0 +1,80 @@
+{
+  "v2_recycling": {
+    "meta": {
+      "title": "Waste Management - Sorting & Recycling Automation",
+      "description": "Computer vision for recycling and sorting, for sorting machine builders and recycling site operators. Train models on your own materials and keep them accurate."
+    },
+    "hero": {
+      "crumb": "Industries / Waste and recycling",
+      "title": "Computer vision for recycling and sorting",
+      "lede": "For the companies that build sorting machines and the ones that run recycling sites. Train models on your own materials, keep them accurate as the input changes",
+      "platform": "See Picsellia Platform",
+      "imageAlt": "Picsellia dataset for waste detection: bottles and cartons on a sorting belt, each with its bounding box and label, next to the details of the asset"
+    },
+    "audience": {
+      "title": "Built for machine builders and site operators",
+      "lede": "Machine builders and site operators ask for different things. The data lake, the labeling and the model registry are the same",
+      "colBuild": "You build sorting machines",
+      "colRun": "You run recycling sites",
+      "need": "What you need",
+      "needBuild": "Models that ship inside your sorters and work at every customer site",
+      "needRun": "Eyes on the tipping floor, the sorting lines and the bales",
+      "product": "Product",
+      "who": "Who trains the models",
+      "whoBuild": "Your vision team, on your images",
+      "whoRun": "Our engineers on your footage, or your team",
+      "where": "Where it runs",
+      "whereBuild": "Your infrastructure or an EU region",
+      "whereRun": "One machine on site, offline"
+    },
+    "products": {
+      "platform": "Picsellia Platform",
+      "use": "Picsellia Use"
+    },
+    "checkpoints": {
+      "title": "From the weighbridge to the outbound gate",
+      "lede": "Five checkpoints on a recycling site where cameras are used",
+      "items": {
+        "incoming": { "title": "Incoming loads", "body": "Batteries, gas cylinders and other items that should not be in the load, flagged before they reach the shredder or the line" },
+        "tipping": { "title": "Tipping floor", "body": "Pile levels, blocked bays, vehicles and people sharing the same zone, detected as objects and never identified" },
+        "sorting": { "title": "Sorting line", "body": "Material classes, look-alike plastics and textiles, the purity of each output stream" },
+        "baling": { "title": "Baling", "body": "Contamination in a finished bale and bales that do not match their grade" },
+        "outbound": { "title": "Outbound", "body": "A picture of every load leaving the site, matched to its grade" }
+      }
+    },
+    "hard": {
+      "title": "Why sorting is hard for vision models",
+      "imageAlt": "Plastic bottles packed together on a line",
+      "items": {
+        "alike": { "title": "Materials that look alike", "body": "Black plastics, blended textiles, coated cardboard. Similarity search finds the confusing cases in your data lake so you label those first" },
+        "tail": { "title": "A long tail of rare objects", "body": "The battery that shows up once a week matters more than the thousandth bottle. Find its look-alikes, label them with AI assistance, retrain" },
+        "season": { "title": "Input that changes every season", "body": "New packaging, a new supplier, a market shift. Each change becomes a dataset version, and the deployed model is watched for drift" },
+        "dirt": { "title": "Dirt, dust and occlusion", "body": "Objects pile up and hide each other. Your labels follow your own rules for what counts, written once in the ontology" },
+        "volume": { "title": "Volumes that never stop", "body": "Lines produce images around the clock. Picsellia stores them in your data lake and lets you query by metadata, embeddings and labels" }
+      },
+      "link": "How the Data Engine works"
+    },
+    "customers": {
+      "caption": "Recycling and sorting teams on Picsellia",
+      "kicker": "Customer story",
+      "story": "Pellenc ST cut time to a new model from 6 to 9 months to about one",
+      "read": "Read the story"
+    },
+    "faq": {
+      "title": "Recycling questions",
+      "items": [
+        { "question": "How do sorting machine makers use Picsellia?", "answer": "They keep the images from their machines in a Picsellia data lake, label them, train and version their models, then deploy them to the machines at each customer site. A new material or a new customer becomes a new dataset version and a new model version" },
+        { "question": "Can computer vision detect batteries in incoming waste?", "answer": "Yes, if you train it on your own examples. Batteries are rare in the data, so the work is finding enough of them: similarity search in the data lake surfaces the look-alikes to label" },
+        { "question": "Does it work with the cameras already on our lines?", "answer": "Yes. Picsellia works with the images your cameras already produce. Picsellia Use runs on the cameras already installed on site" },
+        { "question": "Can it run on site, without sending images to the cloud?", "answer": "Yes. Picsellia Use runs offline on one machine. Picsellia Platform runs on your infrastructure or in an EU region" },
+        { "question": "Do you identify the people working on site?", "answer": "No. People and vehicles can be detected as objects to keep zones safe. Picsellia never identifies anyone and never builds face recognition" },
+        { "question": "How fast can we start?", "answer": "Picsellia Use is up and running within 3 days. For sorting models, a pilot on your own images runs for a few weeks with success criteria written before it starts" }
+      ]
+    },
+    "cta": {
+      "title": "Start with one material or one checkpoint",
+      "platform": "A material your sorter keeps confusing",
+      "use": "A site you want to watch"
+    }
+  }
+}

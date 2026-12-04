@@ -1,257 +1,174 @@
-import CaseStudyTemplate, { CaseStudyData } from '@/components/use-cases/CaseStudyTemplate';
+import Image from "next/image";
+import { Breadcrumb, ButtonLink, CtaBand, Logo, Section, SmartLink, ArrowIcon } from "@/components/v2";
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import { JsonLd, breadcrumbJsonLd, caseStudyJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'useCases.pellencst.metadata' });
+  const tv = await getTranslations({ locale, namespace: "v2_case_pellenc_st.meta" });
   const canonical = localizedUrl("/use-cases/pellencst", locale);
   return {
     title: t('title'),
-    description: t('description'),
+    description: tv("description"),
     alternates: {
       canonical,
       languages: localizedAlternates("/use-cases/pellencst"),
     },
     openGraph: {
       title: t('ogTitle'),
-      description: t('ogDescription'),
+      description: tv("description"),
       url: canonical,
     },
   };
 }
 
-const pellencstData: CaseStudyData = {
-  company: {
-    name: 'PellencST',
-    logo: '/images/customers/pellenc.svg',
-    industry: 'Waste Sorting Technology',
-    description: 'PellencST is a pioneering waste sorting machine manufacturer operating over 2,500 machines across 40+ countries. They collaborate with major environmental organizations like Paprec, Veolia, and Suez, serving as the market leader in France and a key international player in recycling technology.',
-    website: 'https://www.pellencst.com',
-  },
-
-  headline: 'How PellencST Cut Time-to-Model by 90%',
-  subheadline: 'From 6-9 months to 1 month: PellencST gained a competitive edge in the sorting machine market with Picsellia.',
-
-  metrics: [
-    {
-      value: '90%',
-      label: 'Time Reduction',
-      description: 'Model development',
-    },
-    {
-      value: '4x',
-      label: 'Faster Deployment',
-      description: 'Building & deploying CV',
-    },
-    {
-      value: '2,500+',
-      label: 'Machines',
-      description: 'Operating worldwide',
-    },
-  ],
-
-  transformation: {
-    before: {
-      title: 'Before Picsellia',
-      items: [
-        '6-9 months for model development',
-        '1 month for annotation alone',
-        '1-2 months for data acquisition',
-        'Relied on external CV development',
-        'Bottlenecks in customization requests',
-      ],
-    },
-    after: {
-      title: 'After Picsellia',
-      items: [
-        '1 month total time-to-model',
-        '2 weeks for annotation',
-        '3-4 days for data acquisition',
-        'Full internal AI capabilities',
-        'Rapid response to client needs',
-      ],
-    },
-  },
-
-  challengeIntro: "PellencST faced growing demand for complex sorting capabilities that traditional sensors couldn't handle. They needed to internalize AI development to stay competitive.",
-
-  challenges: [
-    {
-      title: 'Complex Sorting Demands',
-      description: 'Growing demand for complex capabilities like silicone cartridge sorting and improved paper/cardboard separation that regular sensors cannot handle.',
-    },
-    {
-      title: 'External Development Bottleneck',
-      description: 'Initially relied on external CV model development, creating bottlenecks when clients requested customizations or new capabilities.',
-    },
-    {
-      title: 'Long Development Cycles',
-      description: 'Model development took 6-9 months from start to finish, with annotation alone requiring a full month.',
-    },
-    {
-      title: 'Real-Time Processing Needs',
-      description: 'Sorting machines require real-time AI processing. Needed to internalize capabilities while maintaining performance.',
-    },
-  ],
-
-  workflow: [
-    {
-      id: 'acquire',
-      title: 'Rapid Data Acquisition',
-      description: 'Capture and organize waste sorting images in days instead of months',
-      feature: 'Datalake',
-      featureHref: '/datalake',
-      icon: 'data',
-    },
-    {
-      id: 'annotate',
-      title: 'Accelerated Annotation',
-      description: 'Pre-annotation and structured campaigns cut labeling time in half',
-      feature: 'Labeling Tool',
-      featureHref: '/labeling-tool',
-      icon: 'label',
-    },
-    {
-      id: 'train',
-      title: 'Unified Model Development',
-      description: 'All AI tools consolidated in one platform for rapid iteration',
-      feature: 'Experiment Tracking',
-      featureHref: '/experiment-tracking',
-      icon: 'train',
-    },
-    {
-      id: 'deploy',
-      title: 'Continuous Deployment',
-      description: 'Ship models to sorting machines with lifecycle management',
-      feature: 'Model Deployment',
-      featureHref: '/model-deployment',
-      icon: 'deploy',
-    },
-  ],
-
-  solutionIntro: "Picsellia unified PellencST's MLOps workflow, enabling them to internalize AI capabilities and respond rapidly to market demands.",
-
-  solutions: [
-    {
-      title: 'Unified MLOps Platform',
-      description: 'All AI tools consolidated in one location. Centralized repository for models, datasets, and experiments.',
-      feature: 'AI Laboratory',
-      featureHref: '/ai-laboratory',
-      metrics: { value: '1', label: 'Unified platform' },
-    },
-    {
-      title: 'Pre-Annotation Capabilities',
-      description: 'Accelerated data preparation with AI-assisted labeling. Annotation time cut from 1 month to 2 weeks.',
-      feature: 'Labeling Tool',
-      featureHref: '/labeling-tool',
-      metrics: { value: '50%', label: 'Faster annotation' },
-    },
-    {
-      title: 'Model Lifecycle Management',
-      description: 'Complete monitoring and management of models across 2,500+ machines worldwide.',
-      feature: 'Model Monitoring',
-      featureHref: '/model-monitoring',
-      metrics: { value: '2,500+', label: 'Machines managed' },
-    },
-    {
-      title: 'Open-Source Integration',
-      description: 'Seamless integration with existing tools like Airflow and MLFlow for custom workflows.',
-      feature: 'Automated Pipelines',
-      featureHref: '/automated-pipelines',
-    },
-  ],
-
-  quote: {
-    text: "Using Picsellia has changed how we develop, monitor, and deploy our models. Complex CV applications are more reliable and reach production faster.",
-    author: 'Kévin Alazet',
-    role: 'Product Owner AI',
-    company: 'PellencST',
-  },
-
-  resultsIntro: "PellencST transformed their competitive position through dramatically faster AI development and deployment.",
-
-  results: [
-    {
-      title: '90% Faster Development',
-      description: 'Time-to-model reduced from 6-9 months to just 1 month for training, testing, and validation.',
-    },
-    {
-      title: 'Major Contracts Secured',
-      description: 'Faster customized solution development enabled PellencST to win major contracts.',
-    },
-    {
-      title: 'Market Leadership Reinforced',
-      description: 'Technological innovation through AI positioned them ahead of competitors.',
-    },
-    {
-      title: 'Full Operational Autonomy',
-      description: 'Complete internal capability for model retraining and deployment without external dependencies.',
-    },
-  ],
-
-  featuresUsed: [
-    {
-      name: 'Datalake',
-      href: '/datalake',
-      icon: '/images/community/icons/datalake.svg',
-      description: 'Centralized data storage',
-    },
-    {
-      name: 'Labeling Tool',
-      href: '/labeling-tool',
-      icon: '/images/community/icons/labeling-tool.svg',
-      description: 'Pre-annotation capabilities',
-    },
-    {
-      name: 'Model Monitoring',
-      href: '/model-monitoring',
-      icon: '/images/community/icons/model-monitoring.svg',
-      description: 'Lifecycle management',
-    },
-    {
-      name: 'Experiment Tracking',
-      href: '/experiment-tracking',
-      icon: '/images/community/icons/experiment-tracking.svg',
-      description: 'Unified development',
-    },
-  ],
-
-  relatedCaseStudies: [
-    {
-      title: 'How Ficha Accelerated Innovation in WasteTech',
-      company: 'Ficha',
-      industry: 'Waste Management',
-      href: '/use-cases/ficha',
-      logo: '/images/customers/ficha.png',
-    },
-    {
-      title: 'How Altaroad Saved 50% Time in Production',
-      company: 'Altaroad',
-      industry: 'Construction',
-      href: '/use-cases/altaroad',
-      logo: '/images/customers/altaroad.png',
-    },
-    {
-      title: 'How SGS Slashed Development Time by 66%',
-      company: 'SGS',
-      industry: 'Testing & Certification',
-      href: '/use-cases/sgs',
-      logo: '/images/customers/sgs.svg',
-    },
-  ],
-
-  accentColor: 'var(--picsellia-green)',
-};
+const PATH = "/use-cases/pellencst";
+const PAGE_LAST_UPDATED = "2026-12-01";
+const PAGE = "case-pellenc-st";
+const ROWS = ["time", "annotation", "acquisition", "deployment"] as const;
+const MODULES = [
+  { key: "dataEngine", href: "/data-engine", img: "/v2/img/p_umap.webp" },
+  { key: "aiFactory", href: "/ai-factory", img: "/v2/img/p_metrics.webp" },
+  { key: "reliability", href: "/reliability-engine", img: "/v2/img/p_deploy.webp" },
+] as const;
 
 export default async function PellencSTCaseStudyPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "v2_case_pellenc_st" });
+  const tc = await getTranslations({ locale, namespace: "v2_common" });
+
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: 'Customer Stories', url: '/use-cases' }, { name: 'PellencST', url: '/use-cases/pellencst' }], locale)} />
-      <CaseStudyTemplate data={pellencstData} />
+      <JsonLd
+        data={caseStudyJsonLd(
+          {
+            url: PATH,
+            headline: t("h1"),
+            description: t("meta.description"),
+            customer: "Pellenc ST",
+            image: "/v2/img/cs_band.webp",
+            dateModified: PAGE_LAST_UPDATED,
+          },
+          locale,
+        )}
+      />
+      <JsonLd data={webPageJsonLd(PATH, PAGE_LAST_UPDATED, locale)} />
+
+      <section className="bg-paper pt-nav text-ink-800">
+        <div className="mx-auto flex max-w-site flex-col gap-10 px-5 pb-20 pt-16 md:px-10 md:pb-28 md:pt-[88px]">
+          <Breadcrumb items={[{ label: t("bc.customers"), href: "/use-cases" }, { label: t("bc.current") }]} />
+          <h1 className="m-0 max-w-[1100px] text-[clamp(40px,6vw,92px)] font-semibold leading-[0.96] tracking-[-0.045em]">{t("h1")}</h1>
+          <div className="flex flex-wrap gap-x-12 gap-y-3 border-t border-ink-800 pt-7">
+            {(["industry", "fleet", "uses"] as const).map((k) => (
+              <div key={k} className="flex flex-[1_1_200px] flex-col gap-1">
+                <span className="text-sm text-grey-500">{t(`facts.${k}Label`)}</span>
+                <span className="text-lg font-semibold">{t(`facts.${k}`)}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-ink-900">
+        <div className="relative mx-auto aspect-[4/3] max-w-[1440px] sm:aspect-[21/8]">
+          <Image src="/v2/img/cs_band.webp" alt={t("band.alt")} fill priority sizes="100vw" className="object-cover contrast-[1.05] grayscale" />
+          <span className="absolute bottom-5 left-5 right-5 w-fit rounded bg-ink-900/80 px-3.5 py-2 text-sm text-paper md:bottom-8 md:left-10">{t("band.caption")}</span>
+        </div>
+      </section>
+
+      <section className="bg-ink-900 text-paper">
+        <div className="mx-auto flex max-w-site flex-col gap-10 px-5 py-20 md:px-10 md:py-32">
+          <h2 className="m-0 text-[36px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[52px]">{t("results.title")}</h2>
+          <div className="flex flex-col gap-[18px] rounded-[10px] border border-ink-line-2 p-5 md:p-8">
+            <span className="text-[15px] text-grey-400">{t("results.chartLabel")}</span>
+            <div className="grid grid-cols-[90px_1fr] items-center gap-x-5 gap-y-3.5 md:grid-cols-[140px_1fr]">
+              <span className="text-base text-grey-300">{t("results.before")}</span>
+              <div className="relative h-10">
+                <span className="absolute inset-y-0 left-0 w-[66%] rounded bg-ink-line-2" />
+                <span className="absolute inset-y-0 left-[66%] w-[34%] rounded-r bg-[repeating-linear-gradient(90deg,#3F3F46_0_6px,transparent_6px_12px)]" />
+                <span className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[15px] text-paper">{t("results.beforeValue")}</span>
+              </div>
+              <span className="text-base font-semibold text-paper">{t("results.with")}</span>
+              <div className="relative h-10">
+                <span className="absolute inset-y-0 left-0 w-[11%] rounded bg-accent" />
+                <span className="absolute left-[calc(11%+14px)] top-1/2 -translate-y-1/2 whitespace-nowrap text-[15px] font-semibold text-paper">{t("results.withValue")}</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div className="hidden gap-x-6 pb-3.5 sm:flex">
+              <span className="flex-[1.2_1_240px]" />
+              <span className="flex-[1_1_180px] text-sm font-medium text-grey-400">{t("results.before")}</span>
+              <span className="flex-[1_1_180px] text-sm font-medium text-grey-400">{t("results.with")}</span>
+            </div>
+            <div className="border-b border-ink-line-2">
+              {ROWS.map((r) => (
+                <div key={r} className="flex flex-wrap items-baseline gap-x-6 gap-y-1.5 border-t border-ink-line-2 py-6">
+                  <span className="flex-[1.2_1_240px] text-lg text-grey-300">{t(`results.rows.${r}.label`)}</span>
+                  <span className="flex-[1_1_120px] text-[22px] text-grey-400 line-through decoration-1">{t(`results.rows.${r}.before`)}</span>
+                  <span className="flex-[1_1_120px] text-[28px] font-semibold text-accent">{t(`results.rows.${r}.after`)}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-paper text-ink-800">
+        <div className="mx-auto flex max-w-site flex-col gap-24 px-5 py-20 md:px-10 md:py-[136px]">
+          <div className="flex flex-wrap gap-x-20 gap-y-6">
+            <div className="flex-[1_1_300px]">
+              <h2 className="m-0 text-[32px] font-semibold leading-[1.08] tracking-[-0.02em]">{t("challenge.title")}</h2>
+              <Image src="/v2/img/cs_bottles.webp" alt={t("challenge.imgAlt")} width={1200} height={900} sizes="(min-width:1024px) 380px, 100vw" className="mt-6 h-auto w-full rounded-md grayscale" />
+            </div>
+            <div className="flex flex-[2_1_600px] flex-col gap-[18px]">
+              <p className="m-0 text-[17px] leading-[1.6] text-grey-600 md:text-[19px]">{t("challenge.p1")}</p>
+              <p className="m-0 text-[17px] leading-[1.6] text-grey-600 md:text-[19px]">{t("challenge.p2")}</p>
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-x-20 gap-y-6">
+            <div className="flex-[1_1_300px]">
+              <h2 className="m-0 text-[32px] font-semibold leading-[1.08] tracking-[-0.02em]">{t("changed.title")}</h2>
+            </div>
+            <div className="flex flex-[2_1_600px] flex-col gap-[18px]">
+              <p className="m-0 text-[17px] leading-[1.6] text-grey-600 md:text-[19px]">{t("changed.p1")}</p>
+              <p className="m-0 text-[17px] leading-[1.6] text-grey-600 md:text-[19px]">{t("changed.p2")}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Section tone="lightAlt" spacing="lg" containerClassName="flex flex-col gap-8 text-ink-800">
+        <Logo name="pellenc-st" width={170} className="opacity-[0.86]" />
+        <blockquote className="m-0 max-w-[1080px] text-[clamp(30px,4.2vw,60px)] font-semibold leading-[1.1] tracking-[-0.03em]">{t("quote.text")}</blockquote>
+        <p className="m-0 text-lg text-grey-600">{t("quote.author")}</p>
+      </Section>
+
+      <Section tone="light" spacing="md" containerClassName="flex flex-col gap-10 text-ink-800">
+        <h2 className="m-0 text-[34px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[44px]">{t("uses.title")}</h2>
+        <div className="grid gap-x-8 md:grid-cols-3">
+          {MODULES.map((m) => (
+            <SmartLink key={m.key} href={m.href} className="group flex min-w-0 flex-col gap-2.5 border-t-2 border-ink-800 py-7 text-ink-800 no-underline">
+              <span className="relative mb-2 block aspect-[16/10] overflow-hidden rounded-md border border-paper-line">
+                <Image src={m.img} alt={t(`uses.${m.key}.alt`)} fill sizes="(min-width:768px) 400px, 100vw" className="object-cover object-left-top" />
+              </span>
+              <span className="text-2xl font-semibold">{t(`uses.${m.key}.name`)}</span>
+              <span className="text-base leading-[1.55] text-grey-600">{t(`uses.${m.key}.desc`)}</span>
+              <span className="inline-flex items-center gap-2 text-[15px] font-semibold">{t("uses.cta")} <ArrowIcon /></span>
+            </SmartLink>
+          ))}
+        </div>
+      </Section>
+
+      <CtaBand
+        layout="split"
+        title={t("cta.title")}
+        actions={<ButtonLink size="lg" href="/contact" track={{ event: "cta_talk_to_engineer", page: PAGE, section: "cta" }}>{tc("cta.talk")}</ButtonLink>}
+      />
     </>
   );
 }

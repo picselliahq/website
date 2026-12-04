@@ -1,0 +1,78 @@
+{
+  "v2_agriculture": {
+    "meta": {
+      "title": "Agriculture - Precision Farming & Crop Analysis",
+      "description": "Computer vision for fields, orchards and vineyards: drone and satellite imagery with GPS metadata intact, labeled by your agronomists, turned into crop models."
+    },
+    "hero": {
+      "breadcrumb": "Industries / Agriculture",
+      "title": "Computer vision for fields, orchards and vineyards",
+      "lede": "Drone and satellite imagery with its GPS metadata intact, labeled by your agronomists, turned into models that follow the crop through the season",
+      "freeTier": "Try the Free Tier",
+      "imageAlt": "Farmland seen from above",
+      "stressed": "stressed parcel",
+      "weed": "weed patch",
+      "irrigation": "irrigation gap",
+      "coords": "43.6124 N · 3.8829 E",
+      "altitude": "altitude 60 m · NIR + RGB"
+    },
+    "flow": {
+      "title": "From the drone flight to the field map",
+      "steps": {
+        "fly": { "title": "Fly", "body": "Drone flights and satellite passes, with GPS, altitude and sensor metadata" },
+        "index": { "title": "Index", "body": "Very large images viewed tile by tile, every image searchable by place and date" },
+        "label": { "title": "Label", "body": "Your agronomists draw and correct, with AI pre-annotation" },
+        "season": { "title": "Follow the season", "body": "A dataset version per stage of growth, a model that keeps up" }
+      }
+    },
+    "cases": {
+      "title": "Agriculture use cases",
+      "lede": "Picsellia has no generic crop model. Your agronomists decide what counts, and the models learn from their labels",
+      "items": {
+        "crop": { "title": "Crop health", "body": "Stress, gaps and uneven growth across the rows, field by field" },
+        "disease": { "title": "Disease detection", "body": "Symptoms on leaves and fruit, confirmed by your agronomists" },
+        "yield": { "title": "Yield estimation", "body": "Counting flowers, fruit and heads before the harvest" },
+        "harvest": { "title": "Harvest and machines", "body": "Cameras on machines that see the crop and the obstacles in front of them" }
+      }
+    },
+    "season": {
+      "title": "The field changes every few weeks",
+      "lede": "A model trained in April does not see what it needs to see in August. Each stage of growth becomes a dataset version, and the deployed model is watched for drift",
+      "april": "April",
+      "june": "June",
+      "august": "August",
+      "october": "October",
+      "v1": "dataset v1",
+      "v2": "dataset v2",
+      "v3": "dataset v3",
+      "v4": "dataset v4"
+    },
+    "multi": {
+      "imageAlt": "The same field in infrared and in RGB",
+      "nir": "Near infrared",
+      "rgb": "RGB projection",
+      "title": "Multispectral, kept whole",
+      "body": "Label on an RGB projection your agronomists can read, while training uses the original bands. Files stay in your bucket",
+      "link": "How the data lake works"
+    },
+    "proof": {
+      "kicker": "In the field · Drone crop monitoring",
+      "title": "Retraining cycles down to 48 hours",
+      "body": "New flights come in, and the next model version is ready two days later"
+    },
+    "faq": {
+      "title": "Agriculture questions",
+      "items": [
+        { "question": "How does Picsellia support computer vision in agriculture?", "answer": "Agriculture teams use Picsellia to store drone and satellite imagery with its GPS metadata, label it with their agronomists, train models on it and follow them through the season" },
+        { "question": "Which agricultural use cases can Picsellia handle?", "answer": "Crop health monitoring, disease detection, yield estimation and machine vision on harvesters, among others. You train the models on your own crops and labels" },
+        { "question": "Can Picsellia handle orthomosaics and multispectral imagery?", "answer": "Yes. Very large images are viewed with tiling, enabled on request, and multispectral files can be shown through an RGB projection while training uses the original data" },
+        { "question": "How do agronomists work in Picsellia?", "answer": "They label and review in the same tool, through campaigns with review steps. Predictions they correct flow back into the next dataset version" },
+        { "question": "Where is our data stored?", "answer": "In your own Amazon S3, Google Cloud Storage or Azure bucket, or in Picsellia storage in an EU region" }
+      ]
+    },
+    "cta": {
+      "title": "Bring one crop and one season of imagery",
+      "lede": "We index a sample with your agronomists and show you what a first model can see"
+    }
+  }
+}

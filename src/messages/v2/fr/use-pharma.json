@@ -1,0 +1,23 @@
+{"v2_use_pharma": {
+  "meta": {"title": "Analyse vidéo pour les lignes de conditionnement pharma", "description": "Picsellia Use surveille les postes de remplissage, de bouchage et de conditionnement à travers vos caméras existantes, puis horodate et filme chaque déviation pour votre équipe qualité."},
+  "bc": {"use": "Picsellia Use", "pharma": "Pharma"},
+  "badge": "Picsellia Use",
+  "hero": {"title": "Analyse vidéo pour les lignes de conditionnement pharma", "lede": "Picsellia Use surveille les postes de remplissage, de bouchage et de conditionnement à travers les caméras que vous avez déjà. Chaque déviation est horodatée, filmée et dotée d'une référence que votre équipe qualité peut consigner", "secondary": "Voir comment fonctionne Picsellia Use", "cam": "Cam 02 · En direct", "station": "Poste de bouchage", "zone": "Zone de bouchage", "warn": "Avertissement", "alert": "Poste de bouchage : 6 flacons à l'arrêt depuis 20 s", "clip": "Clip de 10 s avant à 10 s après"},
+  "checks": {"title": "Quatre contrôles sur une ligne de remplissage et de conditionnement", "lede": "Quatre exemples issus du conditionnement et du remplissage. Picsellia Use apprend d'abord vos propres objets, puis vous écrivez les règles avec vos mots", "kicker": "Règle, écrite en une phrase",
+    "r1": {"title": "Accumulation au bouchage", "zone": "Zone de bouchage", "rule": "« Au <u>poste de bouchage</u>, au moins <u>6 flacons</u> à l'arrêt pendant <u>20 secondes</u> déclenchent <u>un avertissement, avec son clip</u> »"},
+    "r2": {"title": "Alimentateur vide", "zone": "Bol d'alimentation", "rule": "« À <u>l'alimentateur de comprimés</u>, <u>aucun comprimé</u> dans le bol pendant <u>30 secondes</u> déclenche <u>une alerte</u> »"},
+    "r3": {"title": "Vide de ligne", "batch": "Lot 2611 terminé à 14 h 02", "conveyor": "Convoyeur de sortie", "left": "1 flacon resté sur la ligne", "rule": "« Après <u>la fin du lot</u>, <u>tout flacon</u> vu sur <u>le convoyeur de sortie</u> déclenche <u>une alerte de vide de ligne</u> »"},
+    "r4": {"title": "Portes des sas", "gradeC": "Classe C", "gradeB": "Classe B", "open": "Porte ouverte 74 s", "rule": "« Au <u>sas B</u>, <u>la porte ouverte</u> pendant plus de <u>60 secondes</u> déclenche <u>un avertissement</u> »"}},
+  "evidence": {"title": "Une preuve pour chaque déviation", "lede": "Chaque alerte porte son clip, son horodatage ainsi que les versions de la règle et du modèle qui l'ont déclenchée. Votre équipe qualité cite la référence dans le rapport de déviation et chacun peut rejouer ce qui s'est passé",
+    "frames": ["−10 s", "−5 s", "0 s", "+5 s", "+10 s"],
+    "rows": {"ref": {"label": "Référence", "value": "OBS-3104"}, "station": {"label": "Poste", "value": "Bouchage, ligne 2"}, "time": {"label": "Heure", "value": "Mardi 02:14:07"}, "rule": {"label": "Règle", "value": "Accumulation au bouchage, version 3"}, "model": {"label": "Modèle", "value": "Flacons et bouchons, version 5"}}},
+  "privacy": {"title": "Pas de reconnaissance faciale. Pas d'identification des opérateurs", "body": "Picsellia Use détecte des objets et des événements, jamais l'identité de quelqu'un. Les vidéos restent sur la machine de votre usine"},
+  "diag": {"title": "Un diagnostic sur un poste de conditionnement", "d": {"title": "Diagnostic", "body": "Envoyez-nous 24 heures de vidéo d'un poste et nommez l'objet qui compte. Nous entraînons un modèle dessus, faisons tourner Picsellia Use sur vos vidéos et vous présentons ce qu'il a trouvé"}, "w": {"title": "Atelier", "body": "Nous travaillons avec vos équipes pour choisir le poste, définir les objets à apprendre et écrire ensemble les premières règles"}, "pilot": "Puis un pilote sur une ligne pendant six semaines maximum, avec des critères de succès écrits avant le début"},
+  "faq": {"title": "Questions sur la pharma", "items": [
+    {"q": "Picsellia Use remplace-t-il nos systèmes d'inspection ?", "a": "Non. Il surveille le flux autour de vos machines : arrêts, accumulations et objets oubliés. Les décisions de libération restent à vos systèmes et à vos équipes"},
+    {"q": "Faut-il de nouvelles caméras ?", "a": "Non. Picsellia Use fonctionne avec les caméras déjà installées sur vos lignes"},
+    {"q": "Où vont les vidéos ?", "a": "Nulle part. Elles restent sur la machine de votre usine, et rien n'est envoyé à l'extérieur sans que vous le décidiez"},
+    {"q": "Peut-on retracer quelle règle a déclenché une alerte ?", "a": "Oui. Les règles et les modèles sont versionnés, et chaque alerte indique les versions qui l'ont déclenchée"},
+    {"q": "En combien de temps peut-on démarrer ?", "a": "Picsellia Use est opérationnel en 3 jours"}]},
+  "cta": {"title": "Un clip et une référence pour chaque déviation"}
+}}

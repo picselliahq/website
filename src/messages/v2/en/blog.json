@@ -1,0 +1,37 @@
+{
+  "v2_blog": {
+    "hero": {
+      "title": "Blog",
+      "lede": "Practical guides on computer vision, MLOps workflows and building production AI, written by the Picsellia team"
+    },
+    "categories": {
+      "all": "All",
+      "computerVision": "Computer vision",
+      "mlops": "MLOps",
+      "dataManagement": "Data management",
+      "product": "Product",
+      "customerStories": "Customer stories",
+      "news": "News"
+    },
+    "featured": "Featured",
+    "mostRead": "Most read this month",
+    "guides": {
+      "title": "Guides and comparisons",
+      "compare": "Compare Picsellia with other platforms"
+    },
+    "latest": {
+      "title": "Latest posts",
+      "loadMore": "Load more posts"
+    },
+    "newsletter": {
+      "title": "The Picsellia newsletter",
+      "lede": "Get the latest posts on computer vision, MLOps, and AI delivered to your inbox.",
+      "label": "Work email",
+      "placeholder": "you@company.com",
+      "submit": "Subscribe",
+      "submitting": "Subscribing...",
+      "success": "Thanks for subscribing.",
+      "error": "Something went wrong. Please try again."
+    }
+  }
+}

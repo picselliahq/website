@@ -1,0 +1,29 @@
+{
+  "v2_blog_post": {
+    "breadcrumbBlog": "Blog",
+    
+    "updated": "Updated",
+    "toc": "On this page",
+    "aside": {
+      "badge": "Picsellia Platform",
+      "title": "Building anomaly detection for your line?",
+      "lede": "Bring a sample of your images. An engineer looks at them with you",
+      "cta": "Talk to an engineer",
+      "secondary": "Picsellia for manufacturing"
+    },
+    "keepReading": {
+      "title": "Keep reading",
+      "all": "All posts"
+    },
+    "newsletter": {
+      "title": "The Picsellia newsletter",
+      "lede": "Get the latest posts on computer vision, MLOps, and AI delivered to your inbox.",
+      "label": "Work email",
+      "placeholder": "you@company.com",
+      "submit": "Subscribe",
+      "submitting": "Subscribing...",
+      "success": "Thanks for subscribing.",
+      "error": "Something went wrong. Please try again."
+    }
+  }
+}

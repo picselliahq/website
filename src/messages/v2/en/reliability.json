@@ -1,0 +1,62 @@
+{
+  "v2_reliability": {
+    "meta": {
+      "title": "Reliability Engine",
+      "description": "Picsellia Reliability Engine logs and scores every prediction your computer vision models make. Drift, outliers and latency show on one dashboard per deployment."
+    },
+    "hero": {
+      "breadcrumbPlatform": "Platform",
+      "breadcrumbCurrent": "Reliability Engine",
+      "title": "Model deployment and monitoring for computer vision",
+      "lede": "Every prediction is logged and scored. Drift, outliers and latency show on one dashboard per deployment",
+      "docs": "Read the docs"
+    },
+    "serve": {
+      "title": "Serve any model version from the registry",
+      "lede": "On GPU or CPU, with ONNX Runtime, TensorRT or PyTorch. Secured by API keys, and one click to roll back",
+      "fileName": "serve.py",
+      "codeComment": "# Model served somewhere else? Log its predictions anyway",
+      "targets": {
+        "cloud": { "title": "Picsellia cloud", "text": "EU region, managed for you" },
+        "yourCloud": { "title": "Your cloud", "text": "Your account, our orchestration" },
+        "onPrem": { "title": "On-prem", "text": "On request, in your plant or data center" },
+        "elsewhere": { "title": "Somewhere else", "text": "Your edge box sends its predictions with the SDK" }
+      }
+    },
+    "steps": {
+      "title": "From detected drift to a retrained model in four steps",
+      "lede": "The same four steps, whatever the line, the camera or the model",
+      "s1": {
+        "title": "The images drift",
+        "text": "A new supplier, a dirty lens, winter light. Production images stop looking like the data the model trained on, and a KS test between the two shows how far they moved",
+        "alt": "KS drift chart comparing the training and production distributions"
+      },
+      "s2": {
+        "title": "A rule fires",
+        "text": "Rules watch the deployment's metrics, like average latency above 1,000 ms, and tell you when one is crossed",
+        "alt": "Chart of ap_50_95 over time for the champion and shadow models, with the value 0.90 at the selected point"
+      },
+      "s3": {
+        "title": "Your experts look at the frames",
+        "text": "Sort predictions by confidence, label or date. The people who know the parts correct what the model got wrong, alone or as a review campaign",
+        "alt": "A production prediction on a satellite image with two heavy vehicles detected, open in the review tool"
+      },
+      "s4": {
+        "title": "The corrections train the next version",
+        "text": "Reviewed images join the feedback loop. When enough of them pile up, a new training starts, and the new version runs in shadow next to the current one before it takes over",
+        "link": "How retraining works"
+      }
+    },
+    "faq": {
+      "q1": "Do we need labels to monitor a model?",
+      "a1": "No. Drift, outliers and latency work on raw production images. Accuracy metrics appear as your team reviews predictions",
+      "q2": "Can we test a new model without risk?",
+      "a2": "Yes. Run it as a shadow model on the same live images, compare, then promote it in one click"
+    },
+    "cta": {
+      "status": "New alert on your least trusted model",
+      "title": "Bring the model you trust the least",
+      "lede": "We plug it into monitoring on your own images and show you where it drifts"
+    }
+  }
+}

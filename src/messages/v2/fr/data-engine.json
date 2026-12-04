@@ -1,0 +1,82 @@
+{
+  "v2_data_engine": {
+    "metadata": {
+      "title": "Data Engine",
+      "description": "Le Data Engine de Picsellia indexe vos buckets, trouve des images par l'exemple ou par des mots, les annote et les fige en datasets versionnés. Un seul data lake, aucune copie."
+    },
+    "hero": {
+      "bcPlatform": "Plateforme",
+      "bcHere": "Data Engine",
+      "title": "Gestion de données de computer vision, des images brutes aux training sets",
+      "lede": "Le Data Engine de Picsellia indexe vos buckets, trouve les bonnes images par l'exemple ou par des mots, les annote et les fige en datasets versionnés. Un seul data lake, aucune copie",
+      "ctaTry": "Essayer l'offre gratuite",
+      "note": "Gratuit jusqu'à 6\u00a0000 images, pour un utilisateur",
+      "search": "Images similaires à la fissure sélectionnée",
+      "found": "51 trouvées",
+      "imgAlt": "Résultats d'une recherche par similarité\u00a0: fissures dans du béton classées par score"
+    },
+    "steps": {
+      "title": "Un seul dataset, du bucket à la campagne",
+      "navLabel": "Étapes",
+      "connect": {
+        "nav": "Connecter",
+        "title": "Connectez vos buckets, rien ne bouge",
+        "body": "Amazon S3, Google Cloud Storage, Azure Blob, ou le stockage Picsellia dans une région de l'UE. Images et vidéos sont indexées une seule fois avec leurs tags, leurs métadonnées personnalisées et leur EXIF, GPS compris",
+        "link": "Explorer le data lake",
+        "imgAlt": "Une image satellite dans le data lake avec ses métadonnées\u00a0: région, saison, capteur et date d'acquisition"
+      },
+      "find": {
+        "nav": "Trouver",
+        "title": "Trouvez ce qu'il faut annoter par l'exemple ou par des mots",
+        "body": "Les embeddings OpenCLIP alimentent la recherche par similarité, la recherche texte-image et une carte UMAP de vos données, avec des clusters et des outliers que vous pouvez sélectionner",
+        "imgAlt": "Data lake d'images satellite à côté de leur carte d'embeddings UMAP"
+      },
+      "version": {
+        "nav": "Versionner",
+        "title": "Figez-le en version de dataset",
+        "body": "Une requête devient un dataset, le dataset devient une version immuable que les experiments référencent. Forkez-la pour tester une idée, découpez-la avec une seed fixe, exportez-la en COCO, YOLO, Pascal VOC ou en masks sémantiques",
+        "link": "Explorer la gestion des datasets",
+        "imgAlt": "Une version de dataset de 700 images de trafic urbain avec leurs annotations"
+      },
+      "label": {
+        "nav": "Annoter",
+        "title": "Annotez avec l'aide de l'IA",
+        "body": "Classification, bounding boxes, polygons, masks, points, lignes, keypoints et pistes vidéo, pré-annotés par un modèle d'IA et corrigés par votre équipe",
+        "link": "Explorer l'outil d'annotation"
+      },
+      "review": {
+        "nav": "Review",
+        "title": "Menez-le en campagne avec des étapes de review",
+        "body": "Des étapes d'annotation et de review avec leurs propres sample rates, des issues épinglées sur l'image, des annotateurs externes qui ne voient que leurs tâches, et le débit par personne",
+        "imgAlt": "Workflow de campagne avec une étape d'annotation, une étape de review et l'état terminé"
+      }
+    },
+    "compare": {
+      "title": "Data engine et outil d'annotation comparés",
+      "colUs": "Picsellia Data Engine",
+      "colThem": "Outil d'annotation autonome",
+      "rows": [
+        { "label": "Où vivent les images", "us": "Indexées dans votre bucket ou dans un data lake de l'UE", "them": "Importées dans chaque projet d'annotation" },
+        { "label": "Trouver quoi annoter", "us": "Recherche par similarité, par texte et par métadonnées", "them": "Dossiers et noms de fichiers" },
+        { "label": "Versions", "us": "Versions de dataset immuables et forkables", "them": "Exports sauvegardés à la main" },
+        { "label": "Après l'annotation", "us": "Les mêmes versions alimentent l'entraînement et l'évaluation", "them": "Exporter, convertir, réimporter" },
+        { "label": "Retour de la production", "us": "Les prédictions vérifiées reviennent dans le lake", "them": "Outillage séparé" }
+      ]
+    },
+    "faq": {
+      "title": "Questions sur le Data Engine",
+      "items": [
+        { "question": "Qu'est-ce qu'un data engine de computer vision\u00a0?", "answer": "La partie de la stack qui stocke les données visuelles, les rend interrogeables, les transforme en datasets annotés et versionnés, et les fournit à l'entraînement. Dans Picsellia, il couvre le data lake, la recherche par embeddings, le versionnement des datasets, l'outil d'annotation et les campagnes d'annotation" },
+        { "question": "Quels types d'annotation l'outil d'annotation prend-il en charge\u00a0?", "answer": "Classification, bounding boxes, polygons, masks, points, lignes, keypoints avec squelettes, et pistes sur vidéo" },
+        { "question": "Puis-je importer des annotations existantes\u00a0?", "answer": "Oui. Import de COCO, Pascal VOC, YOLO et ViaLabel. Export en COCO, YOLO, Pascal VOC et masks sémantiques" },
+        { "question": "Mes images doivent-elles quitter mon cloud\u00a0?", "answer": "Non. Le data lake peut reposer sur votre propre bucket S3, Google Cloud Storage ou Azure, et Picsellia indexe les images là où elles se trouvent" },
+        { "question": "Des annotateurs externes peuvent-ils travailler sur nos données\u00a0?", "answer": "Oui. Ajoutez-les avec le rôle d'annotateur\u00a0: ils ne voient que les tâches de campagne qui leur sont assignées" },
+        { "question": "Existe-t-il une version gratuite\u00a0?", "answer": "Oui. L'offre gratuite du Data Engine couvre jusqu'à 6\u00a0000 images pour un utilisateur" }
+      ]
+    },
+    "cta": {
+      "title": "Pointez-nous un bucket et voyez ce qu'il contient",
+      "bucket": "s3://your-bucket/line-3/"
+    }
+  }
+}

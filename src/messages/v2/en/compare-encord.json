@@ -1,0 +1,117 @@
+{
+  "v2_compare_encord": {
+    "meta": {
+      "title": "Picsellia vs Encord (2026) - End-to-End CVOps vs Data-Centric Annotation",
+      "description": "Picsellia vs Encord: both cover annotation, curation and model evaluation. Picsellia adds training, deployment and monitoring in one platform built in Europe."
+    },
+    "hero": {
+      "crumb": "Compare / Picsellia vs Encord",
+      "title": "An Encord alternative that also trains, deploys and monitors",
+      "lede": "Encord is a strong data platform for annotation, curation and model evaluation. Picsellia covers the same data work and the stages after it, from training to the model in production, in one platform built in Europe",
+      "free": "Try the Free Tier",
+      "updated": "Last updated November 2026, from public documentation"
+    },
+    "shots": {
+      "caption": "Picsellia, from the data lake to production",
+      "items": [
+        { "src": "/v2/img/p_umap.webp", "alt": "Data lake and embeddings screen in Picsellia", "label": "Data lake and embeddings" },
+        { "src": "/v2/img/p_studio.webp", "alt": "Labeling screen in Picsellia", "label": "Labeling" },
+        { "src": "/v2/img/p_metrics.webp", "alt": "Experiments screen in Picsellia", "label": "Experiments" },
+        { "src": "/v2/img/p_deploy.webp", "alt": "Deployments screen in Picsellia", "label": "Deployments" }
+      ]
+    },
+    "life": {
+      "title": "Where each one fits in the lifecycle",
+      "stages": ["Data lake and curation", "Annotation", "Training", "Model registry", "Deployment", "Monitoring"],
+      "picsellia": "Picsellia",
+      "encord": "Encord",
+      "covered": "Covered",
+      "partly": "Partly",
+      "none": "Another tool",
+      "coveredAria": "Covered",
+      "partlyAria": "Partly covered",
+      "noneAria": "Not covered",
+      "note": "Encord evaluates predictions you import from your own stack"
+    },
+    "diff": {
+      "title": "Where the two platforms differ",
+      "items": [
+        { "title": "Training is part of the platform", "body": "Encord evaluates the predictions of models trained elsewhere. In Picsellia you train, compare and register models next to the data they learned from" },
+        { "title": "Deployment and serving included", "body": "Serve any registered model version on GPU or CPU, roll back in one click, and send predictions from your own edge boxes with the SDK" },
+        { "title": "One lineage, end to end", "body": "Image, label, dataset version, experiment, model version and production prediction stay linked in the same system" },
+        { "title": "Production feeds the next model", "body": "Predictions are reviewed by your experts and flow into a new dataset version that starts the next training" },
+        { "title": "Built for computer vision", "body": "Picsellia focuses on images and video, from manufacturing lines to drone and satellite imagery" },
+        { "title": "European vendor", "body": "ISO 27001:2022 certified, hosting in an EU region, on-prem on request" }
+      ]
+    },
+    "table": {
+      "title": "Feature by feature",
+      "picsellia": "Picsellia",
+      "encord": "Encord",
+      "groups": [
+        { "name": "Data and curation", "rows": [
+          ["Data lake", "Connect Amazon S3, Google Cloud Storage or Azure Blob, query by metadata and embeddings", "Index connects cloud storage and curates by metadata and embeddings"],
+          ["Dataset versioning", "Every dataset versioned, every model tied to its version", "Collections exported as training datasets"],
+          ["Data types", "Images and video, including satellite, medical and multispectral imagery", "Multimodal: image, video, audio, text, documents, DICOM and more"]
+        ]},
+        { "name": "Annotation", "rows": [
+          ["AI-assisted labeling", "Pre-annotation with your own models and foundation models", "Automated labeling, including SAM-based segmentation and tracking"],
+          ["Review workflows", "Campaigns with annotation and review steps and sample rates", "Customizable annotation and review workflows, consensus"]
+        ]},
+        { "name": "Models", "rows": [
+          ["Training", "Our pipelines or your own code, on our GPUs or your cloud", "Done in your own stack"],
+          ["Model registry", "Versions with their dataset, parameters and metrics", "Done in your own stack"],
+          ["Model evaluation", "Metrics per experiment and per version, compared side by side", "Active imports your predictions and evaluates them against ground truth"]
+        ]},
+        { "name": "Production", "rows": [
+          ["Serving", "Any model version on GPU or CPU, with ONNX Runtime, TensorRT or PyTorch", "Done in your own stack"],
+          ["Monitoring and retraining", "Drift watched on production predictions, reviewed predictions feed the next training", "Predictions imported back for evaluation and active learning"]
+        ]},
+        { "name": "Enterprise", "rows": [
+          ["Deployment options", "SaaS in an EU region, hybrid, on-prem or air-gapped", "Cloud, VPC and on-prem for Enterprise"],
+          ["Security", "ISO 27001:2022, SSO with SAML, audit logs", "See Encord security documentation"]
+        ]}
+      ],
+      "note": "Encord details come from its public documentation in November 2026. Check current options with Encord"
+    },
+    "choose": {
+      "title": "Choose Encord if",
+      "items": [
+        "Your data goes well beyond images and video: audio, text, documents or LiDAR",
+        "Medical imaging in DICOM is at the center of your work",
+        "Curation and label quality are your only bottleneck, and your training and serving stack is settled"
+      ]
+    },
+    "move": {
+      "title": "Moving from Encord",
+      "steps": [
+        "Connect the same buckets to Picsellia: your images do not move",
+        "Export your labels and import them as COCO, with your ontology mapped class by class",
+        "Rebuild your key datasets as versions and train a first model against your current baseline",
+        "Plug your production predictions in with the SDK to close the loop"
+      ],
+      "diagramAria": "Export from Encord, convert through a standard format, import into the Picsellia data lake and datasets",
+      "from": "Encord",
+      "fromSub": "your projects and labels",
+      "format": "COCO",
+      "to": "Picsellia",
+      "toSub": "data lake, dataset versions, ontology"
+    },
+    "logos": "Teams running computer vision in production on Picsellia",
+    "faq": {
+      "title": "Picsellia and Encord, common questions",
+      "items": [
+        { "question": "What is the main difference between Picsellia and Encord?", "answer": "Encord focuses on data: annotation, curation and model evaluation. Picsellia covers that data work and also trains, registers, serves and monitors models, with lineage from the image to the production prediction" },
+        { "question": "Is Picsellia a good Encord alternative?", "answer": "Yes, for computer vision teams who want training, deployment and monitoring in the same platform as their data. If your work is mostly non-visual data or DICOM, Encord may fit better" },
+        { "question": "Can Encord train or deploy models?", "answer": "Encord's documentation describes training and deployment happening in your own stack, with predictions imported back into Encord Active for evaluation" },
+        { "question": "Can I move my labels from Encord to Picsellia?", "answer": "Yes. Export your labels, import them as COCO and map your ontology class by class. Our team can run the first project with you" },
+        { "question": "Can Picsellia run on-prem?", "answer": "Yes. Picsellia runs in an EU region, in hybrid mode with your storage and GPUs, on your own infrastructure, or fully air-gapped" },
+        { "question": "Is Picsellia suitable for regulated industries?", "answer": "Yes. Picsellia is ISO 27001:2022 certified, a European vendor with EU hosting, and keeps the lineage from every image to every model version" }
+      ]
+    },
+    "cta": {
+      "title": "See the whole cycle on your own data",
+      "lede": "Bring one project. We look at it with your team and tell you whether Picsellia is the right move"
+    }
+  }
+}

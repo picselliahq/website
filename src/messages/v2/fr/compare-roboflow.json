@@ -1,0 +1,115 @@
+{
+  "v2_compare_roboflow": {
+    "meta": {
+      "title": "Picsellia vs Roboflow (2026)\u00a0: plateformes d'entreprise comparées",
+      "description": "Picsellia vs Roboflow\u00a0: Roboflow mène vite des images à un modèle déployé. Picsellia est conçue pour les équipes industrielles qui font tourner la computer vision pendant des années sur leurs données."
+    },
+    "hero": {
+      "breadcrumb": "Comparatifs / Picsellia vs Roboflow",
+      "title": "Une alternative à Roboflow pour les modèles en production",
+      "lede": "Roboflow est un moyen rapide d'aller des images à un modèle déployé, avec un grand hub de datasets publics et une communauté active. Picsellia, développée et accompagnée en Europe, est conçue pour les équipes industrielles qui font tourner la computer vision pendant des années, sur leurs propres données et leur propre infrastructure",
+      "freeTier": "Essayer l'offre gratuite",
+      "updated": "Dernière mise à jour\u00a0: novembre 2026, d'après la documentation publique"
+    },
+    "screens": {
+      "title": "Picsellia, du data lake à la production",
+      "items": [
+        { "caption": "Data lake et embeddings", "alt": "Écran data lake et embeddings dans Picsellia" },
+        { "caption": "Annotation", "alt": "Écran d'annotation dans Picsellia" },
+        { "caption": "Experiments", "alt": "Écran des experiments dans Picsellia" },
+        { "caption": "Déploiements", "alt": "Écran des déploiements dans Picsellia" }
+      ]
+    },
+    "lifecycle": {
+      "title": "Où se place chaque outil dans le cycle de vie",
+      "stages": ["Data lake et curation", "Annotation", "Entraînement", "Registre de modèles", "Déploiement", "Monitoring"],
+      "picsellia": "Picsellia",
+      "roboflow": "Roboflow",
+      "covered": "Couvert",
+      "partly": "Partiel",
+      "partlyAria": "Partiellement couvert",
+      "other": "Autre outil",
+      "otherAria": "Non couvert",
+      "note": "Roboflow couvre la préparation des données, l'entraînement et le déploiement, avec du monitoring sur ses offres Enterprise"
+    },
+    "differ": {
+      "title": "Ce qui distingue les deux plateformes",
+      "items": [
+        { "title": "Votre stockage, votre data lake", "body": "Connectez Amazon S3, Google Cloud Storage ou Azure Blob sans rien déplacer. Recherchez dans le data lake par métadonnées, embeddings et mots avant d'annoter quoi que ce soit" },
+        { "title": "Chaque modèle lié à ses données", "body": "Les datasets sont versionnés et chaque version de modèle pointe vers le dataset dont elle est issue, de sorte que tout résultat peut être retracé et reproduit" },
+        { "title": "Votre code d'entraînement, nos GPUs ou les vôtres", "body": "Lancez votre propre code ou nos pipelines, suivez les experiments et enregistrez le meilleur run avec ses paramètres et ses métriques" },
+        { "title": "La production alimente le modèle suivant", "body": "Les prédictions en production sont surveillées pour détecter le drift, revues par vos experts et transformées en prochain training set" },
+        { "title": "Toute la plateforme chez vous", "body": "Data lake, annotation, entraînement et serving installés sur votre infrastructure ou en air-gapped, par notre équipe" },
+        { "title": "Un éditeur européen", "body": "Certifié ISO 27001:2022, hébergement dans une région de l'UE, on-prem sur demande" }
+      ]
+    },
+    "features": {
+      "title": "Fonctionnalité par fonctionnalité",
+      "picsellia": "Picsellia",
+      "roboflow": "Roboflow",
+      "groups": [
+        { "name": "Données", "rows": [
+          { "label": "Stockage", "picsellia": "Connectez Amazon S3, Google Cloud Storage ou Azure Blob, sans rien déplacer", "roboflow": "Import dans des projets Roboflow ou connexion de vos sources" },
+          { "label": "Datasets publics", "picsellia": "Apportez vos propres données", "roboflow": "Roboflow Universe, un vaste hub de datasets publics" },
+          { "label": "Versioning des datasets", "picsellia": "Chaque dataset est versionné, chaque modèle est lié à sa version", "roboflow": "Versions de dataset par projet" }
+        ] },
+        { "name": "Annotation", "rows": [
+          { "label": "Annotation assistée par IA", "picsellia": "Pré-annotation avec vos propres modèles et des modèles de fondation", "roboflow": "Annotation assistée, dont des outils basés sur SAM" },
+          { "label": "Workflows de review", "picsellia": "Campagnes avec étapes d'annotation et de review et sample rates", "roboflow": "Assignations et review" }
+        ] },
+        { "name": "Entraînement", "rows": [
+          { "label": "Entraînement", "picsellia": "Nos pipelines ou votre propre code, sur nos GPUs ou votre cloud", "roboflow": "Entraînement hébergé sur les architectures Roboflow" },
+          { "label": "Experiment tracking", "picsellia": "Métriques, artefacts et logs de chaque run", "roboflow": "Résultats d'entraînement par version de modèle" }
+        ] },
+        { "name": "Déploiement et monitoring", "rows": [
+          { "label": "Serving", "picsellia": "Toute version de modèle sur GPU ou CPU, avec ONNX Runtime, TensorRT ou PyTorch", "roboflow": "API hébergée, déploiements dédiés et Inference auto-hébergé, open source" },
+          { "label": "Boucle de production", "picsellia": "Drift surveillé sur les prédictions en production, les prédictions revues alimentent l'entraînement suivant", "roboflow": "Active learning à partir de la production sur les offres Enterprise" }
+        ] },
+        { "name": "Enterprise", "rows": [
+          { "label": "On-prem et hors ligne", "picsellia": "Toute la plateforme sur votre infrastructure, y compris en air-gapped", "roboflow": "Inference auto-hébergé, avec mode hors ligne et VPC sur les offres Enterprise" },
+          { "label": "Sécurité", "picsellia": "ISO 27001:2022, SSO avec SAML, journaux d'audit", "roboflow": "SOC 2 Type II, infrastructure conforme HIPAA" }
+        ] }
+      ],
+      "note": "Les informations sur Roboflow proviennent de sa documentation publique de novembre 2026. Vérifiez les options actuelles auprès de Roboflow"
+    },
+    "choose": {
+      "title": "Choisissez Roboflow si",
+      "items": [
+        "Vous voulez un premier modèle opérationnel cette semaine, à partir d'un dataset public ou de quelques centaines d'images",
+        "Votre équipe s'appuie sur le hub de datasets publics et les tutoriels de la communauté",
+        "Vous préférez l'entraînement hébergé sur des architectures prêtes à l'emploi plutôt que votre propre code d'entraînement",
+        "Votre besoin principal est de déployer des modèles sur des appareils edge avec Inference"
+      ]
+    },
+    "move": {
+      "title": "Migrer depuis Roboflow",
+      "steps": [
+        "Exportez vos datasets depuis Roboflow en COCO, YOLO ou Pascal VOC",
+        "Importez-les dans Picsellia avec votre label map, et connectez votre bucket pour les images brutes",
+        "Entraînez un premier modèle sur la nouvelle version de dataset et comparez-le à votre baseline actuelle",
+        "Branchez vos prédictions de production avec le SDK pour fermer la boucle"
+      ],
+      "diagramAria": "Export depuis Roboflow, conversion via un format standard, import dans le data lake et les datasets de Picsellia",
+      "from": "Roboflow",
+      "fromSub": "vos projets et labels",
+      "to": "Picsellia",
+      "toSub": "data lake, versions de dataset, ontology"
+    },
+    "logos": "Des équipes qui font tourner la computer vision en production sur Picsellia",
+    "faq": {
+      "title": "Picsellia et Roboflow\u00a0: questions fréquentes",
+      "items": [
+        { "question": "Quelle est la principale différence entre Picsellia et Roboflow\u00a0?", "answer": "Roboflow est conçu pour aller vite des images à un modèle déployé, avec un entraînement hébergé et un grand hub de datasets publics. Picsellia est conçue pour les équipes industrielles qui font tourner des modèles pendant des années\u00a0: un data lake sur leur propre stockage, des datasets versionnés, leur propre code d'entraînement, du monitoring et du réentraînement, on-prem si besoin" },
+        { "question": "Picsellia est-elle une bonne alternative à Roboflow pour les équipes d'entreprise\u00a0?", "answer": "Oui, pour les équipes dont les données doivent rester dans leur stockage et qui ont besoin de leur propre code d'entraînement, d'une traçabilité de l'image au modèle, et d'une plateforme installée sur leur infrastructure" },
+        { "question": "Puis-je migrer mes datasets de Roboflow vers Picsellia\u00a0?", "answer": "Oui. Exportez vos datasets depuis Roboflow en COCO, YOLO ou Pascal VOC et importez-les dans Picsellia. Notre équipe peut piloter le premier projet avec vous" },
+        { "question": "Picsellia peut-elle fonctionner on-prem\u00a0?", "answer": "Oui. Picsellia s'exécute dans une région de l'UE, en mode hybride avec votre stockage et vos GPUs, sur votre propre infrastructure, ou en air-gapped complet" },
+        { "question": "Pouvons-nous garder notre propre code d'entraînement\u00a0?", "answer": "Oui. Lancez votre propre code ou nos pipelines, sur nos GPUs ou votre cloud, et enregistrez le meilleur run avec sa version de dataset" },
+        { "question": "Picsellia convient-elle aux industries réglementées\u00a0?", "answer": "Oui. Picsellia est un éditeur européen certifié ISO 27001:2022, avec hébergement dans l'UE, et conserve la traçabilité de chaque image à chaque version de modèle" }
+      ]
+    },
+    "cta": {
+      "title": "Faites passer vos modèles du prototype à la production",
+      "lede": "Apportez un projet. Nous l'examinons avec votre équipe et nous vous disons si Picsellia est le bon choix"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "v2_customers": {
+    "meta": {
+      "title": "Customers",
+      "description": "Industrial teams who run computer vision in production on Picsellia, in plants, on sorting lines, across grids and fields"
+    },
+    "hero": {
+      "title": "Customers",
+      "lede": "Industrial teams who run computer vision in production on Picsellia, in plants, on sorting lines, across grids and fields"
+    },
+    "stories": {
+      "title": "Customer stories",
+      "read": "Read the story",
+      "pellenc": { "industry": "Waste sorting machines", "label": "Time to a new model", "metric": "6 to 9 months to about 1" },
+      "altaroad": { "industry": "Construction and waste", "label": "Data scientist time on maintenance", "metric": "50% to 10%" },
+      "sgs": { "industry": "Laboratory testing", "label": "Days per model iteration", "metric": "3 to 1" },
+      "ficha": { "industry": "Waste management", "label": "Annotation speed", "metric": "3x faster" }
+    },
+    "anon": {
+      "title": "Results from customers we cannot name",
+      "lede": "Anonymised results from energy, agriculture and aerospace projects",
+      "grid": { "alt": "Power grid inspection by helicopter", "tag": "Energy · Power grid inspection by helicopter", "result": "10 TB of new imagery every week, ingested and versioned" },
+      "wind": { "alt": "Wind turbine inspection by drone", "tag": "Energy · Wind turbine inspection by drone", "result": "Human-level accuracy in 4 months" },
+      "crop": { "alt": "Drone crop monitoring", "tag": "Agriculture · Drone crop monitoring", "result": "Retraining cycles down to 48 hours" },
+      "aero": { "alt": "Aircraft landing navigation", "tag": "Aerospace · Aircraft landing navigation", "result": "20+ engineers on the same data and models" }
+    },
+    "industries": {
+      "title": "By industry",
+      "manufacturing": "Manufacturing",
+      "recycling": "Waste and recycling",
+      "energy": "Energy and utilities",
+      "aerospace": "Aerospace",
+      "agriculture": "Agriculture"
+    },
+    "cta": { "title": "Start with one use case and your own data" }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "v2_company": {
+    "meta": {
+      "title": "À propos de Picsellia | Infrastructure computer vision, Toulouse",
+      "description": "Fondée en 2020 par Thibaut Lucas et Pierre-Nicolas Tiffreau, Picsellia conçoit une infrastructure de computer vision pour les équipes industrielles et l'exploite avec elles"
+    },
+    "breadcrumb": "À propos",
+    "hero": {
+      "eyebrow": "Entreprise",
+      "title": "Une infrastructure de computer vision, conçue à Toulouse depuis 2020",
+      "lede": "Picsellia a été fondée en 2020 par Thibaut Lucas et Pierre-Nicolas Tiffreau. L'entreprise conçoit une infrastructure de computer vision pour les équipes industrielles, et l'exploite avec elles en production",
+      "founders": {
+        "thibaut": { "name": "Thibaut Lucas", "role": "CEO et cofondateur", "alt": "Portrait de Thibaut Lucas" },
+        "pn": { "name": "Pierre-Nicolas Tiffreau", "role": "CTO et cofondateur", "alt": "Portrait de Pierre-Nicolas Tiffreau" }
+      }
+    },
+    "timeline": {
+      "title": "D'un outil de laboratoire à une infrastructure industrielle",
+      "items": {
+        "y2020": { "year": "2020", "text": "Création à Toulouse" },
+        "y2023": { "year": "2023", "text": "Certification ISO/IEC 27001:2022" },
+        "y2026": { "year": "2026", "text": "Data Engine, AI Factory et Reliability Engine sur un seul modèle de données, et Picsellia Use sur site" }
+      }
+    },
+    "rules": {
+      "title": "Trois règles d'entreprise",
+      "items": {
+        "europe": { "title": "Nous restons en Europe", "text": "Une entreprise européenne, avec hébergement dans une région de l'UE et on-prem quand les données ne peuvent pas sortir" },
+        "face": { "title": "Nous ne développons jamais de reconnaissance faciale", "text": "Aucune fonction biométrique, aucune identification des opérateurs, dans aucun produit" },
+        "models": { "title": "Vos modèles vous appartiennent", "text": "Les données, les labels et les modèles entraînés dessus appartiennent au client" }
+      }
+    },
+    "careers": {
+      "title": "Travaillez sur de la computer vision qui tourne dans les usines, sur les réseaux électriques et dans les champs",
+      "lede": "Une petite équipe d'ingénieurs à Toulouse. Aucun poste n'est ouvert aujourd'hui, et nous lisons chaque message",
+      "write": "Nous écrire",
+      "docs": "Lire la documentation"
+    }
+  }
+}

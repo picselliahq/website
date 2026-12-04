@@ -1,0 +1,158 @@
+{
+  "v2_security": {
+    "meta": {
+      "title": "Enterprise Deployment and Security",
+      "description": "Deploy Picsellia as SaaS in an EU region, hybrid, on-prem or air-gapped, with ISO 27001:2022 certification, GDPR compliance, SSO and role-based access control"
+    },
+    "breadcrumb": "Security",
+    "hero": {
+      "eyebrow": "Trust center",
+      "title": "Enterprise deployment and security",
+      "lede": "From fully managed SaaS to air-gapped on-prem. Deploy Picsellia where your data lives, with ISO 27001 security and fine-grained access control",
+      "cta": "Talk to our enterprise team",
+      "docs": "Documentation",
+      "facts": [
+        { "title": "ISO 27001:2022", "body": "Certified information security management" },
+        { "title": "GDPR", "body": "EU data protection and privacy standards" },
+        { "title": "AES-256 · TLS 1.3", "body": "Encryption at rest and in transit" },
+        { "title": "SSO · SAML", "body": "Enterprise identity provider integration" }
+      ]
+    },
+    "deploy": {
+      "eyebrow": "Deployment options",
+      "title": "Deploy where your data lives",
+      "lede": "Choose the deployment model that fits your security requirements and infrastructure",
+      "bestFor": "Best for",
+      "items": [
+        {
+          "title": "SaaS",
+          "sub": "Fully managed cloud platform",
+          "tag": "Get started in minutes",
+          "points": ["Zero infrastructure management", "Automatic updates and patches", "Built-in redundancy and backups", "ISO 27001:2022 certified", "Hosting in an EU region", "Instant provisioning"],
+          "best": "Teams who want to focus on computer vision, not infrastructure"
+        },
+        {
+          "title": "Hybrid",
+          "sub": "Your data, our platform",
+          "tag": "Best of both worlds",
+          "points": ["Connect your own storage (S3, GCS, Azure)", "Use your GPU compute resources", "Bring your Docker registry", "Data never leaves your infrastructure", "Picsellia manages the control plane", "Seamless integration"],
+          "best": "Organizations with existing cloud infrastructure and data residency requirements"
+        },
+        {
+          "title": "On-prem",
+          "sub": "Full control, your infrastructure",
+          "tag": "Maximum security and compliance",
+          "points": ["Kubernetes (Helm charts)", "Docker Compose deployment", "Air-gapped environments supported", "Deploy on any cloud or bare metal", "Full network isolation", "Custom security policies"],
+          "best": "Enterprises with strict compliance requirements or air-gapped environments"
+        }
+      ]
+    },
+    "hybrid": {
+      "eyebrow": "Hybrid architecture",
+      "title": "Connect your infrastructure",
+      "lede": "Keep sensitive data in your environment while using the control plane managed by Picsellia. Connect your storage, compute and container registry directly",
+      "items": [
+        { "title": "Cloud storage", "body": "AWS S3, Google Cloud Storage, Azure Blob" },
+        { "title": "GPU compute", "body": "Your AWS, GCP or Azure GPU instances" },
+        { "title": "Docker registry", "body": "ECR, GCR, ACR or private registries" }
+      ],
+      "diagram": {
+        "label": "Architecture overview",
+        "infra": "Your infrastructure",
+        "infraItems": ["Storage", "Compute", "Registry"],
+        "control": "Picsellia control plane",
+        "controlItems": ["UI and API", "Orchestration", "Monitoring", "Metadata"],
+        "note": "Your data never leaves your infrastructure"
+      }
+    },
+    "onprem": {
+      "eyebrow": "Enterprise on-prem",
+      "title": "The complete platform on your infrastructure",
+      "lede": "Run all of Picsellia in your own data center or private cloud. Your data stays on your infrastructure, air-gapped capable, with enterprise support included",
+      "chips": ["Kubernetes and Docker", "Air-gapped", "Bare metal", "Custom SLAs", "SSO / SAML", "Full isolation"],
+      "cta": "Request an on-prem demo",
+      "k8s": { "title": "Kubernetes", "body": "Deploy with Helm charts on any Kubernetes cluster", "code": "helm install picsellia" },
+      "compose": { "title": "Docker Compose", "body": "Simple deployment for smaller teams", "code": "docker-compose up -d" },
+      "airgap": { "title": "Air-gapped support", "body": "Full offline installation. Container images and charts are transferred on secure media for isolated environments" },
+      "control": {
+        "title": "Full control on your infrastructure",
+        "lede": "Deploy the complete Picsellia stack in your own data center or private cloud, on a Kubernetes cluster or a simple Docker Compose setup",
+        "points": ["Deploy on AWS, GCP, Azure or bare metal", "Full network isolation and firewall control", "Custom SSL certificates", "Integration with internal identity providers", "Your backup and disaster recovery policies"]
+      },
+      "support": [
+        { "title": "Dedicated support", "body": "Named customer success manager, priority SLAs and direct engineering access" },
+        { "title": "Custom integrations", "body": "Connect with your existing CI/CD, identity providers and monitoring stack" },
+        { "title": "Training and onboarding", "body": "Hands-on onboarding, team training sessions and ongoing enablement" }
+      ]
+    },
+    "compliance": {
+      "eyebrow": "Compliance and certifications",
+      "title": "Enterprise-grade security standards",
+      "lede": "Picsellia meets the security and compliance requirements of enterprise deployments",
+      "main": [
+        { "title": "ISO 27001:2022", "body": "International standard for information security management" },
+        { "title": "GDPR compliant", "body": "EU data protection and privacy standards" },
+        { "title": "Data encryption", "body": "AES-256 at rest, TLS 1.3 in transit" },
+        { "title": "SSO / SAML", "body": "Enterprise identity provider integration" }
+      ],
+      "controls": [
+        { "title": "Audit logs", "body": "Complete activity tracking for compliance and forensics" },
+        { "title": "API key management", "body": "Scoped tokens with expiration and revocation" },
+        { "title": "IP allowlisting", "body": "Restrict access to trusted networks" },
+        { "title": "2FA / MFA", "body": "Multi-factor authentication for all users" },
+        { "title": "Data isolation", "body": "Tenant separation at storage and compute level" },
+        { "title": "Backup and recovery", "body": "Automated backups with point-in-time recovery" }
+      ]
+    },
+    "rbac": {
+      "eyebrow": "Access control",
+      "title": "Role-based access control",
+      "lede": "Fine-grained permissions at every level. Control who can access what, from organization-wide settings down to individual projects",
+      "levels": [
+        {
+          "title": "Organization level",
+          "roles": [
+            { "name": "Owner", "body": "Full administrative control, billing, user management" },
+            { "name": "Admin", "body": "Manage users, workspaces and organization settings" },
+            { "name": "Member", "body": "Access assigned workspaces and projects" }
+          ]
+        },
+        {
+          "title": "Workspace level",
+          "roles": [
+            { "name": "Manager", "body": "Create projects, manage workspace members" },
+            { "name": "Contributor", "body": "Edit projects, datasets and experiments" },
+            { "name": "Viewer", "body": "Read-only access to workspace resources" }
+          ]
+        },
+        {
+          "title": "Project level",
+          "roles": [
+            { "name": "Lead", "body": "Full project control, manage collaborators" },
+            { "name": "Editor", "body": "Modify datasets, run experiments, deploy models" },
+            { "name": "Annotator", "body": "Label data within assigned campaigns" },
+            { "name": "Reviewer", "body": "Review and approve annotations" }
+          ]
+        }
+      ],
+      "custom": { "title": "Custom roles coming soon", "body": "Create custom roles with granular permission sets tailored to your organization", "cta": "Request early access" }
+    },
+    "faq": {
+      "title": "Common questions",
+      "items": [
+        { "question": "Which security certifications and controls does Picsellia offer for enterprise deployments?", "answer": "Picsellia is ISO 27001:2022 certified and GDPR compliant, and encrypts data with AES-256 at rest and TLS 1.3 in transit. The platform also provides audit logs for compliance and forensics, multi-factor authentication for all users, IP allowlisting, scoped API keys with expiration and revocation, and tenant separation at storage and compute level" },
+        { "question": "What deployment options does Picsellia offer?", "answer": "Picsellia offers three deployment models: SaaS, Hybrid and On-prem. SaaS is a fully managed platform hosted in an EU region. Hybrid connects your own storage, GPU compute and Docker registry to the control plane managed by Picsellia, so your data never leaves your infrastructure. On-prem runs the entire Picsellia platform on your own infrastructure" },
+        { "question": "Can Picsellia be deployed on-prem or in an air-gapped environment?", "answer": "Yes. Picsellia can be deployed in your own data center or private cloud, on AWS, GCP, Azure or bare metal, using Helm charts on any Kubernetes cluster or a simple Docker Compose setup. For air-gapped environments, Picsellia provides a full offline installation in which container images and charts are transferred on secure media" },
+        { "question": "Does Picsellia support SSO and role-based access control (RBAC)?", "answer": "Picsellia supports SSO / SAML for enterprise identity provider integration, including internal identity providers in on-prem deployments. Role-based access control applies at three levels: Organization (Owner, Admin, Member), Workspace (Manager, Contributor, Viewer) and Project (Lead, Editor, Annotator, Reviewer)" },
+        { "question": "What support and SLAs does Picsellia provide to enterprise customers?", "answer": "Enterprise customers get dedicated support with a named customer success manager, priority SLAs and direct engineering access. The on-prem offering includes enterprise support and custom SLAs, along with hands-on onboarding, team training sessions and ongoing enablement" },
+        { "question": "Can we review your security documentation before a pilot?", "answer": "Yes. The ISO 27001:2022 certificate and our security documentation are shared before the pilot starts" },
+        { "question": "Who owns the data and the models?", "answer": "You do. Your images, your labels and the models trained on them stay yours" }
+      ]
+    },
+    "cta": {
+      "title": "Ready to discuss your enterprise deployment?",
+      "lede": "Our team helps you choose the right deployment model, answers your security questionnaire and designs a setup that fits",
+      "pricing": "View pricing"
+    }
+  }
+}

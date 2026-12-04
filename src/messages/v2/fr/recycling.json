@@ -1,0 +1,80 @@
+{
+  "v2_recycling": {
+    "meta": {
+      "title": "Déchets et recyclage - Tri et automatisation du recyclage",
+      "description": "Computer vision pour le recyclage et le tri, pour les constructeurs de machines de tri et les exploitants de sites de recyclage. Entraînez des modèles sur vos propres matériaux et gardez-les précis."
+    },
+    "hero": {
+      "crumb": "Industries / Déchets et recyclage",
+      "title": "Computer vision pour le recyclage et le tri",
+      "lede": "Pour les entreprises qui construisent des machines de tri et celles qui exploitent des sites de recyclage. Entraînez des modèles sur vos propres matériaux, gardez-les précis à mesure que le gisement change",
+      "platform": "Découvrir la plateforme Picsellia",
+      "imageAlt": "Dataset Picsellia pour la détection de déchets : bouteilles et cartons sur un tapis de tri, chacun avec sa bounding box et son label, à côté des détails de l'asset"
+    },
+    "audience": {
+      "title": "Conçu pour les constructeurs de machines et les exploitants de sites",
+      "lede": "Les constructeurs de machines et les exploitants de sites ne demandent pas la même chose. Le data lake, l'annotation et le registre de modèles sont les mêmes",
+      "colBuild": "Vous construisez des machines de tri",
+      "colRun": "Vous exploitez des sites de recyclage",
+      "need": "Ce dont vous avez besoin",
+      "needBuild": "Des modèles embarqués dans vos machines de tri, qui fonctionnent sur chaque site client",
+      "needRun": "Un œil sur l'aire de déchargement, les lignes de tri et les balles",
+      "product": "Produit",
+      "who": "Qui entraîne les modèles",
+      "whoBuild": "Votre équipe vision, sur vos images",
+      "whoRun": "Nos ingénieurs sur vos vidéos, ou votre équipe",
+      "where": "Où il s'exécute",
+      "whereBuild": "Votre infrastructure ou une région de l'UE",
+      "whereRun": "Une machine sur site, hors ligne"
+    },
+    "products": {
+      "platform": "Picsellia Platform",
+      "use": "Picsellia Use"
+    },
+    "checkpoints": {
+      "title": "Du pont-bascule à la sortie du site",
+      "lede": "Cinq points de contrôle d'un site de recyclage où les caméras sont utilisées",
+      "items": {
+        "incoming": { "title": "Apports entrants", "body": "Batteries, bouteilles de gaz et autres éléments qui n'ont rien à faire dans le chargement, signalés avant qu'ils n'atteignent le broyeur ou la ligne" },
+        "tipping": { "title": "Aire de déchargement", "body": "Hauteur des tas, quais bloqués, véhicules et personnes partageant la même zone, détectés comme des objets et jamais identifiés" },
+        "sorting": { "title": "Ligne de tri", "body": "Classes de matériaux, plastiques et textiles qui se ressemblent, pureté de chaque flux de sortie" },
+        "baling": { "title": "Mise en balles", "body": "Contamination dans une balle finie et balles qui ne correspondent pas à leur qualité" },
+        "outbound": { "title": "Sortie", "body": "Une image de chaque chargement qui quitte le site, associée à sa qualité" }
+      }
+    },
+    "hard": {
+      "title": "Pourquoi le tri est difficile pour les modèles de vision",
+      "imageAlt": "Bouteilles en plastique tassées sur une ligne",
+      "items": {
+        "alike": { "title": "Des matériaux qui se ressemblent", "body": "Plastiques noirs, textiles mélangés, cartons enduits. La recherche par similarité fait remonter les cas de confusion dans votre data lake pour que vous les annotiez en premier" },
+        "tail": { "title": "Une longue traîne d'objets rares", "body": "La batterie qui apparaît une fois par semaine compte plus que la millième bouteille. Retrouvez ses images similaires, annotez-les avec l'assistance de l'IA, réentraînez" },
+        "season": { "title": "Un gisement qui change à chaque saison", "body": "Nouveaux emballages, nouveau fournisseur, évolution du marché. Chaque changement devient une version de dataset, et le modèle déployé est surveillé pour détecter le drift" },
+        "dirt": { "title": "Saleté, poussière et occlusion", "body": "Les objets s'empilent et se cachent les uns les autres. Vos labels suivent vos propres règles sur ce qui compte, écrites une seule fois dans l'ontology" },
+        "volume": { "title": "Des volumes qui ne s'arrêtent jamais", "body": "Les lignes produisent des images 24 h/24. Picsellia les stocke dans votre data lake et vous permet de les interroger par métadonnées, embeddings et labels" }
+      },
+      "link": "Comment fonctionne le Data Engine"
+    },
+    "customers": {
+      "caption": "Équipes de recyclage et de tri sur Picsellia",
+      "kicker": "Témoignage client",
+      "story": "Pellenc ST a ramené le délai d'obtention d'un nouveau modèle de 6 à 9 mois à environ un mois",
+      "read": "Lire le témoignage"
+    },
+    "faq": {
+      "title": "Questions sur le recyclage",
+      "items": [
+        { "question": "Comment les fabricants de machines de tri utilisent-ils Picsellia ?", "answer": "Ils conservent les images de leurs machines dans un data lake Picsellia, les annotent, entraînent et versionnent leurs modèles, puis les déploient sur les machines de chaque site client. Un nouveau matériau ou un nouveau client devient une nouvelle version de dataset et une nouvelle version de modèle" },
+        { "question": "La computer vision peut-elle détecter des batteries dans les déchets entrants ?", "answer": "Oui, si vous l'entraînez sur vos propres exemples. Les batteries sont rares dans les données, le travail consiste donc à en trouver assez : la recherche par similarité dans le data lake fait remonter les images similaires à annoter" },
+        { "question": "Cela fonctionne-t-il avec les caméras déjà installées sur nos lignes ?", "answer": "Oui. Picsellia fonctionne avec les images que vos caméras produisent déjà. Picsellia Use fonctionne sur les caméras déjà installées sur site" },
+        { "question": "Picsellia peut-elle fonctionner sur site, sans envoyer d'images dans le cloud ?", "answer": "Oui. Picsellia Use fonctionne hors ligne sur une machine. Picsellia Platform fonctionne sur votre infrastructure ou dans une région de l'UE" },
+        { "question": "Identifiez-vous les personnes qui travaillent sur site ?", "answer": "Non. Les personnes et les véhicules peuvent être détectés comme des objets pour sécuriser les zones. Picsellia n'identifie jamais personne et ne développe jamais de reconnaissance faciale" },
+        { "question": "En combien de temps peut-on démarrer ?", "answer": "Picsellia Use est opérationnel en 3 jours. Pour les modèles de tri, un pilote sur vos propres images dure quelques semaines, avec des critères de réussite rédigés avant son démarrage" }
+      ]
+    },
+    "cta": {
+      "title": "Commencez par un matériau ou un point de contrôle",
+      "platform": "Un matériau que votre trieuse confond sans cesse",
+      "use": "Un site que vous voulez surveiller"
+    }
+  }
+}

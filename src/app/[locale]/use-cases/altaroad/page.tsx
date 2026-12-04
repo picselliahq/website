@@ -1,257 +1,174 @@
-import CaseStudyTemplate, { CaseStudyData } from '@/components/use-cases/CaseStudyTemplate';
-import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { JsonLd, breadcrumbJsonLd } from "@/lib/json-ld";
+import Image from "next/image";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { JsonLd, breadcrumbJsonLd, caseStudyJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
+import { ArrowIcon, Breadcrumb, ButtonLink, CtaBand, Logo, Section, SmartLink, type LogoName } from "@/components/v2";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'useCases.altaroad.metadata' });
+  const t = await getTranslations({ locale, namespace: "useCases.altaroad.metadata" });
+  const tv = await getTranslations({ locale, namespace: "v2_case_altaroad.meta" });
   const canonical = localizedUrl("/use-cases/altaroad", locale);
   return {
-    title: t('title'),
-    description: t('description'),
-    alternates: {
-      canonical,
-      languages: localizedAlternates("/use-cases/altaroad"),
-    },
-    openGraph: {
-      title: t('ogTitle'),
-      description: t('ogDescription'),
-      url: canonical,
-    },
+    title: t("title"),
+    description: tv("description"),
+    alternates: { canonical, languages: localizedAlternates("/use-cases/altaroad") },
+    openGraph: { title: t("ogTitle"), description: tv("description"), url: canonical },
   };
 }
 
-const altaroadData: CaseStudyData = {
-  company: {
-    name: 'Altaroad',
-    logo: '/images/customers/altaroad.png',
-    industry: 'Construction & Waste Monitoring',
-    description: 'Altaroad is a waste and material monitoring leader providing automated traceability solutions for construction and industrial sites. They use Computer Vision to track material and waste flows via heavy goods vehicles, ensuring compliance and optimizing logistics.',
-    website: 'https://www.altaroad.com',
-  },
+const PATH = "/use-cases/altaroad";
+const PAGE_LAST_UPDATED = "2026-12-01";
+const PAGE = "case-altaroad";
+const STEPS = [
+  { key: "s1", img: "p_umap" },
+  { key: "s2", img: "p_metrics" },
+  { key: "s3", img: "p_deploy" },
+  { key: "s4", img: "p_ks" },
+] as const;
+const MODULES = [
+  { key: "de", href: "/data-engine" },
+  { key: "af", href: "/ai-factory" },
+  { key: "re", href: "/reliability-engine" },
+] as const;
+const STORIES: { logo: LogoName; href: string; width: number }[] = [
+  { logo: "pellenc-st", href: "/use-cases/pellencst", width: 133 },
+  { logo: "ficha", href: "/use-cases/ficha", width: 90 },
+  { logo: "sgs", href: "/use-cases/sgs", width: 64 },
+];
 
-  headline: 'How Altaroad Saved 50% Time Operating Models in Production',
-  subheadline: 'From maintenance burden to innovation focus: Altaroad reduced data scientist time on model maintenance from 50% to just 10%.',
-
-  metrics: [
-    {
-      value: '50%',
-      label: 'Time Saved',
-      description: 'Operating models',
-    },
-    {
-      value: '4x',
-      label: 'Faster Deployment',
-      description: 'Building & deploying',
-    },
-    {
-      value: '150K+',
-      label: 'Data Points',
-      description: 'Managed on-platform',
-    },
-  ],
-
-  transformation: {
-    before: {
-      title: 'Before Picsellia',
-      items: [
-        '50% of data scientist time on maintenance',
-        'Complex model management across sites',
-        'Slow adaptation to new CV operations',
-        'Difficult team onboarding',
-        'Limited product expansion capability',
-      ],
-    },
-    after: {
-      title: 'After Picsellia',
-      items: [
-        'Only 10% time on maintenance',
-        'Efficient and structured monitoring',
-        'Rapid model development cycles',
-        'Quick team member onboarding',
-        'Diversified product offerings',
-      ],
-    },
-  },
-
-  challengeIntro: "Altaroad needed to develop and deploy multiple computer vision models while managing continuous improvements under time constraints for major contracts.",
-
-  challenges: [
-    {
-      title: 'Multiple Model Types',
-      description: 'Needed to develop and deploy classification, object detection, and segmentation models simultaneously for different use cases.',
-    },
-    {
-      title: 'Major Contract Deadlines',
-      description: 'Time constraints for a major contract opportunity required dramatically accelerated model development.',
-    },
-    {
-      title: 'Maintenance Burden',
-      description: 'Data scientists spent 50% of their time maintaining existing models instead of building new capabilities.',
-    },
-    {
-      title: 'Software Adaptation',
-      description: 'Complexity in adapting existing software infrastructure to CV operations created friction.',
-    },
-  ],
-
-  workflow: [
-    {
-      id: 'collect',
-      title: 'Collect Site Data',
-      description: 'Aggregate images from construction and industrial sites into organized datasets',
-      feature: 'Datalake',
-      featureHref: '/datalake',
-      icon: 'data',
-    },
-    {
-      id: 'train',
-      title: 'Train Multiple Models',
-      description: 'Develop classification, detection, and segmentation models in parallel',
-      feature: 'Experiment Tracking',
-      featureHref: '/experiment-tracking',
-      icon: 'train',
-    },
-    {
-      id: 'deploy',
-      title: 'Automated Deployment',
-      description: 'Ship models to production with automated pipelines',
-      feature: 'Automated Pipelines',
-      featureHref: '/automated-pipelines',
-      icon: 'deploy',
-    },
-    {
-      id: 'monitor',
-      title: 'Continuous Monitoring',
-      description: 'Track performance across all sites with proactive alerts',
-      feature: 'Model Monitoring',
-      featureHref: '/model-monitoring',
-      icon: 'monitor',
-    },
-  ],
-
-  solutionIntro: "Picsellia provided Altaroad with an end-to-end platform that streamlined their entire CV operations from development to production.",
-
-  solutions: [
-    {
-      title: 'End-to-End Platform',
-      description: 'Complete Computer Vision platform for streamlined operations. From data collection to production monitoring in one place.',
-      feature: 'AI Laboratory',
-      featureHref: '/ai-laboratory',
-      metrics: { value: '4x', label: 'Faster deployment' },
-    },
-    {
-      title: 'Efficient Model Management',
-      description: 'Deployment and management capabilities that reduced maintenance time from 50% to 10% of data scientist effort.',
-      feature: 'Model Monitoring',
-      featureHref: '/model-monitoring',
-      metrics: { value: '40%', label: 'Time recovered' },
-    },
-    {
-      title: 'MLOps Workflow Automation',
-      description: 'Automated pipelines for continuous training and deployment. Models improve automatically as new data arrives.',
-      feature: 'Automated Pipelines',
-      featureHref: '/automated-pipelines',
-    },
-    {
-      title: 'Collaborative Workspace',
-      description: 'Unified environment where business and technical teams can work together effectively.',
-      feature: 'Dataset Management',
-      featureHref: '/dataset-management',
-      metrics: { value: '150K+', label: 'Data points managed' },
-    },
-  ],
-
-  quote: {
-    text: "Picsellia allows us to monitor all our models in production in an efficient and structured way, while constantly improving their performances to deliver the most reliable and efficient models to our clients.",
-    author: 'Younes',
-    role: 'CV Expert',
-    company: 'Altaroad',
-  },
-
-  resultsIntro: "Altaroad transformed their operations and secured market leadership through efficient CV model management.",
-
-  results: [
-    {
-      title: '50% Time Saved',
-      description: 'Data scientist time on maintenance reduced from 50% to 10%, freeing up resources for innovation.',
-    },
-    {
-      title: 'Major Contracts Secured',
-      description: 'Accelerated development cycles enabled Altaroad to meet critical contract deadlines.',
-    },
-    {
-      title: 'Rapid Team Onboarding',
-      description: 'New team members can quickly get up to speed with the unified platform.',
-    },
-    {
-      title: 'Revenue Diversification',
-      description: 'Increased product offerings through faster model development capabilities.',
-    },
-  ],
-
-  featuresUsed: [
-    {
-      name: 'Model Monitoring',
-      href: '/model-monitoring',
-      icon: '/images/community/icons/model-monitoring.svg',
-      description: 'Production tracking',
-    },
-    {
-      name: 'Experiment Tracking',
-      href: '/experiment-tracking',
-      icon: '/images/community/icons/experiment-tracking.svg',
-      description: 'Multi-model development',
-    },
-    {
-      name: 'Automated Pipelines',
-      href: '/automated-pipelines',
-      icon: '/images/community/icons/ci-cd.svg',
-      description: 'Continuous deployment',
-    },
-    {
-      name: 'Datalake',
-      href: '/datalake',
-      icon: '/images/community/icons/datalake.svg',
-      description: 'Site data storage',
-    },
-  ],
-
-  relatedCaseStudies: [
-    {
-      title: 'How Ficha Accelerated Innovation in WasteTech',
-      company: 'Ficha',
-      industry: 'Waste Management',
-      href: '/use-cases/ficha',
-      logo: '/images/customers/ficha.png',
-    },
-    {
-      title: 'How PellencST Cut Time-to-Model by 90%',
-      company: 'PellencST',
-      industry: 'Waste Management',
-      href: '/use-cases/pellencst',
-      logo: '/images/customers/pellenc.svg',
-    },
-    {
-      title: 'How SGS Slashed Development Time by 66%',
-      company: 'SGS',
-      industry: 'Testing & Certification',
-      href: '/use-cases/sgs',
-      logo: '/images/customers/sgs.svg',
-    },
-  ],
-
-  accentColor: 'var(--picsellia-green)',
-};
+const barSeg = "flex h-full items-center pl-2 text-xs font-semibold md:pl-3 md:text-sm whitespace-nowrap overflow-hidden";
 
 export default async function AltaroadCaseStudyPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations("v2_case_altaroad");
+  const tc = await getTranslations("v2_common");
+
   return (
     <>
-      <JsonLd data={breadcrumbJsonLd([{ name: 'Customer Stories', url: '/use-cases' }, { name: 'Altaroad', url: '/use-cases/altaroad' }], locale)} />
-      <CaseStudyTemplate data={altaroadData} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Customer Stories", url: "/use-cases" }, { name: "Altaroad", url: "/use-cases/altaroad" }], locale)} />
+      <JsonLd
+        data={caseStudyJsonLd(
+          {
+            url: PATH,
+            headline: t("h1"),
+            description: t("meta.description"),
+            customer: "Altaroad",
+            image: "/v2/img/r_truck.webp",
+            dateModified: PAGE_LAST_UPDATED,
+          },
+          locale,
+        )}
+      />
+      <JsonLd data={webPageJsonLd(PATH, PAGE_LAST_UPDATED, locale)} />
+
+      <section className="bg-paper pt-nav text-ink-800">
+        <div className="mx-auto grid max-w-site items-end gap-12 px-5 pt-12 pb-16 md:px-10 md:pt-[72px] md:pb-24 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
+          <div className="flex flex-col gap-7">
+            <Breadcrumb items={[{ label: t("bc.customers"), href: "/use-cases" }, { label: "Altaroad" }]} />
+            <Logo name="altaroad" width={190} />
+            <h1 className="text-[40px] leading-[1.02] font-semibold tracking-[-0.035em] lg:text-[clamp(40px,4.6vw,68px)]">{t("h1")}</h1>
+            <p className="text-[17px] leading-[1.6] text-grey-600 md:text-[19px]">{t("lede")}</p>
+          </div>
+          <div className="flex flex-col gap-5">
+            <div className="flex flex-col gap-3.5 rounded-[10px] bg-paper-100 p-5 md:p-7">
+              <span className="text-sm text-grey-500">{t("chart.title")}</span>
+              <div className="grid grid-cols-[90px_1fr] items-center gap-x-4 gap-y-3.5 md:grid-cols-[130px_1fr]">
+                <span className="text-[15px]">{t("chart.before")}</span>
+                <div className="flex h-12 overflow-hidden rounded">
+                  <span className={`${barSeg} basis-1/2 bg-grey-400 text-ink-800`}>{t("chart.maint")}</span>
+                  <span className={`${barSeg} basis-1/2 bg-paper-line text-grey-600`}>{t("chart.newModels")}</span>
+                </div>
+                <span className="text-[15px]">{t("chart.after")}</span>
+                <div className="flex h-12 overflow-hidden rounded">
+                  <span className={`${barSeg} basis-[10%] bg-grey-400`} />
+                  <span className={`${barSeg} basis-[90%] bg-accent text-ink-900`}>{t("chart.new90")}</span>
+                </div>
+              </div>
+            </div>
+            <div className="grid grid-cols-2 gap-4 border-t border-grey-300 pt-4">
+              <div className="flex flex-col gap-1"><span className="text-[13px] text-grey-500">{t("facts.industryLabel")}</span><span className="font-medium">{t("facts.industry")}</span></div>
+              <div className="flex flex-col gap-1"><span className="text-[13px] text-grey-500">{t("facts.usesLabel")}</span><span className="font-medium">{t("facts.uses")}</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative aspect-[16/9] bg-ink-900 md:aspect-[21/7]">
+        <Image src="/v2/img/r_truck.webp" alt={t("bandAlt")} fill sizes="100vw" className="object-cover grayscale contrast-[1.05]" />
+      </section>
+
+      <Section tone="light" spacing="lg" containerClassName="grid items-start gap-14 md:grid-cols-2 md:gap-[72px]">
+        <div className="flex flex-col gap-[22px]">
+          <h2 className="text-[34px] leading-[1.05] font-semibold tracking-[-0.025em] md:text-[44px]">{t("challenge.title")}</h2>
+          <p className="text-lg leading-[1.6] text-grey-600">{t("challenge.p1")}</p>
+          <p className="text-lg leading-[1.6] text-grey-600">{t("challenge.p2")}</p>
+        </div>
+        <div className="flex flex-col gap-[22px]">
+          <h2 className="text-[34px] leading-[1.05] font-semibold tracking-[-0.025em] md:text-[44px]">{t("changed.title")}</h2>
+          <p className="text-lg leading-[1.6] text-grey-600">{t("changed.p1")}</p>
+          <p className="text-lg leading-[1.6] text-grey-600">{t("changed.p2")}</p>
+          <div className="relative mt-3 aspect-video overflow-hidden rounded-md">
+            <Image src="/v2/img/r_bale.webp" alt="" fill sizes="(min-width:768px) 600px, 100vw" className="object-cover grayscale contrast-[1.05]" />
+          </div>
+        </div>
+      </Section>
+
+      <Section tone="darker" spacing="lg" containerClassName="flex flex-col gap-12 text-white">
+        <h2 className="max-w-[860px] text-[36px] leading-[1.05] font-semibold tracking-[-0.025em] md:text-[52px]">{t("how.title")}</h2>
+        <div className="grid gap-8 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+          {STEPS.map((s, i) => (
+            <div key={s.key} className="flex flex-col gap-3">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-md border border-[#2A2A2A]">
+                <Image src={`/v2/img/${s.img}.webp`} alt="" fill sizes="(min-width:1024px) 300px, (min-width:640px) 50vw, 100vw" className="object-cover object-left-top" />
+              </div>
+              <span className="text-[13px] text-grey-400">{i + 1}</span>
+              <span className="text-xl font-semibold">{t(`how.${s.key}.t`)}</span>
+              <p className="text-[15px] leading-[1.6] text-grey-300">{t(`how.${s.key}.d`)}</p>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="lightAlt" spacing="lg" containerClassName="flex flex-col gap-8 text-ink-800">
+        <Logo name="altaroad" width={152} />
+        <p className="max-w-[1080px] text-[30px] leading-[1.12] font-semibold tracking-[-0.025em] lg:text-[clamp(30px,3.6vw,50px)]">{t("quote.text")}</p>
+        <p className="text-lg text-grey-600">{t("quote.author")}</p>
+      </Section>
+
+      <Section tone="light" spacing="lg" containerClassName="flex flex-col gap-[72px] text-ink-800">
+        <div className="flex flex-col gap-8">
+          <h2 className="text-[34px] leading-[1.05] font-semibold tracking-[-0.025em] md:text-[44px]">{t("use.title")}</h2>
+          <div className="grid gap-x-8 md:grid-cols-3">
+            {MODULES.map((m) => (
+              <SmartLink key={m.key} href={m.href} className="flex flex-col gap-2.5 border-t-2 border-ink-800 py-7">
+                <span className="text-2xl font-semibold">{t(`use.${m.key}.t`)}</span>
+                <p className="leading-[1.6] text-grey-600">{t(`use.${m.key}.d`)}</p>
+                <span className="inline-flex items-center gap-2 text-[15px] font-semibold">{t("use.see")} <ArrowIcon /></span>
+              </SmartLink>
+            ))}
+          </div>
+        </div>
+        <div className="flex flex-col gap-5">
+          <span className="text-sm text-grey-500">{t("more.title")}</span>
+          <div className="grid gap-4 md:grid-cols-3">
+            {STORIES.map((s) => (
+              <SmartLink key={s.logo} href={s.href} className="pcs-card flex flex-col gap-5 rounded-md border border-paper-line p-7">
+                <Logo name={s.logo} width={s.width} />
+                <span className="inline-flex items-center gap-2 text-[15px] font-semibold">{t("more.read")} <ArrowIcon /></span>
+              </SmartLink>
+            ))}
+          </div>
+        </div>
+      </Section>
+
+      <CtaBand
+        layout="split"
+        tone="darker"
+        title={t("cta.title")}
+        actions={<ButtonLink size="lg" href="/contact" track={{ event: "cta_talk_to_engineer", page: PAGE, section: "cta" }}>{tc("cta.talk")}</ButtonLink>}
+      />
     </>
   );
 }

@@ -5,6 +5,7 @@ import Cal, { getCalApi } from '@calcom/embed-react';
 import { track } from '@vercel/analytics';
 import { captureEvent } from '@/lib/posthog';
 import { getAttribution } from '@/lib/attribution';
+import { trackEvent } from '@/lib/track';
 
 interface CalBookingProps {
   /** Cal.com event path, e.g. "picsellia/30min". */
@@ -14,11 +15,13 @@ interface CalBookingProps {
   firstName?: string;
   lastName?: string;
   email?: string;
+  /** Embed colour scheme. Defaults to dark (thank-you pages). */
+  theme?: 'dark' | 'light';
 }
 
 const NAMESPACE = 'meeting';
 
-export default function CalBooking({ calLink, source, firstName, lastName, email }: CalBookingProps) {
+export default function CalBooking({ calLink, source, firstName, lastName, email, theme = 'dark' }: CalBookingProps) {
   useEffect(() => {
     let cancelled = false;
 
@@ -27,12 +30,12 @@ export default function CalBooking({ calLink, source, firstName, lastName, email
       if (cancelled) return;
 
       cal('ui', {
-        theme: 'dark',
+        theme,
         hideEventTypeDetails: false,
         layout: 'month_view',
         cssVarsPerTheme: {
-          light: { 'cal-brand': '#33ab68' },
-          dark: { 'cal-brand': '#33ab68' },
+          light: { 'cal-brand': '#1ADE84' },
+          dark: { 'cal-brand': '#1ADE84' },
         },
       });
 
@@ -41,6 +44,7 @@ export default function CalBooking({ calLink, source, firstName, lastName, email
         callback: () => {
           track('meeting_booked', { source });
           captureEvent('meeting_booked', { source });
+          trackEvent('cal_booking_completed', { page: source, section: 'cal' });
         },
       });
     })();
@@ -48,7 +52,7 @@ export default function CalBooking({ calLink, source, firstName, lastName, email
     return () => {
       cancelled = true;
     };
-  }, [source]);
+  }, [source, theme]);
 
   const name = [firstName, lastName].filter(Boolean).join(' ');
 
@@ -74,7 +78,7 @@ export default function CalBooking({ calLink, source, firstName, lastName, email
       config={{
         layout: 'month_view',
         useSlotsViewOnSmallScreen: 'true',
-        theme: 'dark',
+        theme,
         ...(name && { name }),
         ...(email && { email }),
         ...tracking,

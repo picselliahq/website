@@ -1,0 +1,83 @@
+{
+  "v2_use_logistics": {
+    "metadata": {
+      "title": "Video analytics for warehouses and loading docks",
+      "description": "Docks, lanes, staging areas and fire exits, watched through the cameras you already have. Picsellia Use tells you what has been waiting, where, and for how long"
+    },
+    "hero": {
+      "bcUse": "Picsellia Use",
+      "bcHere": "Logistics",
+      "badge": "Picsellia Use",
+      "title": "Video analytics for warehouses and loading docks",
+      "lede": "Docks, lanes, staging areas and fire exits, watched through the cameras you already have. Picsellia Use tells you what has been waiting, where, and for how long",
+      "cta": "Book a diagnostic",
+      "secondary": "See how Picsellia Use works",
+      "zone": "Aisle 12 · pallet left 6 min",
+      "forklift": "Forklift",
+      "live": "Cam 11 · Live"
+    },
+    "plan": {
+      "title": "Your site, zone by zone",
+      "lede": "Draw the zones that matter on each camera, and Picsellia Use keeps the count: what is in each zone, since when, and what has been there too long",
+      "aria": "Floor plan of a warehouse with dock doors, staging areas, aisles and a fire exit, each with its live status",
+      "dock": "Dock {n}",
+      "dockAlert": "Dock 4: truck waiting 38 min",
+      "staging": "Staging {n}",
+      "over": "26 pallets, limit 24",
+      "aisles": "Aisles 10 to 13",
+      "pallet": "Pallet left 6 min",
+      "exit": "Fire exit 2, clear",
+      "nowTitle": "Right now",
+      "now": "4 docks loading · 1 truck waiting · staging C over its limit · 1 pallet left in an aisle"
+    },
+    "rules": {
+      "title": "Rules your shift leads can read",
+      "lede": "Each rule is one sentence: a zone, an object, a duration and what happens next. Change the threshold in the morning, it applies on the next shift",
+      "items": {
+        "r1": { "title": "Trucks waiting at the dock", "rule": "\"At <u>docks 1 to 8</u>, <u>a truck</u> waiting for more than <u>30 minutes</u> raises <u>a warning</u>\"" },
+        "r2": { "title": "Pallets left in a lane", "rule": "\"In <u>aisle 12</u>, <u>a pallet</u> left in the lane for more than <u>5 minutes</u> raises <u>a warning</u>\"" },
+        "r3": { "title": "Staging over capacity", "rule": "\"In <u>staging area C</u>, <u>more than 24 pallets</u> for <u>10 minutes</u> raises <u>an alert</u>\"" },
+        "r4": { "title": "Fire exits kept clear", "rule": "\"In front of <u>fire exit 2</u>, <u>any object</u> for more than <u>60 seconds</u> raises <u>an alert</u>\"" }
+      }
+    },
+    "report": {
+      "title": "Shift reports from one question",
+      "lede": "Ask what happened and get an answer that quotes its observations. Every number links back to the clips behind it",
+      "question": "\"Which docks had a truck waiting more than 30 minutes last night?\"",
+      "chartTitle": "Longest wait per dock, night shift",
+      "example": "Example",
+      "aria": "Longest truck wait per dock during the night shift",
+      "minutes": "{n} min",
+      "answer": "Docks 3, 4 and 8 went over 30 minutes. The longest wait was at dock 4, from 03:12 to 04:16. Sources: OBS-5120, OBS-5134, OBS-5141"
+    },
+    "privacy": {
+      "title": "No face recognition. No operator identification",
+      "body": "Picsellia Use detects objects and events, never who someone is. Footage stays on the machine in your plant"
+    },
+    "start": {
+      "title": "A diagnostic on one dock or zone",
+      "diagTitle": "Diagnostic",
+      "diagBody": "Send us 24 hours of footage from one dock or zone and name the object that matters. We train a model on it, run Picsellia Use on your footage and walk you through what it found",
+      "diagCta": "Book a diagnostic",
+      "workTitle": "Workshop",
+      "workBody": "We sit down with your teams, pick the dock or zone, choose the objects to learn and write the first rules together",
+      "workCta": "Book a workshop",
+      "note": "Then a pilot on one line for up to six weeks, with success criteria written before it starts"
+    },
+    "faq": {
+      "title": "Logistics questions",
+      "items": [
+        { "question": "Do we need new cameras?", "answer": "No. Picsellia Use works with the cameras already installed in your warehouse and on your docks" },
+        { "question": "Does it read license plates or identify drivers?", "answer": "No. It detects objects and events, such as a truck at a dock or a pallet in a lane, never who someone is" },
+        { "question": "Does it need an internet connection?", "answer": "No. It runs offline, on one machine on site" },
+        { "question": "Can it count pallets in a zone?", "answer": "Yes, once the model has learned your pallets and loads. Every deployment starts with a model trained on your objects" },
+        { "question": "How fast can we start?", "answer": "Picsellia Use is up and running within 3 days" }
+      ]
+    },
+    "cta": {
+      "title": "Docks, lanes and staging areas, watched from one machine",
+      "primary": "Book a diagnostic",
+      "secondary": "See how Picsellia Use works"
+    }
+  }
+}

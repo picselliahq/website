@@ -1,0 +1,30 @@
+{"v2_manufacturing": {
+  "meta": {"title": "Manufacturing - Visual Inspection & Quality Control", "description": "Computer vision for manufacturing lines: find the defects inspectors miss and see what stops the line with the cameras already on it, on site or in an EU cloud."},
+  "hero": {"kicker": "Industries / Manufacturing", "title": "Computer vision for manufacturing lines", "lede": "Find the defects your inspectors miss and see what stops the line, with the cameras already on it. On site or in an EU cloud, never identifying operators", "cta": "Talk to an engineer", "diagnostic": "Book a diagnostic", "imageAlt": "Picsellia grid of circuit board images, each with its labeled defects drawn as small boxes"},
+  "badge": {"platform": "Picsellia Platform", "use": "Picsellia Use"},
+  "jobs": {"title": "Two jobs for cameras in a plant",
+    "quality": {"title": "Quality inspection", "body": "Your team builds the models that catch scratches, cracks, missing parts and bad welds. Picsellia keeps the images, the labels and every model version in one place, so a new defect type becomes a new model in weeks", "link": "See Picsellia Platform"},
+    "process": {"title": "Process monitoring", "body": "Stoppages at a station, parts left idle, zones that fill up. Picsellia Use runs on one machine in the plant, trained by our team on your parts, and sends each alert with the clip that proves it", "link": "See Picsellia Use"}},
+  "stations": {"title": "Use cases by station", "lede": "Five places on a line where cameras help, and the Picsellia product that covers each", "live": "Live",
+    "items": [
+      {"step": "Station 1 of 5", "title": "Incoming goods", "body": "Open or crushed cartons, labels that do not match, pallets left in a lane", "alt": "Incoming goods seen from a fixed camera", "tag": "carton_open"},
+      {"step": "Station 2 of 5", "title": "Assembly cells", "body": "A part missing at its station, a fixture left empty, a cycle that drifts from its usual time", "alt": "Assembly cells seen from a fixed camera", "tag": "fixture_empty"},
+      {"step": "Station 3 of 5", "title": "Surface inspection", "body": "Scratches, dents, cracks and weld defects, including the rare ones you only have a handful of examples of", "alt": "Surface inspection seen from a fixed camera", "tag": "scratch detected"},
+      {"step": "Station 4 of 5", "title": "Filling and packaging", "body": "Missing caps, wrong fill levels, a filler that stops while the line keeps running", "alt": "Filling and packaging seen from a fixed camera", "tag": "cap_missing"},
+      {"step": "Station 5 of 5", "title": "Across plants", "body": "One model on several lines and plants, each version tracked, each plant watched for drift when the light or a supplier changes", "alt": "Across plants seen from a fixed camera", "tag": "model v7 · drift watched"}
+    ]},
+  "constraints": {"title": "Built for plant constraints", "items": [
+    {"title": "Footage stays in the plant", "body": "Picsellia Use runs offline on one machine. The platform runs on-prem or in an EU region"},
+    {"title": "No new cameras", "body": "Both products work with the cameras already installed"},
+    {"title": "No operator identification", "body": "Objects and events only. Ready for your works council from the first meeting"},
+    {"title": "Changeovers every week", "body": "New products and new defects become new dataset versions and new model versions, tracked"}]},
+  "proof": {"caption": "Manufacturers running Picsellia", "kicker": "Customer story", "story": "Pellenc ST cut time to a new model from 6 to 9 months to about one", "read": "Read the story"},
+  "faq": {"title": "Manufacturing questions", "items": [
+    {"question": "Can computer vision find rare defects with only a few examples?", "answer": "Rare defects are the hard part. In Picsellia you start from the few examples you have, find their look-alikes in the data lake with similarity search, label them with AI assistance and retrain. Each round adds examples the model was missing"},
+    {"question": "Do we need new cameras?", "answer": "No. Picsellia Use and Picsellia Platform both work with the cameras already installed on your lines"},
+    {"question": "Can it run inside the plant?", "answer": "Yes. Picsellia Use runs offline on one machine on site. Picsellia Platform runs on your infrastructure or in an EU region"},
+    {"question": "Does it identify operators?", "answer": "No. Picsellia detects objects and events, never people's identities. We never build face recognition"},
+    {"question": "How fast can we start?", "answer": "Picsellia Use is up and running within 3 days. For inspection models, a pilot on your own images runs for a few weeks with success criteria written before it starts"},
+    {"question": "Which defects and events can it detect?", "answer": "The ones you train it on: Picsellia has no generic model. Our engineers or your team train it on your parts, your defects and the way your teams name them"}]},
+  "cta": {"title": "Start with one station or one defect", "platform": "A defect your inspectors keep missing", "use": "A station you want to watch", "talk": "Talk to an engineer", "diagnostic": "Book a diagnostic"}
+}}

@@ -1,0 +1,121 @@
+{
+  "v2_engage": {
+    "meta": {
+      "title": "Entreprise : comment se déroule un projet Picsellia",
+      "description": "Comment se déroule un projet Picsellia pour les équipes en entreprise : un périmètre fixe, vos données réelles et des critères de succès écrits avant le début du projet, puis l'exploitation."
+    },
+    "hero": {
+      "eyebrow": "Notre approche",
+      "title": "Comment se déroule un projet Picsellia",
+      "lede": "Un périmètre fixe, vos données réelles et des critères de succès écrits avant le début du projet",
+      "pricing": "Voir les tarifs"
+    },
+    "runs": {
+      "title": "Le déroulé d'un projet",
+      "platform": "Picsellia Platform",
+      "use": "Picsellia Use",
+      "platformSteps": [
+        { "title": "Premier appel", "text": "Nous cadrons le problème et les données avec votre équipe" },
+        { "title": "Démo", "text": "Sur votre cas d'usage, avec des données qui ressemblent aux vôtres" },
+        { "title": "Pilote", "text": "Un périmètre fixe sur vos données, à volume réel" },
+        { "title": "Production", "text": "Votre équipe formée module par module" },
+        { "title": "Extension", "text": "De nouvelles équipes et de nouveaux cas d'usage sur le même data lake" }
+      ],
+      "useSteps": [
+        { "title": "Diagnostic ou atelier", "text": "Sur vos propres vidéos" },
+        { "title": "Pilote", "text": "Votre premier modèle sur une ligne, pendant six semaines maximum" },
+        { "title": "Exploitation", "text": "Ligne par ligne, au prix convenu avant le pilote" }
+      ]
+    },
+    "doc": {
+      "title": "Chaque pilote est rédigé avant de démarrer",
+      "lede": "Un document court que vous pouvez partager avec votre direction",
+      "cardTitle": "Document de pilote",
+      "cardTag": "Signé avant le kick-off",
+      "items": [
+        "Contexte et besoin",
+        "Objectifs, de trois à cinq, formulés comme des résultats",
+        "Périmètre : modules, hébergement, personnes impliquées",
+        "Ce que nous livrons, ce que vous fournissez",
+        "Critères de succès, chacun en oui ou non",
+        "Calendrier et date de bilan",
+        "Prix de l'exploitation"
+      ],
+      "criteriaTitle": "Exemples de critères",
+      "yesNo": "Oui / Non",
+      "platformCriteria": [
+        "Tout votre volume d'images ingéré et interrogeable",
+        "Prédictions passées en review, réannotées et réentraînées dans une seule boucle",
+        "Entraînement connecté à votre stack existante",
+        "Votre équipe l'exploite sans nous"
+      ],
+      "useCriteria": [
+        "Part des événements réels détectés sur un échantillon annoté",
+        "Fausses alertes par équipe sous un seuil convenu",
+        "Vos ingénieurs méthodes écrivent et modifient eux-mêmes les règles",
+        "Les vidéos restent sur site"
+      ],
+      "note": "Un pilote ciblé prend quelques semaines. Passer à des millions d'images ou à plusieurs sites prend plus de temps, et le plan le dit dès le premier jour"
+    },
+    "keep": {
+      "title": "Ce qui vous reste à la fin",
+      "model": "Le modèle entraîné, qui est votre propriété intellectuelle",
+      "items": [
+        "Des datasets versionnés",
+        "Un guide d'annotation",
+        "Un guide d'intégration, pour que le travail soit reproductible",
+        "Un bilan des résultats : chaque objectif, ce qui a été atteint, ce qui passe à la phase suivante"
+      ]
+    },
+    "ask": {
+      "title": "Ce que nous attendons de votre équipe",
+      "items": [
+        "Un sponsor identifié qui porte les critères de succès",
+        "Un accès à vos données à volume réel : stockage, annotations et modèles existants",
+        "Un contact IT pour les accès et la sécurité",
+        "Quelques heures par semaine de la part des personnes qui l'utiliseront"
+      ]
+    },
+    "who": {
+      "title": "Qui travaille sur votre projet",
+      "people": [
+        { "name": "Thibaut Lucas", "role": "CEO et cofondateur", "alt": "Portrait de Thibaut Lucas" },
+        { "name": "Pierre-Nicolas Tiffreau", "role": "CTO et cofondateur", "alt": "Portrait de Pierre-Nicolas Tiffreau" }
+      ],
+      "items": [
+        "Un ingénieur dédié, de la prise en main au support",
+        "Nos fondateurs, sur les comptes stratégiques",
+        "Des partenaires d'annotation et d'intégration quand le périmètre l'exige"
+      ]
+    },
+    "after": {
+      "title": "Après la mise en production",
+      "items": [
+        { "title": "Prise en main", "text": "Une session par module : gestion des données, data science, monitoring, SDK, campagnes d'annotation" },
+        { "title": "Support", "text": "Un portail de support et un contact attitré" },
+        { "title": "Bilan trimestriel", "text": "Avec votre sponsor : usage, résultats, prochains cas d'usage" },
+        { "title": "Produit", "text": "Vos demandes de fonctionnalités remontent à l'équipe produit" }
+      ]
+    },
+    "security": {
+      "title": "Sécurité et achats avant le pilote",
+      "pricing": "Voir les tarifs",
+      "items": [
+        "Documentation de sécurité et certificat ISO 27001:2022 transmis avant le pilote",
+        "Pilote on-prem ou dans votre cloud si vos données ne peuvent pas sortir",
+        "Achat via vos canaux référencés"
+      ]
+    },
+    "faq": {
+      "title": "Questions sur les pilotes",
+      "items": [
+        { "question": "Que se passe-t-il si le pilote échoue ?", "answer": "Vous arrêtez, avec un bilan des résultats qui explique pourquoi et ce qui changerait le résultat. Les datasets et le modèle restent à vous" },
+        { "question": "Combien de temps cela demande-t-il à notre équipe ?", "answer": "Un sponsor, un contact IT et quelques heures par semaine de la part des personnes qui l'utiliseront" },
+        { "question": "Le pilote peut-il tourner on-prem ?", "answer": "Oui, sur votre infrastructure ou dans votre cloud" },
+        { "question": "À qui appartiennent les modèles construits pendant le pilote ?", "answer": "À vous" },
+        { "question": "Le pilote est-il payant ?", "answer": "Oui. Un pilote payant mobilise une équipe engagée de chaque côté" }
+      ]
+    },
+    "cta": { "title": "Dites-nous le problème, nous cadrons le pilote" }
+  }
+}

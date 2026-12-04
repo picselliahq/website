@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<line x1="0" y1="0" x2="0" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="80" y1="0" x2="80" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="160" y1="0" x2="160" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="240" y1="0" x2="240" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="320" y1="0" x2="320" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="400" y1="0" x2="400" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="480" y1="0" x2="480" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="560" y1="0" x2="560" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="640" y1="0" x2="640" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="720" y1="0" x2="720" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="800" y1="0" x2="800" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="880" y1="0" x2="880" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="960" y1="0" x2="960" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="1040" y1="0" x2="1040" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="1120" y1="0" x2="1120" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="1200" y1="0" x2="1200" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="1280" y1="0" x2="1280" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="1360" y1="0" x2="1360" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="1440" y1="0" x2="1440" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="1520" y1="0" x2="1520" y2="1000" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="0" x2="1600" y2="0" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="80" x2="1600" y2="80" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="160" x2="1600" y2="160" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="240" x2="1600" y2="240" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="320" x2="1600" y2="320" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="400" x2="1600" y2="400" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="480" x2="1600" y2="480" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="560" x2="1600" y2="560" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="640" x2="1600" y2="640" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="720" x2="1600" y2="720" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="800" x2="1600" y2="800" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="880" x2="1600" y2="880" stroke="#262626" stroke-width="1"/>
+<line x1="0" y1="960" x2="1600" y2="960" stroke="#262626" stroke-width="1"/>
+<line x1="560" y1="380" x2="1640" y2="380" stroke="#3F3F46" stroke-width="2"/>
+<line x1="760" y1="380" x2="1480" y2="380" stroke="#1ADE84" stroke-width="3"/>
+<circle cx="760" cy="380" r="9" fill="#171717" stroke="#1ADE84" stroke-width="3"/>
+<text x="760" y="354" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">CALL</text>
+<circle cx="940" cy="380" r="9" fill="#171717" stroke="#1ADE84" stroke-width="3"/>
+<text x="940" y="354" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">DEMO</text>
+<circle cx="1120" cy="380" r="9" fill="#171717" stroke="#1ADE84" stroke-width="3"/>
+<text x="1120" y="354" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">PILOT</text>
+<circle cx="1300" cy="380" r="9" fill="#171717" stroke="#1ADE84" stroke-width="3"/>
+<text x="1300" y="354" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">PRODUCTION</text>
+<circle cx="1480" cy="380" r="9" fill="#171717" stroke="#1ADE84" stroke-width="3"/>
+<text x="1480" y="354" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">EXPAND</text>
+<rect x="1050" y="318" width="140" height="96" fill="none" stroke="#1ADE84" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="680" y1="640" x2="1640" y2="640" stroke="#3F3F46" stroke-width="2"/>
+<line x1="880" y1="640" x2="1360" y2="640" stroke="#1FC7FF" stroke-width="3"/>
+<circle cx="880" cy="640" r="9" fill="#171717" stroke="#1FC7FF" stroke-width="3"/>
+<text x="880" y="614" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">DIAGNOSTIC</text>
+<circle cx="1120" cy="640" r="9" fill="#171717" stroke="#1FC7FF" stroke-width="3"/>
+<text x="1120" y="614" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">PILOT</text>
+<circle cx="1360" cy="640" r="9" fill="#171717" stroke="#1FC7FF" stroke-width="3"/>
+<text x="1360" y="614" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="15" letter-spacing="1.5" fill="#9CA3AF">RUN</text>
+<rect x="1050" y="578" width="140" height="96" fill="none" stroke="#1FC7FF" stroke-width="2" stroke-dasharray="7 6"/>
+</svg>

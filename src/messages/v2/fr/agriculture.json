@@ -1,0 +1,78 @@
+{
+  "v2_agriculture": {
+    "meta": {
+      "title": "Agriculture - Agriculture de précision et analyse des cultures",
+      "description": "Computer vision pour les champs, vergers et vignes : images de drone et de satellite avec métadonnées GPS intactes, annotées par vos agronomes, transformées en modèles de cultures."
+    },
+    "hero": {
+      "breadcrumb": "Industries / Agriculture",
+      "title": "Computer vision pour les champs, les vergers et les vignes",
+      "lede": "Images de drone et de satellite avec leurs métadonnées GPS intactes, annotées par vos agronomes et transformées en modèles qui suivent la culture tout au long de la saison",
+      "freeTier": "Essayer l'offre gratuite",
+      "imageAlt": "Terres agricoles vues du ciel",
+      "stressed": "parcelle en stress",
+      "weed": "tache d'adventices",
+      "irrigation": "défaut d'irrigation",
+      "coords": "43.6124 N · 3.8829 E",
+      "altitude": "altitude 60 m · NIR + RGB"
+    },
+    "flow": {
+      "title": "Du vol de drone à la carte de la parcelle",
+      "steps": {
+        "fly": { "title": "Survoler", "body": "Vols de drone et passages de satellite, avec métadonnées GPS, d'altitude et de capteur" },
+        "index": { "title": "Indexer", "body": "Très grandes images affichées tuile par tuile, chaque image retrouvable par lieu et par date" },
+        "label": { "title": "Annoter", "body": "Vos agronomes dessinent et corrigent, avec pré-annotation par IA" },
+        "season": { "title": "Suivre la saison", "body": "Une version de dataset par stade de croissance, un modèle qui suit le rythme" }
+      }
+    },
+    "cases": {
+      "title": "Cas d'usage en agriculture",
+      "lede": "Picsellia n'a pas de modèle de culture générique. Vos agronomes décident de ce qui compte, et les modèles apprennent de leurs labels",
+      "items": {
+        "crop": { "title": "Santé des cultures", "body": "Stress, plants manquants et croissance hétérogène le long des rangs, parcelle par parcelle" },
+        "disease": { "title": "Détection de maladies", "body": "Symptômes sur les feuilles et les fruits, confirmés par vos agronomes" },
+        "yield": { "title": "Estimation du rendement", "body": "Comptage des fleurs, des fruits et des épis avant la récolte" },
+        "harvest": { "title": "Récolte et machines", "body": "Des caméras sur les machines, qui voient la culture et les obstacles devant elles" }
+      }
+    },
+    "season": {
+      "title": "Le champ change toutes les quelques semaines",
+      "lede": "Un modèle entraîné en avril ne voit pas en août ce qu'il doit voir. Chaque stade de croissance devient une version de dataset, et le modèle déployé est surveillé pour détecter le drift",
+      "april": "Avril",
+      "june": "Juin",
+      "august": "Août",
+      "october": "Octobre",
+      "v1": "dataset v1",
+      "v2": "dataset v2",
+      "v3": "dataset v3",
+      "v4": "dataset v4"
+    },
+    "multi": {
+      "imageAlt": "Le même champ en infrarouge et en RGB",
+      "nir": "Proche infrarouge",
+      "rgb": "Projection RGB",
+      "title": "Multispectral, conservé en entier",
+      "body": "Annotez sur une projection RGB que vos agronomes savent lire, pendant que l'entraînement utilise les bandes d'origine. Les fichiers restent dans votre bucket",
+      "link": "Comment fonctionne le data lake"
+    },
+    "proof": {
+      "kicker": "Sur le terrain · Suivi de cultures par drone",
+      "title": "Des cycles de réentraînement ramenés à 48 heures",
+      "body": "De nouveaux vols arrivent, et la version suivante du modèle est prête deux jours plus tard"
+    },
+    "faq": {
+      "title": "Questions sur l'agriculture",
+      "items": [
+        { "question": "Comment Picsellia accompagne-t-elle la computer vision en agriculture ?", "answer": "Les équipes agricoles utilisent Picsellia pour stocker leurs images de drone et de satellite avec leurs métadonnées GPS, les annoter avec leurs agronomes, entraîner des modèles dessus et les suivre tout au long de la saison" },
+        { "question": "Quels cas d'usage agricoles Picsellia peut-elle prendre en charge ?", "answer": "Le suivi de la santé des cultures, la détection de maladies, l'estimation du rendement et la vision embarquée sur les machines de récolte, entre autres. Vous entraînez les modèles sur vos propres cultures et vos propres labels" },
+        { "question": "Picsellia gère-t-elle les orthomosaïques et l'imagerie multispectrale ?", "answer": "Oui. Les très grandes images sont affichées par tuiles, une option activée sur demande, et les fichiers multispectraux peuvent être visualisés via une projection RGB, l'entraînement utilisant les données d'origine" },
+        { "question": "Comment les agronomes travaillent-ils dans Picsellia ?", "answer": "Ils annotent et font la review dans le même outil, via des campagnes avec étapes de review. Les prédictions qu'ils corrigent alimentent la version suivante du dataset" },
+        { "question": "Où sont stockées nos données ?", "answer": "Dans votre propre bucket Amazon S3, Google Cloud Storage ou Azure, ou dans le stockage Picsellia, dans une région de l'UE" }
+      ]
+    },
+    "cta": {
+      "title": "Apportez une culture et une saison d'images",
+      "lede": "Nous indexons un échantillon avec vos agronomes et vous montrons ce qu'un premier modèle peut voir"
+    }
+  }
+}

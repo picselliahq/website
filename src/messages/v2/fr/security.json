@@ -1,0 +1,158 @@
+{
+  "v2_security": {
+    "meta": {
+      "title": "Déploiement entreprise et sécurité",
+      "description": "Déployez Picsellia en SaaS dans une région de l'UE, en hybride, on-prem ou air-gapped, avec la certification ISO 27001:2022, la conformité RGPD, le SSO et un contrôle d'accès par rôles"
+    },
+    "breadcrumb": "Sécurité",
+    "hero": {
+      "eyebrow": "Trust center",
+      "title": "Déploiement entreprise et sécurité",
+      "lede": "Du SaaS entièrement géré à l'on-prem air-gapped. Déployez Picsellia là où vivent vos données, avec la sécurité ISO 27001 et un contrôle d'accès fin",
+      "cta": "Parler à notre équipe entreprise",
+      "docs": "Documentation",
+      "facts": [
+        { "title": "ISO 27001:2022", "body": "Management de la sécurité de l'information certifié" },
+        { "title": "RGPD", "body": "Normes européennes de protection des données" },
+        { "title": "AES-256 · TLS 1.3", "body": "Chiffrement au repos et en transit" },
+        { "title": "SSO · SAML", "body": "Intégration avec votre fournisseur d'identité" }
+      ]
+    },
+    "deploy": {
+      "eyebrow": "Options de déploiement",
+      "title": "Déployez là où vivent vos données",
+      "lede": "Choisissez le modèle de déploiement adapté à vos exigences de sécurité et à votre infrastructure",
+      "bestFor": "Idéal pour",
+      "items": [
+        {
+          "title": "SaaS",
+          "sub": "Plateforme cloud entièrement gérée",
+          "tag": "Opérationnel en quelques minutes",
+          "points": ["Aucune infrastructure à gérer", "Mises à jour et correctifs automatiques", "Redondance et sauvegardes intégrées", "Certifié ISO 27001:2022", "Hébergement dans une région de l'UE", "Provisionnement immédiat"],
+          "best": "Les équipes qui veulent se concentrer sur la computer vision, pas sur l'infrastructure"
+        },
+        {
+          "title": "Hybride",
+          "sub": "Vos données, notre plateforme",
+          "tag": "Le meilleur des deux",
+          "points": ["Connectez votre propre stockage (S3, GCS, Azure)", "Utilisez vos ressources de calcul GPU", "Apportez votre registre Docker", "Vos données ne quittent jamais votre infrastructure", "Picsellia gère le plan de contrôle", "Intégration transparente"],
+          "best": "Les organisations avec une infrastructure cloud existante et des exigences de résidence des données"
+        },
+        {
+          "title": "On-prem",
+          "sub": "Contrôle total, votre infrastructure",
+          "tag": "Sécurité et conformité maximales",
+          "points": ["Kubernetes (charts Helm)", "Déploiement Docker Compose", "Environnements air-gapped pris en charge", "Sur n'importe quel cloud ou bare metal", "Isolation réseau complète", "Politiques de sécurité personnalisées"],
+          "best": "Les entreprises avec des exigences de conformité strictes ou des environnements air-gapped"
+        }
+      ]
+    },
+    "hybrid": {
+      "eyebrow": "Architecture hybride",
+      "title": "Connectez votre infrastructure",
+      "lede": "Gardez les données sensibles dans votre environnement tout en utilisant le plan de contrôle géré par Picsellia. Connectez directement votre stockage, votre calcul et votre registre de conteneurs",
+      "items": [
+        { "title": "Stockage cloud", "body": "AWS S3, Google Cloud Storage, Azure Blob" },
+        { "title": "Calcul GPU", "body": "Vos instances GPU AWS, GCP ou Azure" },
+        { "title": "Registre Docker", "body": "ECR, GCR, ACR ou registres privés" }
+      ],
+      "diagram": {
+        "label": "Vue d'ensemble de l'architecture",
+        "infra": "Votre infrastructure",
+        "infraItems": ["Stockage", "Calcul", "Registre"],
+        "control": "Plan de contrôle Picsellia",
+        "controlItems": ["UI et API", "Orchestration", "Monitoring", "Métadonnées"],
+        "note": "Vos données ne quittent jamais votre infrastructure"
+      }
+    },
+    "onprem": {
+      "eyebrow": "On-prem entreprise",
+      "title": "Toute la plateforme sur votre infrastructure",
+      "lede": "Faites tourner tout Picsellia dans votre data center ou votre cloud privé. Vos données restent sur votre infrastructure, compatible air-gapped, avec un support entreprise inclus",
+      "chips": ["Kubernetes et Docker", "Air-gapped", "Bare metal", "SLA sur mesure", "SSO / SAML", "Isolation complète"],
+      "cta": "Demander une démo on-prem",
+      "k8s": { "title": "Kubernetes", "body": "Déploiement avec des charts Helm sur n'importe quel cluster Kubernetes", "code": "helm install picsellia" },
+      "compose": { "title": "Docker Compose", "body": "Un déploiement simple pour les petites équipes", "code": "docker-compose up -d" },
+      "airgap": { "title": "Support air-gapped", "body": "Installation entièrement hors ligne. Les images de conteneurs et les charts sont transférés sur support sécurisé pour les environnements isolés" },
+      "control": {
+        "title": "Contrôle total sur votre infrastructure",
+        "lede": "Déployez toute la stack Picsellia dans votre data center ou votre cloud privé, sur un cluster Kubernetes ou une simple installation Docker Compose",
+        "points": ["Déploiement sur AWS, GCP, Azure ou bare metal", "Isolation réseau et contrôle du pare-feu", "Certificats SSL personnalisés", "Intégration avec vos fournisseurs d'identité internes", "Vos politiques de sauvegarde et de reprise après sinistre"]
+      },
+      "support": [
+        { "title": "Support dédié", "body": "Customer success manager attitré, SLA prioritaires et accès direct à l'équipe d'ingénierie" },
+        { "title": "Intégrations sur mesure", "body": "Connexion à votre CI/CD, vos fournisseurs d'identité et votre stack de monitoring" },
+        { "title": "Formation et onboarding", "body": "Onboarding accompagné, sessions de formation d'équipe et accompagnement continu" }
+      ]
+    },
+    "compliance": {
+      "eyebrow": "Conformité et certifications",
+      "title": "Des standards de sécurité de niveau entreprise",
+      "lede": "Picsellia répond aux exigences de sécurité et de conformité des déploiements en entreprise",
+      "main": [
+        { "title": "ISO 27001:2022", "body": "Norme internationale de management de la sécurité de l'information" },
+        { "title": "Conforme RGPD", "body": "Normes européennes de protection des données et de la vie privée" },
+        { "title": "Chiffrement des données", "body": "AES-256 au repos, TLS 1.3 en transit" },
+        { "title": "SSO / SAML", "body": "Intégration avec votre fournisseur d'identité" }
+      ],
+      "controls": [
+        { "title": "Journaux d'audit", "body": "Suivi complet de l'activité pour la conformité et les investigations" },
+        { "title": "Gestion des clés API", "body": "Jetons à portée limitée, avec expiration et révocation" },
+        { "title": "Liste blanche d'IP", "body": "Accès limité à vos réseaux de confiance" },
+        { "title": "2FA / MFA", "body": "Authentification multifacteur pour tous les utilisateurs" },
+        { "title": "Isolation des données", "body": "Séparation des tenants au niveau du stockage et du calcul" },
+        { "title": "Sauvegarde et restauration", "body": "Sauvegardes automatiques avec restauration à un instant donné" }
+      ]
+    },
+    "rbac": {
+      "eyebrow": "Contrôle d'accès",
+      "title": "Contrôle d'accès par rôles",
+      "lede": "Des permissions fines à chaque niveau. Contrôlez qui accède à quoi, des réglages de l'organisation jusqu'à chaque projet",
+      "levels": [
+        {
+          "title": "Niveau organisation",
+          "roles": [
+            { "name": "Owner", "body": "Contrôle administratif complet, facturation, gestion des utilisateurs" },
+            { "name": "Admin", "body": "Gère les utilisateurs, les workspaces et les réglages de l'organisation" },
+            { "name": "Member", "body": "Accède aux workspaces et projets qui lui sont attribués" }
+          ]
+        },
+        {
+          "title": "Niveau workspace",
+          "roles": [
+            { "name": "Manager", "body": "Crée des projets, gère les membres du workspace" },
+            { "name": "Contributor", "body": "Modifie les projets, datasets et expériences" },
+            { "name": "Viewer", "body": "Accès en lecture seule aux ressources du workspace" }
+          ]
+        },
+        {
+          "title": "Niveau projet",
+          "roles": [
+            { "name": "Lead", "body": "Contrôle complet du projet, gère les collaborateurs" },
+            { "name": "Editor", "body": "Modifie les datasets, lance des expériences, déploie des modèles" },
+            { "name": "Annotator", "body": "Annote les données dans les campagnes qui lui sont attribuées" },
+            { "name": "Reviewer", "body": "Relit et valide les annotations" }
+          ]
+        }
+      ],
+      "custom": { "title": "Rôles personnalisés bientôt disponibles", "body": "Créez des rôles sur mesure avec des ensembles de permissions adaptés à votre organisation", "cta": "Demander un accès anticipé" }
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        { "question": "Quelles certifications et quels contrôles de sécurité Picsellia propose-t-il pour les déploiements en entreprise ?", "answer": "Picsellia est certifié ISO 27001:2022, conforme au RGPD, et chiffre les données en AES-256 au repos et en TLS 1.3 en transit. La plateforme fournit aussi des journaux d'audit pour la conformité et les investigations, l'authentification multifacteur pour tous les utilisateurs, la liste blanche d'IP, des clés API à portée limitée avec expiration et révocation, et la séparation des tenants au niveau du stockage et du calcul" },
+        { "question": "Quelles options de déploiement Picsellia propose-t-il ?", "answer": "Picsellia propose trois modèles de déploiement : SaaS, hybride et on-prem. Le SaaS est une plateforme entièrement gérée, hébergée dans une région de l'UE. L'hybride connecte votre stockage, votre calcul GPU et votre registre Docker au plan de contrôle géré par Picsellia, si bien que vos données ne quittent jamais votre infrastructure. L'on-prem fait tourner toute la plateforme Picsellia sur votre propre infrastructure" },
+        { "question": "Picsellia peut-il être déployé on-prem ou dans un environnement air-gapped ?", "answer": "Oui. Picsellia peut être déployé dans votre data center ou votre cloud privé, sur AWS, GCP, Azure ou bare metal, avec des charts Helm sur n'importe quel cluster Kubernetes ou une simple installation Docker Compose. Pour les environnements air-gapped, Picsellia fournit une installation entièrement hors ligne, dans laquelle les images de conteneurs et les charts sont transférés sur support sécurisé" },
+        { "question": "Picsellia prend-il en charge le SSO et le contrôle d'accès par rôles (RBAC) ?", "answer": "Picsellia prend en charge le SSO / SAML pour l'intégration avec votre fournisseur d'identité, y compris les fournisseurs internes en déploiement on-prem. Le contrôle d'accès par rôles s'applique à trois niveaux : organisation (Owner, Admin, Member), workspace (Manager, Contributor, Viewer) et projet (Lead, Editor, Annotator, Reviewer)" },
+        { "question": "Quel support et quels SLA Picsellia offre-t-il aux clients entreprise ?", "answer": "Les clients entreprise bénéficient d'un support dédié avec un customer success manager attitré, des SLA prioritaires et un accès direct à l'équipe d'ingénierie. L'offre on-prem inclut un support entreprise et des SLA sur mesure, ainsi qu'un onboarding accompagné, des sessions de formation d'équipe et un accompagnement continu" },
+        { "question": "Pouvons-nous consulter votre documentation sécurité avant un pilote ?", "answer": "Oui. Le certificat ISO 27001:2022 et notre documentation sécurité sont partagés avant le démarrage du pilote" },
+        { "question": "À qui appartiennent les données et les modèles ?", "answer": "À vous. Vos images, vos labels et les modèles entraînés dessus restent les vôtres" }
+      ]
+    },
+    "cta": {
+      "title": "Prêt à parler de votre déploiement entreprise ?",
+      "lede": "Notre équipe vous aide à choisir le bon modèle de déploiement, répond à votre questionnaire sécurité et conçoit une installation adaptée",
+      "pricing": "Voir les tarifs"
+    }
+  }
+}

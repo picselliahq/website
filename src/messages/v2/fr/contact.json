@@ -1,0 +1,50 @@
+{
+  "v2_contact": {
+    "meta": {
+      "title": "Parler à un ingénieur",
+      "description": "Parlez à un ingénieur computer vision de Picsellia. Décrivez vos contraintes et nous vous disons ce qui est possible, ce que cela demande et comment le prouver sur vos propres données."
+    },
+    "breadcrumb": "Contact",
+    "hero": {
+      "title": "Parlez à un ingénieur computer vision",
+      "lede": "Décrivez-nous vos contraintes. Nous vous disons ce qui est possible, ce que cela demande et comment le prouver sur vos propres données",
+      "steps": [
+        { "title": "Un ingénieur vous lit", "body": "Votre message arrive chez quelqu'un qui construit des systèmes de computer vision, pas dans une file de leads" },
+        { "title": "Un premier appel sur vos contraintes", "body": "Vos données, vos volumes, où le système doit tourner et à quoi ressemble le succès. Trente minutes" },
+        { "title": "Une proposition écrite", "body": "Si le projet s'y prête\u00a0: périmètre, critères de succès et calendrier d'un pilote sur vos propres données" }
+      ],
+      "bookPrompt": "Vous préférez choisir un horaire\u00a0?",
+      "bookLink": "Réserver 30 minutes"
+    },
+    "form": {
+      "name": "Nom",
+      "email": "E-mail professionnel",
+      "emailPlaceholder": "vous@entreprise.com",
+      "company": "Entreprise",
+      "role": "Fonction",
+      "rolePlaceholder": "Head of AI, directeur d'usine…",
+      "product": "Qu'est-ce qui vous intéresse\u00a0?",
+      "productOptions": ["Picsellia Platform", "Picsellia Use", "Je ne sais pas encore"],
+      "hosting": "Où vos données doivent-elles rester\u00a0?",
+      "hostingOptions": ["EU cloud", "Votre cloud", "On-prem", "Je ne sais pas encore"],
+      "constraints": "Qu'est-ce qui complique les choses\u00a0? Plusieurs choix possibles",
+      "constraintOptions": ["Aucune image ne peut quitter l'usine", "Défauts rares", "Beaucoup de vidéos non annotées", "Fonctionne en labo, pas sur la ligne", "Nombreux modèles de caméras", "Doit tourner sur nos serveurs", "Audit et traçabilité"],
+      "message": "Autre chose à nous dire\u00a0?",
+      "messagePlaceholder": "Le cas d'usage, le volume d'images ou de caméras, une échéance",
+      "submit": "Envoyer à un ingénieur",
+      "footnote": "Aucune donnée nécessaire pour le premier appel"
+    },
+    "logos": {
+      "title": "Des équipes en production avec Picsellia",
+      "aside": "Entreprise européenne · ISO 27001:2022 · Hébergement UE, on-prem sur demande"
+    },
+    "other": {
+      "title": "Autres façons de commencer",
+      "cards": [
+        { "title": "Essayer l'offre gratuite", "body": "Le Data Engine est gratuit jusqu'à 6\u00a0000 images", "cta": "Démarrer gratuitement" },
+        { "title": "Développer avec le SDK et l'API", "body": "SDK, API, guides et intégrations", "cta": "Developer Hub" },
+        { "title": "Examiner notre sécurité", "body": "Hébergement, certifications et les documents demandés par les achats", "cta": "Notre accompagnement" }
+      ]
+    }
+  }
+}

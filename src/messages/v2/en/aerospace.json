@@ -1,0 +1,28 @@
+{"v2_aerospace": {
+  "meta": {"title": "Aerospace - Aircraft Inspection & Maintenance AI", "description": "Computer vision for aircraft inspection: train models on your own imagery for surface defects, worn components and runway debris, each traceable to its data."},
+  "hero": {"crumb": "Industries / Aerospace", "title": "Computer vision for aircraft inspection", "lede": "Surface defects, worn components, debris on the runway. Train inspection models on your own imagery, trace every one back to its data, and run them where your data has to stay", "imageAlt": "Picsellia grid of aerial images of military and civil aircraft on aprons and runways", "secondary": "See Picsellia Platform"},
+  "cases": {"title": "Inspection use cases in aerospace", "lede": "Your inspectors define what a finding is. The models learn from their labels, and every new type of finding becomes a new model version",
+    "surface": {"title": "Aircraft surface inspection", "body": "Dents, scratches, corrosion and paint damage, found in drone and handheld images of the airframe"},
+    "wear": {"title": "Component wear", "body": "Blades, seals and panels compared from one check to the next, so wear is caught before it becomes a finding"},
+    "fod": {"title": "Foreign object debris", "body": "Bolts, fragments and tools on runways and aprons, detected before they meet a tire or an engine", "tag": "FOD"},
+    "assembly": {"title": "Assembly verification", "body": "Fasteners, harnesses and parts checked against the reference at each assembly step"}},
+  "trace": {"title": "Every finding traced back to its data", "lede": "When an auditor asks why the model flagged a panel, the answer is one click away: the image, who labeled it, the dataset version, the training run and the model version",
+    "image": {"k": "Image", "v": "IMG_0412.tif", "n": "Drone pass, hangar 3"},
+    "label": {"k": "Label", "v": "corrosion", "n": "By a certified inspector, with date"},
+    "dataset": {"k": "Dataset", "v": "fuselage-v12", "n": "Locked"},
+    "experiment": {"k": "Experiment", "v": "run-48", "n": "Parameters, metrics, logs"},
+    "model": {"k": "Model", "v": "v7", "n": "In production"},
+    "prediction": {"k": "Prediction", "v": "finding #2291", "n": "Reviewed by an inspector"}},
+  "story": {"imageAlt": "Landing gear on a runway", "kicker": "In the field · Aircraft landing navigation", "title": "20+ engineers on the same data and models", "body": "A navigation team trained models on 50 million simulation points, with every dataset and every run shared in one place"},
+  "hosting": {"title": "Hosting options for aerospace data", "link": "Security and compliance",
+    "eu": {"title": "Hosting in an EU region", "body": "Managed by Picsellia, updates applied for you"},
+    "infra": {"title": "On your infrastructure", "body": "In your data center or your own cloud account"},
+    "air": {"title": "Air-gapped", "body": "A complete offline installation, delivered on secure media"}},
+  "faq": {"title": "Aerospace questions", "items": [
+    {"question": "How does Picsellia support computer vision in aerospace?", "answer": "Aerospace teams use Picsellia to store their inspection imagery, label it with their inspectors, train and version inspection models, and monitor them in production, with every model traced back to its data"},
+    {"question": "Which aerospace inspections can Picsellia handle?", "answer": "Aircraft surface inspection, component wear analysis, foreign object debris detection and assembly verification, among others. Picsellia has no generic model: you train it on your own findings"},
+    {"question": "How does Picsellia keep inspection models auditable?", "answer": "Every dataset is versioned, every training run is tracked with its parameters and metrics, and every model version points to the dataset it learned from"},
+    {"question": "Can Picsellia run on-prem or air-gapped?", "answer": "Yes. Picsellia runs in an EU region, on your own infrastructure, or as a complete offline installation delivered on secure media"},
+    {"question": "Can we use drone imagery and very large images?", "answer": "Yes. Images and video from drones, handheld cameras and fixed cameras land in the same data lake. Very large images are viewed with tiling, enabled on request"}]},
+  "cta": {"title": "Bring one inspection and a sample of your imagery", "lede": "We look at it with your inspectors and write the success criteria of a pilot before it starts"}
+}}

@@ -20,7 +20,7 @@ export function organizationJsonLd(locale?: string) {
       "https://www.youtube.com/@picselliahq",
     ],
     description:
-      "The complete MLOps platform for computer vision. Build, deploy, and monitor vision AI applications at scale.",
+      "Picsellia runs computer vision for industrial teams: store and label images, train, deploy and monitor models in SaaS, your cloud or on-prem.",
     inLanguage: toInLanguage(locale),
   };
 }
@@ -50,7 +50,7 @@ export function articleJsonLd(post: BlogPost, slug: string, locale?: string) {
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${BASE_URL}/post/${slug}`,
+      "@id": `${BASE_URL}/blog/${slug}`,
     },
     inLanguage: toInLanguage(locale),
   };
@@ -118,6 +118,85 @@ export function webPageJsonLd(url: string, dateModified: string, locale?: string
   };
 }
 
+export type FounderInput = { id: string; name: string; jobTitle: string; image?: string };
+
+function founderId(id: string) {
+  return `${BASE_URL}/about-us#${id}`;
+}
+
+/**
+ * Person entity for a founder named on /about-us. `id` builds a stable @id so
+ * the Organization's `founder` list can reference the same node.
+ */
+export function founderPersonJsonLd(founder: FounderInput, locale?: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": founderId(founder.id),
+    name: founder.name,
+    jobTitle: founder.jobTitle,
+    image: founder.image ? `${BASE_URL}${founder.image}` : undefined,
+    worksFor: { "@type": "Organization", name: "Picsellia", url: BASE_URL },
+    inLanguage: toInLanguage(locale),
+  };
+}
+
+/**
+ * The shared Organization schema extended with founding facts stated on
+ * /about-us (founding date and founders).
+ */
+export function aboutOrganizationJsonLd(
+  { foundingDate, founders }: { foundingDate: string; founders: FounderInput[] },
+  locale?: string,
+) {
+  return {
+    ...organizationJsonLd(locale),
+    foundingDate,
+    founder: founders.map((f) => ({
+      "@type": "Person",
+      "@id": founderId(f.id),
+      name: f.name,
+      jobTitle: f.jobTitle,
+    })),
+  };
+}
+
+/**
+ * Article schema for a customer case study page (no blog frontmatter).
+ * `about` names the customer organization.
+ */
+export function caseStudyJsonLd(
+  {
+    url,
+    headline,
+    description,
+    customer,
+    image,
+    dateModified,
+  }: { url: string; headline: string; description: string; customer: string; image: string; dateModified: string },
+  locale?: string,
+) {
+  const publisher = {
+    "@type": "Organization",
+    name: "Picsellia",
+    url: BASE_URL,
+    logo: { "@type": "ImageObject", url: `${BASE_URL}/icon.svg` },
+  };
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline,
+    description,
+    about: { "@type": "Organization", name: customer },
+    image: `${BASE_URL}${image}`,
+    dateModified,
+    author: publisher,
+    publisher,
+    mainEntityOfPage: { "@type": "WebPage", "@id": `${BASE_URL}${url}` },
+    inLanguage: toInLanguage(locale),
+  };
+}
+
 export function itemListJsonLd(
   items: { name: string; description?: string; url: string }[],
   locale?: string,
@@ -137,18 +216,22 @@ export function itemListJsonLd(
 }
 
 /**
- * Service + OfferCatalog for the pricing page. Deliberately omits a fixed
- * `price` on each Offer — Picsellia's modules are usage-based, so a single
- * price would misrepresent the offer rather than satisfy the schema.
+ * Service + OfferCatalog for the pricing page. Picsellia is sold on a quote
+ * (modules, users by role, data volume, deployment), so the offers carry no
+ * price, currency or unit: the page shows no figure to mirror.
  */
 export function pricingServiceJsonLd(
+  service: { name: string; description: string; url: string },
   modules: { name: string; description: string }[],
   locale?: string,
 ) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "MLOps Platform",
+    name: service.name,
+    description: service.description,
+    url: `${BASE_URL}${service.url}`,
+    serviceType: "Computer vision platform",
     provider: {
       "@type": "Organization",
       name: "Picsellia",
@@ -157,18 +240,13 @@ export function pricingServiceJsonLd(
     areaServed: "Worldwide",
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Picsellia Platform Modules",
+      name: "Picsellia Platform modules",
       itemListElement: modules.map((module) => ({
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
           name: module.name,
           description: module.description,
-        },
-        priceSpecification: {
-          "@type": "UnitPriceSpecification",
-          priceCurrency: "EUR",
-          unitText: "usage-based",
         },
       })),
     },
@@ -194,16 +272,10 @@ export function softwareApplicationJsonLd(
     url: overrides?.url ? `${BASE_URL}${overrides.url}` : BASE_URL,
     description:
       overrides?.description ??
-      "The complete MLOps platform for computer vision. Manage data, train models, deploy to production, and monitor performance — all in one workspace.",
+      "Picsellia runs computer vision for industrial teams: store and label images, train, deploy and monitor models in SaaS, your cloud or on-prem.",
     author: {
       "@type": "Organization",
       name: "Picsellia",
-    },
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "EUR",
-      description: "14-day free trial, no credit card required",
     },
     featureList: overrides?.featureList ?? [
       "Data Management & Versioning",

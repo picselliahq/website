@@ -223,7 +223,18 @@ export const routing = defineRouting({
       fr: '/merci-tarifs',
     },
 
-    // Security redirects to enterprise, but keep if needed
+    // Website v2 routes
+    '/use': { en: '/use', fr: '/use' },
+    '/use/pharma': { en: '/use/pharma', fr: '/use/pharma' },
+    '/use/logistics': { en: '/use/logistics', fr: '/use/logistique' },
+    '/use/automotive': { en: '/use/automotive', fr: '/use/automobile' },
+    '/data-engine': { en: '/data-engine', fr: '/data-engine' },
+    '/data-model': { en: '/data-model', fr: '/data-model' },
+    '/ai-factory': { en: '/ai-factory', fr: '/ai-factory' },
+    '/reliability-engine': { en: '/reliability-engine', fr: '/reliability-engine' },
+    '/developers': { en: '/developers', fr: '/developpeurs' },
+    '/blog/category/[slug]': { en: '/blog/category/[slug]', fr: '/blog/categorie/[slug]' },
+    // Security
     '/security': {
       en: '/security',
       fr: '/securite',

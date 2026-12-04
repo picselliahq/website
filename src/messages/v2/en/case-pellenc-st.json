@@ -1,0 +1,45 @@
+{
+  "v2_case_pellenc_st": {
+    "meta": { "description": "Pellenc ST builds AI waste sorting machines, 2,500+ in 40+ countries. It brought model development in-house and cut time to model from 6 to 9 months to about 1" },
+    "bc": { "customers": "Customers", "current": "Pellenc ST" },
+    "h1": "Pellenc ST brought model development in-house and cut time to model from 6 to 9 months to about one",
+    "facts": {
+      "industryLabel": "Industry", "industry": "Waste sorting machines",
+      "fleetLabel": "Fleet", "fleet": "2,500+ machines in 40+ countries",
+      "usesLabel": "Uses", "uses": "Data Engine, AI Factory, Reliability Engine"
+    },
+    "band": { "alt": "A sorting line in a recycling plant", "caption": "Optical sorting machines, retrained on new materials in about a month" },
+    "results": {
+      "title": "Before and after Picsellia",
+      "chartLabel": "Time to a new model, in months",
+      "before": "Before", "with": "With Picsellia",
+      "beforeValue": "6 to 9 months", "withValue": "About 1 month",
+      "rows": {
+        "time": { "label": "Time to a new model", "before": "6 to 9 months", "after": "About 1 month" },
+        "annotation": { "label": "Annotation", "before": "About 1 month", "after": "2 weeks" },
+        "acquisition": { "label": "Data acquisition", "before": "1 to 2 months", "after": "3 to 4 days" },
+        "deployment": { "label": "Deployment", "before": "Baseline", "after": "4x faster" }
+      }
+    },
+    "challenge": {
+      "title": "The challenge",
+      "imgAlt": "Bottles and packaging moving on a sorting line",
+      "p1": "Pellenc ST's customers, among them Paprec, Veolia and Suez, asked for sorting that regular sensors cannot do: silicone cartridges, a cleaner split between paper and cardboard. Each request needed a new vision model, running in real time on the machine",
+      "p2": "Model development depended on an external partner. A new model took 6 to 9 months, and annotation alone about a month"
+    },
+    "changed": {
+      "title": "What changed",
+      "p1": "The team moved its data, datasets and experiments onto Picsellia. Annotation runs as campaigns with AI pre-annotation. Models are deployed to the machines and monitored from the same place, and Picsellia connects to the Airflow and MLflow setup they already had",
+      "p2": "Retraining and deployment now happen in-house, without an external dependency"
+    },
+    "quote": { "text": "\"Using Picsellia has changed how we develop, monitor, and deploy our models.\"", "author": "Kévin Alazet, Product Owner AI, Pellenc ST" },
+    "uses": {
+      "title": "What they use",
+      "cta": "See the module",
+      "dataEngine": { "name": "Data Engine", "desc": "Data lake, labeling with pre-annotation, campaigns", "alt": "Data Engine screen" },
+      "aiFactory": { "name": "AI Factory", "desc": "Experiment tracking, training pipelines with Airflow and MLflow", "alt": "AI Factory screen" },
+      "reliability": { "name": "Reliability Engine", "desc": "Deployment to the machines and monitoring", "alt": "Reliability Engine screen" }
+    },
+    "cta": { "title": "Bring model development in-house" }
+  }
+}

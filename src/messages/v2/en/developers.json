@@ -1,0 +1,50 @@
+{
+  "v2_developers": {
+    "metadata": {
+      "title": "Developer Hub",
+      "description": "Picsellia for developers: Python SDK, REST API, storage connectors and webhooks. Everything you can do in the app is available from code, with guides to start."
+    },
+    "breadcrumb": "Developers",
+    "hero": {
+      "eyebrow": "Developer Hub",
+      "title": "Picsellia SDK, API and developer guides",
+      "lede": "Python SDK, REST API, storage connectors and webhooks. Everything in the app is available from code",
+      "docs": "Read the docs",
+      "free": "Try it free",
+      "file": "quickstart.py",
+      "lang": "Python SDK"
+    },
+    "resources": {
+      "title": "SDK, API, connectors and webhooks",
+      "items": [
+        { "title": "Documentation", "body": "Concepts, guides and every screen explained" },
+        { "title": "Python SDK and API", "body": "Client reference, recipes and the REST API behind them" },
+        { "title": "Storage connectors", "body": "Amazon S3, Google Cloud Storage, Azure Blob" },
+        { "title": "Training integrations", "body": "Log from your own scripts, or plug MLflow in" },
+        { "title": "Custom processings", "body": "Your own Docker scripts on datasets and models" },
+        { "title": "Webhooks", "body": "Notifications when data, datasets or deployments change" }
+      ]
+    },
+    "guides": {
+      "title": "Guides",
+      "lede": "Written by the engineers who built the platform",
+      "read": "Read the guide",
+      "items": [
+        "Connect Picsellia to your own cloud storage",
+        "Integrate Picsellia into your training scripts",
+        "Bring an existing model to Picsellia",
+        "Monitor a model that runs outside Picsellia",
+        "Evaluate a detection model",
+        "Use MLflow with Picsellia"
+      ]
+    },
+    "free": {
+      "stat": "6,000",
+      "statLabel": "free images, one seat",
+      "title": "Try the Data Engine on your own data",
+      "lede": "Data lake, embedding search, dataset versions and labeling. Enough to audit a real dataset before you talk to anyone",
+      "start": "Start free",
+      "included": "See what's included"
+    }
+  }
+}

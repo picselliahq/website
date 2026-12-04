@@ -1,0 +1,50 @@
+{
+  "v2_contact": {
+    "meta": {
+      "title": "Talk to an engineer",
+      "description": "Talk to a Picsellia computer vision engineer. Tell us your constraints and we answer with what's possible, what it takes and how to prove it on your own data."
+    },
+    "breadcrumb": "Contact",
+    "hero": {
+      "title": "Talk to a computer vision engineer",
+      "lede": "Tell us your constraints. We answer with what's possible, what it takes and how to prove it on your own data",
+      "steps": [
+        { "title": "An engineer reads it", "body": "Your message goes to someone who builds computer vision systems, not to a lead queue" },
+        { "title": "A first call on your constraints", "body": "Your data, your volumes, where the system has to run and what success looks like. Thirty minutes" },
+        { "title": "A written proposal", "body": "If there is a fit: scope, success criteria and timeline for a pilot on your own data" }
+      ],
+      "bookPrompt": "Prefer to pick a time?",
+      "bookLink": "Book 30 minutes"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Work email",
+      "emailPlaceholder": "you@company.com",
+      "company": "Company",
+      "role": "Role",
+      "rolePlaceholder": "Head of AI, plant manager…",
+      "product": "What are you looking at?",
+      "productOptions": ["Picsellia Platform", "Picsellia Use", "Not sure yet"],
+      "hosting": "Where does your data have to stay?",
+      "hostingOptions": ["EU cloud", "Your cloud", "On-prem", "Not sure yet"],
+      "constraints": "What makes it hard? Pick any",
+      "constraintOptions": ["No image can leave the plant", "Rare defects", "Lots of unlabeled footage", "Works in the lab, not on the line", "Many camera models", "Must run on our servers", "Audit and traceability"],
+      "message": "Anything else we should know?",
+      "messagePlaceholder": "The use case, the volume of images or cameras, a deadline",
+      "submit": "Send to an engineer",
+      "footnote": "No data needed for the first call"
+    },
+    "logos": {
+      "title": "Teams in production with Picsellia",
+      "aside": "European company · ISO 27001:2022 · EU hosting, on-prem on request"
+    },
+    "other": {
+      "title": "Other ways to start",
+      "cards": [
+        { "title": "Try the free tier", "body": "The Data Engine is free up to 6,000 images", "cta": "Start free" },
+        { "title": "Build with the SDK and API", "body": "SDK, API, guides and integrations", "cta": "Developer Hub" },
+        { "title": "Review our security", "body": "Hosting, certifications and the documents procurement asks for", "cta": "How we engage" }
+      ]
+    }
+  }
+}

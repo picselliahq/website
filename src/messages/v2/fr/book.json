@@ -1,0 +1,45 @@
+{
+  "v2_book": {
+    "meta": {
+      "title": "Réservez 30 minutes avec un ingénieur",
+      "description": "Réservez 30 minutes avec un ingénieur Picsellia. Venez avec votre cas d'usage et vos contraintes, et repartez en sachant ce qui est possible et comment le prouver sur vos propres données."
+    },
+    "hero": {
+      "title": "Réservez 30 minutes avec un ingénieur",
+      "lede": "Venez avec votre cas d'usage et vos contraintes. Vous repartez de l'appel en sachant ce qui est possible, ce que cela demande et comment le prouver sur vos propres données",
+      "points": ["Aucune donnée nécessaire pour le premier appel", "Un ingénieur présent dès la première minute", "Un suivi écrit si le projet s'y prête"]
+    },
+    "card": {
+      "altThibaut": "Thibaut Lucas",
+      "altPierre": "Pierre-Nicolas Tiffreau",
+      "title": "Appel d'introduction avec un ingénieur",
+      "meta": "30 minutes · Google Meet",
+      "month": "Décembre 2026",
+      "days": ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."],
+      "day": "Mercredi 9",
+      "slots": ["09:30", "11:00", "14:00", "16:30"],
+      "tz": "Horaires affichés dans votre fuseau horaire",
+      "pick": "Choisir un horaire"
+    },
+    "steps": {
+      "title": "Le déroulé des 30 minutes",
+      "lede": "Toujours la même structure, pour que personne ne perde son créneau",
+      "items": [
+        { "time": "5 min", "title": "Votre contexte", "body": "La ligne, le site ou le programme, et la décision à prendre" },
+        { "time": "15 min", "title": "Vos données et vos contraintes", "body": "Volumes, caméras et capteurs, où le système doit tourner, qui annote aujourd'hui" },
+        { "time": "10 min", "title": "À quoi ressemblerait un pilote", "body": "Périmètre, critères de succès et prochaine étape, ou un non clair si Picsellia n'est pas la bonne solution" }
+      ]
+    },
+    "team": {
+      "title": "Avec qui vous allez parler",
+      "lede": "Les appels sont pris par les personnes qui construisent la plateforme. Si votre question demande un spécialiste, il rejoint le suivi",
+      "people": [
+        { "name": "Thibaut Lucas", "role": "CEO et cofondateur", "alt": "Portrait de Thibaut Lucas", "img": "/v2/img/portrait-of-thibaut-lucas.webp" },
+        { "name": "Pierre-Nicolas Tiffreau", "role": "CTO et cofondateur", "alt": "Portrait de Pierre-Nicolas Tiffreau", "img": "/v2/img/portrait-of-pierre-nicolas-tiffreau.webp" }
+      ],
+      "usefulTitle": "Utile à avoir, jamais obligatoire",
+      "useful": ["Quelques images ou un court clip, si vous pouvez les partager", "Des ordres de grandeur\u00a0: images par jour, caméras, sites", "Où les données doivent rester\u00a0: EU cloud, votre cloud ou on-prem"],
+      "write": "Vous préférez écrire d'abord\u00a0? Envoyez-nous un message"
+    }
+  }
+}

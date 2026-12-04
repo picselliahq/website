@@ -1,0 +1,68 @@
+{
+  "v2_labeling": {
+    "meta": {
+      "title": "Labeling tool",
+      "description": "AI-assisted image annotation for boxes, polygons, masks, keypoints and video, checked by your reviewers and versioned with every image"
+    },
+    "hero": {
+      "imageAlt": "Picsellia labeling studio on a land cover segmentation: water bodies, agricultural land and urban land drawn as masks, with the attributes of the asset and of each shape in the side panel",
+      "bcPlatform": "Platform",
+      "bcDataEngine": "Data Engine",
+      "bcCurrent": "Labeling tool",
+      "title": "Labeling that lives in your data lake",
+      "lede": "AI-assisted image annotation for boxes, polygons, masks, keypoints and video, checked by your reviewers and versioned with every image"
+    },
+    "types": {
+      "title": "Annotation types and data formats",
+      "classification": "Classification",
+      "box": "Bounding box",
+      "polygon": "Polygon",
+      "mask": "Mask",
+      "point": "Point",
+      "line": "Line",
+      "keypoints": "Keypoints",
+      "formats": "On images, video, satellite imagery, medical scans and multispectral data, projections such as infrared included"
+    },
+    "ai": {
+      "imageAlt": "Screen recording: one example box drawn on a field of a satellite image, then the AI model finds and outlines every similar field in the image",
+      "title": "Labels from one example, a few clicks or a text prompt",
+      "lede": "AI-assisted labeling: draw one example, click a few points or type what you're looking for. Boxes, polygons and masks come back ready to correct and approve. Or pre-label with your own trained models",
+      "r1": "Click a few points", "r1v": "one object, one mask",
+      "r2": "Draw one example", "r2v": "every similar object in the image",
+      "r3": "Pick a label", "r3v": "every instance of it",
+      "r4": "Type what you're looking for", "r4v": "\"cracked insulator\", \"open carton\""
+    },
+    "pair": {
+      "masks": "Masks, refined by brush and pencil",
+      "masksAlt": "Screen recording: an agricultural field mask selected, then its edge refined with the brush",
+      "video": "Video, interpolated between keyframes",
+      "videoAlt": "Screen recording: a container tracked across a port video, its box adjusted at keyframes on the timeline and interpolated between them"
+    },
+    "review": {
+      "title": "Review in the same tool, then lock it",
+      "lede": "Accept or reject each image. Accepted labels are locked, and every change keeps its author and date",
+      "imageAlt": "Screen recording: from the campaign task list, a reviewer opens a task, draws a zone on the image, opens an issue on it, then sends the task back to rework",
+      "campTitle": "Campaigns for large teams",
+      "campBody": "Chain annotation and review steps with their own sample rates. Pin an issue on a zone of the image and send it back for rework: an asset cannot be marked done while an issue is open. External annotators join as Labelers and only see their tasks",
+      "issueAlt": "An issue raised on a zone of a satellite image: the zone is outlined on the image, with the issue thread and the list of open issues in the side panel"
+    },
+    "keys": {
+      "title": "Keyboard shortcuts for full-time annotators",
+      "lede": "Every shortcut can be remapped",
+      "draw": "Draw", "select": "Select", "close": "Close the shape", "save": "Save", "pan": "Pan",
+      "next": "Next / previous asset", "copy": "Copy / paste a shape", "delete": "Delete shape"
+    },
+    "faq": {
+      "title": "Labeling questions",
+      "q1": "Can we use the labeling tool on its own?",
+      "a1": "Yes. Connect your data, label and export. If you add training or deployment later, your labels and their history are already there",
+      "q2": "Which shapes are supported?",
+      "a2": "Classification, bounding boxes, polygons, masks, points, lines and keypoints with skeletons, on images, video, satellite, medical and multispectral data",
+      "q3": "Can we import our existing annotations?",
+      "a3": "Yes. COCO, Pascal VOC, YOLO and ViaLabel imports, and COCO, YOLO, Pascal VOC and semantic mask exports",
+      "q4": "How does review work with a large team?",
+      "a4": "Each campaign has its own review steps. Rejected work goes back to its annotator with an issue on the image, and accepted labels are locked"
+    },
+    "cta": { "title": "Send us a dataset you struggle to label" }
+  }
+}

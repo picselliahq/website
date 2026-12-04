@@ -1,0 +1,29 @@
+{
+  "v2_blog_post": {
+    "breadcrumbBlog": "Blog",
+
+    "updated": "Mis à jour",
+    "toc": "Sur cette page",
+    "aside": {
+      "badge": "Picsellia Platform",
+      "title": "Vous construisez de la détection d'anomalies pour votre ligne\u00a0?",
+      "lede": "Apportez un échantillon de vos images. Un ingénieur les examine avec vous",
+      "cta": "Parler à un ingénieur",
+      "secondary": "Picsellia pour l'industrie manufacturière"
+    },
+    "keepReading": {
+      "title": "Pour continuer la lecture",
+      "all": "Tous les articles"
+    },
+    "newsletter": {
+      "title": "La newsletter Picsellia",
+      "lede": "Recevez les derniers articles sur la computer vision, le MLOps et l'IA directement dans votre boîte mail.",
+      "label": "E-mail professionnel",
+      "placeholder": "vous@entreprise.com",
+      "submit": "S'abonner",
+      "submitting": "Inscription...",
+      "success": "Merci de votre inscription.",
+      "error": "Un problème est survenu. Veuillez réessayer."
+    }
+  }
+}
