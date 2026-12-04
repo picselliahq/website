@@ -34,7 +34,7 @@
       "s2": {
         "title": "A rule fires",
         "text": "Rules watch the deployment's metrics, like average latency above 1,000 ms, and tell you when one is crossed",
-        "alt": "Alert rule with key avg_latency, greater than 1000 ms"
+        "alt": "Chart of ap_50_95 over time for the champion and shadow models, with the value 0.90 at the selected point"
       },
       "s3": {
         "title": "Your experts look at the frames",

@@ -177,10 +177,10 @@ export default async function ReliabilityEnginePage({ params }: { params: Promis
           <div className="flex flex-col gap-12 md:flex-row-reverse md:items-center md:gap-20">
             <div className="min-w-0 md:flex-[1.1]">
               <Image
-                src="/v2/img/alert-rule-with-key-avg-latency-greater-.webp"
+                src="/v2/img/reliability-ap-50-95-champion-vs-shadow.webp"
                 alt={t("steps.s2.alt")}
-                width={869}
-                height={536}
+                width={900}
+                height={394}
                 sizes="(min-width:768px) 640px, 100vw"
                 className="block h-auto w-full rounded-md border border-[#2A2A2A]"
               />
