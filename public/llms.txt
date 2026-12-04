@@ -62,7 +62,6 @@ Picsellia is a European company, ISO 27001:2022 certified. Hosting in an EU regi
 ## Blog
 
 - [Blog](https://www.picsellia.com/blog): Practical guides on computer vision, MLOps workflows and building production AI, written by the Picsellia team
-- [White papers](https://www.picsellia.com/white-papers)
 - [MLOps for Computer Vision: The Complete Guide](https://www.picsellia.com/blog/mlops-for-computer-vision-complete-guide)
 - [Roboflow Alternatives for Enterprise Computer Vision Teams](https://www.picsellia.com/blog/roboflow-alternatives-for-enterprise-computer-vision-teams)
 - [Learn Computer Vision: Beginner's Guide](https://www.picsellia.com/blog/resources-computer-vision-beginner-guide)

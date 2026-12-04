@@ -45,6 +45,10 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // White papers are hidden for now: temporary redirect to the blog.
+      // Remove these two entries (and restore the nav link) to bring the page back.
+      { source: '/white-papers', destination: '/blog', permanent: false },
+      { source: '/fr/livres-blancs', destination: '/fr/blog', permanent: false },
       // Legacy Webflow blog URLs redirect to new blog paths
       // Individual post redirects are handled by /post/[slug]/page.tsx
       // Website v2: retired pages, permanent for every locale

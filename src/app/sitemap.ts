@@ -151,7 +151,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/compare/labelbox" },
     { path: "/blog" },
     { path: "/faq" },
-    { path: "/white-papers" },
     { path: "/privacy" },
     { path: "/cookies" },
   ];
