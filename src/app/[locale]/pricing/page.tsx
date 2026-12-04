@@ -49,7 +49,12 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
   const pilotRows = t.raw("pilot.rows") as Pair[];
   const procurement = t.raw("procurement.items") as string[];
   const faqs = t.raw("faq.items") as Faq[];
-  const opts = (k: string) => (t.raw(k) as string[]).map((v) => ({ value: v, label: v }));
+  // The lead message sent to the sales team stays in English, whatever the page language.
+  const te = locale === "en" ? t : await getTranslations({ locale: "en", namespace: "v2_pricing" });
+  const opts = (k: string) => {
+    const en = te.raw(k) as string[];
+    return (t.raw(k) as string[]).map((v, i) => ({ value: v, label: v, sendLabel: en[i] ?? v }));
+  };
 
   const parts = [
     { key: "modules", img: "/v2/img/img-38.webp", w: 52, op: "+" },
@@ -241,9 +246,9 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
           fields={[
             { name: "email", label: t("form.email"), type: "email", placeholder: "you@company.com", required: true, autoComplete: "email" },
             { name: "company", label: t("form.company"), required: true, autoComplete: "organization" },
-            { name: "product", label: t("form.product"), type: "select", width: "half", options: opts("form.productOptions") },
-            { name: "hosting", label: t("form.hosting"), type: "select", width: "half", options: opts("form.hostingOptions") },
-            { name: "volume", label: t("form.volume"), type: "select", options: opts("form.volumeOptions") },
+            { name: "product", label: t("form.product"), sendLabel: te("form.product"), type: "select", width: "half", options: opts("form.productOptions") },
+            { name: "hosting", label: t("form.hosting"), sendLabel: te("form.hosting"), type: "select", width: "half", options: opts("form.hostingOptions") },
+            { name: "volume", label: t("form.volume"), sendLabel: te("form.volume"), type: "select", options: opts("form.volumeOptions") },
           ]}
         />
       </Section>

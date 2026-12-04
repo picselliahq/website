@@ -24,7 +24,14 @@ const choiceCls =
 const chipCls =
   "flex cursor-pointer items-center gap-2 rounded-full border border-paper-line px-3.5 py-2 text-sm text-ink-800 has-[:checked]:border-ink-800 has-[:checked]:bg-paper-100";
 
-export default function ContactForm({ defaultProduct = 0 }: { defaultProduct?: number }) {
+type Crm = {
+  labels: { product: string; hosting: string; constraints: string };
+  productOptions: string[];
+  hostingOptions: string[];
+  constraintOptions: string[];
+};
+
+export default function ContactForm({ defaultProduct = 0, crm }: { defaultProduct?: number; crm?: Crm }) {
   const t = useTranslations("v2_contact.form");
   const tc = useTranslations("v2_common");
   const router = useRouter();
@@ -40,7 +47,14 @@ export default function ContactForm({ defaultProduct = 0 }: { defaultProduct?: n
     const fd = new FormData(e.currentTarget);
     const get = (k: string) => String(fd.get(k) ?? "").trim();
     const [first, ...rest] = get("name").split(/\s+/);
-    const constraints = fd.getAll("constraints").map(String);
+    // What the sales team receives is always the English text, whatever the page language.
+    const toEn = (shown: string[], english: string[] | undefined, v: string) => {
+      const i = shown.indexOf(v);
+      return english && i >= 0 ? english[i] ?? v : v;
+    };
+    const product = toEn(productOptions, crm?.productOptions, get("product"));
+    const hosting = toEn(hostingOptions, crm?.hostingOptions, get("hosting"));
+    const constraints = fd.getAll("constraints").map((c) => toEn(constraintOptions, crm?.constraintOptions, String(c)));
     const company = get("company") || "-";
     const payload = {
       firstName: first ?? "",
@@ -51,9 +65,9 @@ export default function ContactForm({ defaultProduct = 0 }: { defaultProduct?: n
       phone: "",
       message: [
         get("message"),
-        `${t("product")}: ${get("product")}`,
-        `${t("hosting")}: ${get("hosting")}`,
-        constraints.length ? `${t("constraints")}: ${constraints.join(", ")}` : "",
+        `${crm?.labels.product ?? t("product")}: ${product}`,
+        `${crm?.labels.hosting ?? t("hosting")}: ${hosting}`,
+        constraints.length ? `${crm?.labels.constraints ?? t("constraints")}: ${constraints.join(", ")}` : "",
       ]
         .filter(Boolean)
         .join("\n"),
@@ -83,8 +97,8 @@ export default function ContactForm({ defaultProduct = 0 }: { defaultProduct?: n
         page: "contact",
         section: "form",
         form: "contact",
-        product: get("product"),
-        hosting: get("hosting"),
+        product,
+        hosting,
         company,
         last_touch_channel: attribution.last?.channel,
       });

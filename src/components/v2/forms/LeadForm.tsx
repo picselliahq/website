@@ -29,7 +29,9 @@ export type LeadField = {
   placeholder?: string;
   required?: boolean;
   /** For type="select". */
-  options?: { value: string; label: string }[];
+  options?: { value: string; label: string; sendLabel?: string }[];
+  /** English label and option text sent to the CRM when the page is shown in another language. */
+  sendLabel?: string;
   defaultValue?: string;
   /** "half" puts two fields on one row from sm up. */
   width?: "full" | "half";
@@ -97,8 +99,9 @@ export default function LeadForm({
       } else if (API_FIELDS.has(f.name)) {
         payload[f.name] = v;
       } else {
-        const label = f.type === "select" ? f.options?.find((o) => o.value === v)?.label ?? v : v;
-        extra.push(`${f.label}: ${label}`);
+        const option = f.type === "select" ? f.options?.find((o) => o.value === v) : undefined;
+        const label = option ? option.sendLabel ?? option.label : v;
+        extra.push(`${f.sendLabel ?? f.label}: ${label}`);
       }
     }
     if (!payload.lastName && payload.firstName) payload.lastName = "-";

@@ -32,6 +32,14 @@ export default async function ContactPage({
   const t = await getTranslations("v2_contact");
   const steps = t.raw("hero.steps") as { title: string; body: string }[];
   const cards = t.raw("other.cards") as { title: string; body: string; cta: string }[];
+  // The lead message sent to the sales team stays in English, whatever the page language.
+  const te = locale === "en" ? t : await getTranslations({ locale: "en", namespace: "v2_contact" });
+  const crm = {
+    labels: { product: te("form.product"), hosting: te("form.hosting"), constraints: te("form.constraints") },
+    productOptions: te.raw("form.productOptions") as string[],
+    hostingOptions: te.raw("form.hostingOptions") as string[],
+    constraintOptions: te.raw("form.constraintOptions") as string[],
+  };
 
   return (
     <>
@@ -68,7 +76,7 @@ export default async function ContactPage({
               </SmartLink>
             </div>
           </div>
-          <ContactForm defaultProduct={topic === "use" ? 1 : 0} />
+          <ContactForm defaultProduct={topic === "use" ? 1 : 0} crm={crm} />
         </div>
       </section>
 
