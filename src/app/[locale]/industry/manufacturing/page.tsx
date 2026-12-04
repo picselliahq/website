@@ -57,31 +57,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
 }
 
-function LineDiagram({ label, stations }: { label: string; stations: string[] }) {
-  return (
-    <div className="overflow-x-auto">
-      <svg viewBox="0 0 1200 300" role="img" aria-label={label} className="block w-full min-w-[640px]">
-        <line x1="40" y1="200" x2="1160" y2="200" className="stroke-ink-line-2" strokeWidth={10} strokeLinecap="round" />
-        {stations.map((name, i) => {
-          const cx0 = 120 + i * 240;
-          const active = i === 2;
-          const stroke = active ? "stroke-accent" : "stroke-grey-500";
-          return (
-            <g key={name}>
-              <rect x={cx0 - 50} y="150" width="100" height="36" rx="4" className={cx("fill-ink-750", stroke)} strokeWidth={active ? 2 : 1} />
-              <path d={`M${cx0 - 14} 60 h28 v18 h-28 z M${cx0 + 14} 64 l12 -6 v24 l-12 -6 z`} className={stroke} fill="none" strokeWidth={2} />
-              <path d={`M${cx0} 82 L${cx0 - 46} 148 M${cx0} 82 L${cx0 + 46} 148`} className={stroke} strokeWidth={1} strokeDasharray="4 4" opacity={0.7} />
-              <text x={cx0} y="250" textAnchor="middle" fontSize={17} className={active ? "fill-white" : "fill-grey-400"}>
-                {name}
-              </text>
-            </g>
-          );
-        })}
-      </svg>
-    </div>
-  );
-}
-
 export default async function ManufacturingPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -89,7 +64,6 @@ export default async function ManufacturingPage({ params }: { params: Promise<{ 
   const faqs = t.raw("faq.items") as { question: string; answer: string }[];
   const stations = t.raw("stations.items") as { step: string; title: string; body: string; alt: string; tag: string }[];
   const constraints = t.raw("constraints.items") as { title: string; body: string }[];
-  const diagram = t.raw("hero.stations") as string[];
   const badge = (p: "platform" | "use", tone: "light" | "dark" = "dark") => (
     <ProductBadge product={p} label={t(`badge.${p}`)} tone={tone} />
   );
@@ -101,22 +75,28 @@ export default async function ManufacturingPage({ params }: { params: Promise<{ 
       <JsonLd data={webPageJsonLd("/industry/manufacturing", PAGE_LAST_UPDATED, locale)} />
 
       {/* Hero */}
-      <section className="bg-ink-900 pt-nav text-white">
-        <div className="mx-auto flex max-w-site flex-col gap-[72px] px-5 pb-20 pt-16 md:px-10 md:pb-28 md:pt-20">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:gap-16">
-            <div className="flex flex-col gap-6 lg:flex-[1.3]">
-              <p className="text-sm font-medium text-grey-400">{t("hero.kicker")}</p>
-              <h1 className="text-[46px] font-semibold leading-[0.97] tracking-[-0.04em] md:text-[6vw] xl:text-[88px]">{t("hero.title")}</h1>
-            </div>
-            <div className="flex flex-col gap-[22px] lg:flex-1">
-              <p className="text-[17px] leading-relaxed text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
-              <div className="flex flex-wrap gap-3">
-                <ButtonLink href="/contact" track={{ event: "cta_talk_to_engineer", page: PAGE, section: "hero" }}>{t("hero.cta")}</ButtonLink>
-                <ButtonLink href="/contact?topic=use" variant="secondary" theme="dark" track={{ event: "cta_book_diagnostic", page: PAGE, section: "hero" }}>{t("hero.diagnostic")}</ButtonLink>
-              </div>
+      <section className="relative flex min-h-[640px] flex-col justify-end overflow-hidden bg-ink-900 pt-nav text-white md:min-h-[760px] lg:min-h-[880px]">
+        <Image
+          src="/v2/img/manufacturing-pcb-assets-grid-hero.webp"
+          alt={t("hero.imageAlt")}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-top"
+        />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <div className="relative mx-auto flex w-full max-w-site flex-col gap-6 px-5 pb-16 pt-16 md:px-10 md:pb-24 md:pt-20 lg:flex-row lg:items-end lg:gap-16">
+          <div className="flex flex-col gap-6 lg:flex-[1.3]">
+            <p className="text-sm font-medium text-grey-300">{t("hero.kicker")}</p>
+            <h1 className="text-[46px] font-semibold leading-[0.97] tracking-[-0.04em] md:text-[6vw] xl:text-[88px]">{t("hero.title")}</h1>
+          </div>
+          <div className="flex flex-col gap-[22px] lg:flex-1">
+            <p className="text-[17px] leading-relaxed text-grey-300 md:text-[19px]">{t("hero.lede")}</p>
+            <div className="flex flex-wrap gap-3">
+              <ButtonLink href="/contact" track={{ event: "cta_talk_to_engineer", page: PAGE, section: "hero" }}>{t("hero.cta")}</ButtonLink>
+              <ButtonLink href="/contact?topic=use" variant="secondary" theme="dark" track={{ event: "cta_book_diagnostic", page: PAGE, section: "hero" }}>{t("hero.diagnostic")}</ButtonLink>
             </div>
           </div>
-          <LineDiagram label={t("hero.diagramLabel")} stations={diagram} />
         </div>
       </section>
 
