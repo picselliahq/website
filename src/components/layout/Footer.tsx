@@ -78,9 +78,7 @@ export default function Footer() {
             <SmartLink href="/cookies" className="hover:text-white">
               {t("footer.cookies")}
             </SmartLink>
-            <span className="-ml-2.5 [&_button]:text-grey-400 [&_button:hover]:text-white">
-              <LanguageSwitcher />
-            </span>
+            <LanguageSwitcher />
           </span>
           <span>{t("footer.legal")}</span>
         </div>

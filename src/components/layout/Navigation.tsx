@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Logo from "@/components/v2/Logo";
+import LanguageSwitcher from "./LanguageSwitcher";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { trackEvent } from "@/lib/track";
@@ -100,7 +101,6 @@ const SOLUTION_GROUPS = [
 const RESOURCE_LINKS = [
   { key: "blog", href: "/blog" },
   { key: "compare", href: "/compare" },
-  { key: "whitePapers", href: "/white-papers" },
 ] as const;
 
 // Company pages listed under the Company item.
@@ -145,7 +145,7 @@ const ITEMS: { key: ItemKey; href: "/product-overview" | "/use" | "/use-cases" |
   {
     key: "resources",
     href: "/blog",
-    match: (p) => p.startsWith("/blog") || p === "/white-papers" || p.startsWith("/compare"),
+    match: (p) => p.startsWith("/blog") || p.startsWith("/compare"),
   },
   { key: "pricing", href: "/pricing", match: (p) => p === "/pricing" },
   { key: "company", href: "/about-us", match: (p) => p === "/about-us" || p === "/enterprise" || p === "/security" },
@@ -380,6 +380,7 @@ export default function Navigation() {
         </div>
 
         <div className="flex items-center gap-3">
+          <LanguageSwitcher tone={dark ? "dark" : "light"} className="hidden lg:inline-flex" />
           <Link
             href={ctaHref}
             onClick={onCta}
@@ -501,10 +502,11 @@ export default function Navigation() {
                 </div>
               );
             })}
+            <LanguageSwitcher className="mt-8 self-start" />
             <Link
               href={ctaHref}
               onClick={onCta}
-              className="mt-8 inline-flex min-h-[52px] items-center justify-center rounded-[6px] bg-accent px-6 text-base font-semibold text-ink-800"
+              className="mt-6 inline-flex min-h-[52px] items-center justify-center rounded-[6px] bg-accent px-6 text-base font-semibold text-ink-800"
             >
               {ctaLabel}
             </Link>
