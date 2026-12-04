@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { JsonLd, breadcrumbJsonLd, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
-import { ArrowIcon, ButtonLink, Container, Section, SmartLink, LoopVideo, cx } from "@/components/v2";
+import { ArrowIcon, ButtonLink, Container, Section, SmartLink, cx } from "@/components/v2";
+import FeatureCarousel from "@/components/v2/pages/platform/FeatureCarousel";
 
 const PAGE_LAST_UPDATED = "2026-12-01";
 const PAGE = "platform";
@@ -69,6 +70,14 @@ function EngineBlock({
   );
 }
 
+const CAROUSEL = [
+  { key: "datalake", href: "/datalake", img: "/v2/img/platform-carousel-datalake-umap.webp" },
+  { key: "datasets", href: "/dataset-management", img: "/v2/img/a-dataset-version-of-700-urban-traffic-i.webp" },
+  { key: "labeling", href: "/labeling-tool", img: "/v2/img/platform-carousel-labeling-traffic.webp" },
+  { key: "aiFactory", href: "/ai-factory", img: "/v2/img/platform-carousel-experiment-overview.webp" },
+  { key: "reliability", href: "/reliability-engine", img: "/v2/img/a-production-prediction-on-a-satellite-i.webp" },
+] as const;
+
 export default async function ProductOverviewPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -95,10 +104,10 @@ export default async function ProductOverviewPage({ params }: { params: Promise<
       <JsonLd data={webPageJsonLd("/product-overview", PAGE_LAST_UPDATED, locale)} />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-ink-900 pt-nav text-paper">
+      <section className="relative overflow-clip bg-ink-900 pt-nav text-paper">
         <Image src="/v2/img/img-24.svg" alt="" aria-hidden fill className="pointer-events-none object-cover opacity-60" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-ink-900/80" />
-        <Container className="relative flex flex-col gap-8 pb-0 pt-16 md:pt-24">
+        <Container className="relative z-[1] flex flex-col gap-8 pb-0 pt-16 md:pt-24">
           <p className="pcs-in text-[14px] font-medium text-grey-400">{t("hero.eyebrow")}</p>
           <h1 className="pcs-in pcs-d1 max-w-[1040px] text-[44px] font-semibold leading-[0.96] tracking-[-0.045em] sm:text-[64px] lg:text-[96px]">
             {t("hero.title")}
@@ -114,17 +123,17 @@ export default async function ProductOverviewPage({ params }: { params: Promise<
               </ButtonLink>
             </div>
           </div>
-          <div className="mt-8 overflow-hidden rounded-t-[12px] border border-b-0 border-ink-line md:mt-12">
-            <LoopVideo
-              sources={[
-                { src: "/videos/platform-hero-datalake-umap.webm", type: "video/webm" },
-                { src: "/videos/platform-hero-datalake-umap.mp4", type: "video/mp4" },
-              ]}
-              poster="/v2/img/datalake-images-grid-and-umap-map.webp"
-              width={1920}
-              height={1120}
-              label={t("hero.imgAlt")}
-              className="h-auto w-full"
+          <div className="mt-6 pb-20 md:mt-10 md:pb-28">
+            <FeatureCarousel
+              exploreLabel={t("carousel.explore")}
+              slides={CAROUSEL.map((c) => ({
+                key: c.key,
+                href: c.href,
+                img: c.img,
+                label: tc(`nav.devMenu.${c.key}`),
+                caption: tc(`nav.devMenu.${c.key}Desc`),
+                alt: t(`carousel.alt.${c.key}`),
+              }))}
             />
           </div>
         </Container>

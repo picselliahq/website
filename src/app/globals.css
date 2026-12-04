@@ -499,3 +499,14 @@
             0 0 0 1px rgba(255, 255, 255, 0.03) inset;
     }
 }
+
+/* Platform feature carousel: progress bar under the active tab */
+@keyframes pcs-carousel-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.pcs-carousel-progress {
+  animation-name: pcs-carousel-progress;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
