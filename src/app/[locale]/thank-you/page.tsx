@@ -2,7 +2,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { localizedUrl } from "@/lib/seo";
-import { ArrowIcon, ButtonLink, Container, Section, SmartLink, cx } from "@/components/v2";
+import { ArrowIcon, Container, Section, SmartLink, cx } from "@/components/v2";
+import ThankYouBooking from "@/components/v2/pages/thank-you/ThankYouBooking";
+import { getCalLink } from "@/lib/cal";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -41,15 +43,9 @@ export default async function ThankYouPage({ params }: { params: Promise<{ local
               {t("hero.title")}
             </h1>
             <p className="text-lg leading-[1.6] text-grey-300 md:text-xl">{t("hero.lede")}</p>
-            <div className="flex flex-wrap gap-3">
-              <ButtonLink
-                href="/demo"
-                track={{ event: "cal_booking_opened", page: "thank-you", section: "hero" }}
-              >
-                {t("hero.cta")}
-              </ButtonLink>
-            </div>
           </div>
+          {/* Book right away instead of waiting for a reply */}
+          <ThankYouBooking calLink={getCalLink(locale)} />
           <ol className="grid grid-cols-1 gap-4 md:grid-cols-3">
             {[0, 1, 2].map((i) => (
               <li
