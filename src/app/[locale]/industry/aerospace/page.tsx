@@ -70,6 +70,7 @@ export default async function AerospacePage({ params }: { params: Promise<{ loca
           className="object-cover object-top"
         />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-80 bg-gradient-to-b from-ink-900 via-ink-900/75 to-transparent" />
         <div className="relative mx-auto flex w-full max-w-site flex-wrap items-end gap-x-16 gap-y-6 px-5 pb-16 pt-12 md:px-10 md:pb-24 md:pt-20">
           <div className="flex min-w-0 flex-[1.3_1_560px] flex-col gap-[22px]">
             <p className="text-sm font-medium text-grey-300">{t("hero.crumb")}</p>

@@ -76,6 +76,7 @@ export default async function LabelingToolPage({ params }: { params: Promise<{ l
       <section className="relative flex min-h-[640px] flex-col justify-end overflow-hidden bg-ink-900 pt-nav text-white md:min-h-[760px] lg:min-h-[880px]">
         <Image src="/v2/img/labeling-studio-masks-attributes-hero.webp" alt={t("hero.imageAlt")} fill priority sizes="100vw" className="object-cover object-top" />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-80 bg-gradient-to-b from-ink-900 via-ink-900/75 to-transparent" />
         <div className="relative mx-auto w-full max-w-site px-5 pb-16 md:px-10 md:pb-24">
           <p className="mb-6 text-[13px] text-grey-300">
             <Link href="/product-overview" className="hover:text-white">{t("hero.bcPlatform")}</Link> / <Link href="/data-engine" className="hover:text-white">{t("hero.bcDataEngine")}</Link> / {t("hero.bcCurrent")}

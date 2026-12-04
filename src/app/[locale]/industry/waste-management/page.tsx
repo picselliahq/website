@@ -69,6 +69,7 @@ export default async function WasteManagementPage({ params }: { params: Promise<
           className="object-cover object-top"
         />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-80 bg-gradient-to-b from-ink-900 via-ink-900/75 to-transparent" />
         <Container className="relative flex flex-col gap-6 pb-16 pt-12 md:pb-24 md:pt-20 lg:flex-row lg:items-end lg:gap-16">
           <div className="flex flex-col gap-6 lg:flex-[1.3_1_560px]">
             <p className="m-0 text-sm font-medium text-grey-300">{t("hero.crumb")}</p>

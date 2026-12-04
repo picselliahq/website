@@ -76,11 +76,11 @@ export default async function ProductOverviewPage({ params }: { params: Promise<
   const tc = await getTranslations({ locale, namespace: "v2_common" });
 
   const flow = [
-    { icon: "/v2/img/img-8.webp", w: 37, label: t("flow.data") },
-    { icon: "/v2/img/img-38.webp", w: 44, label: t("flow.dataset") },
-    { icon: "/v2/img/img-37.webp", w: 50, label: t("flow.model") },
-    { icon: "/v2/img/img-11.webp", w: 48, label: t("flow.deployment") },
-    { icon: "/v2/img/img-19.webp", w: 55, label: t("flow.monitoring") },
+    { icon: "/v2/img/img-8.webp", w: 37, href: "/datalake", label: t("flow.data") },
+    { icon: "/v2/img/img-38.webp", w: 44, href: "/dataset-management", label: t("flow.dataset") },
+    { icon: "/v2/img/img-37.webp", w: 50, href: "/ai-factory", label: t("flow.model") },
+    { icon: "/v2/img/img-11.webp", w: 48, href: "/reliability-engine", label: t("flow.deployment") },
+    { icon: "/v2/img/img-19.webp", w: 55, href: "/reliability-engine", label: t("flow.monitoring") },
   ];
 
   const cases = [
@@ -131,13 +131,13 @@ export default async function ProductOverviewPage({ params }: { params: Promise<
       </section>
 
       {/* Flow */}
-      <Section tone="light" containerClassName="flex flex-col items-center gap-14 text-center">
+      <Section tone="black" containerClassName="flex flex-col items-center gap-14 text-center text-paper">
         <div className="flex max-w-[820px] flex-col gap-6">
           <h2 className="text-[38px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[60px]">{t("flow.title")}</h2>
-          <p className="text-[17px] leading-[1.6] text-grey-600 md:text-[19px]">{t("flow.lede")}</p>
+          <p className="text-[17px] leading-[1.6] text-grey-400 md:text-[19px]">{t("flow.lede")}</p>
         </div>
         <div className="w-full overflow-x-auto">
-          <div className="mx-auto flex w-max lg:w-full max-w-[1000px] items-center justify-between gap-6 rounded-full border border-grey-300 px-10 py-10 md:px-16">
+          <div className="mx-auto flex w-max lg:w-full max-w-[1000px] items-center justify-between gap-6 rounded-full border border-ink-line-2 px-10 py-10 md:px-16">
             {flow.map((s, i) => (
               <div key={s.label} className="flex items-center gap-6">
                 {i > 0 && (
@@ -145,15 +145,17 @@ export default async function ProductOverviewPage({ params }: { params: Promise<
                     <ArrowIcon />
                   </span>
                 )}
-                <div className="flex flex-col items-center gap-3">
-                  <Image src={s.icon} alt="" aria-hidden width={s.w} height={48} className="h-12 w-auto" />
-                  <span className="text-[17px] font-semibold">{s.label}</span>
-                </div>
+                <SmartLink href={s.href} className="group flex flex-col items-center gap-3">
+                  <span className="flex size-16 items-center justify-center rounded-[10px] bg-paper ring-accent ring-offset-2 ring-offset-ink-950 transition-transform motion-reduce:transition-none group-hover:-translate-y-0.5 group-hover:ring-2 group-focus-visible:ring-2">
+                    <Image src={s.icon} alt="" aria-hidden width={s.w} height={48} className="h-10 w-auto" />
+                  </span>
+                  <span className="text-[17px] font-semibold underline-offset-4 group-hover:underline group-hover:decoration-accent group-hover:decoration-2">{s.label}</span>
+                </SmartLink>
               </div>
             ))}
           </div>
         </div>
-        <p className="text-[16px] text-grey-600">{t("flow.note")}</p>
+        <p className="text-[16px] text-grey-400">{t("flow.note")}</p>
       </Section>
 
       {/* Engines */}

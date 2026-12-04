@@ -56,6 +56,13 @@ function Badge({ children, className }: { children: React.ReactNode; className: 
   return <span className={`absolute rounded bg-ink-900/80 px-2.5 py-[5px] text-[13px] text-white ${className}`}>{children}</span>;
 }
 
+const STORAGE = [
+  { k: "s3", logo: "/images/community/partners/amazon-s3.svg" },
+  { k: "gcs", logo: "/images/community/partners/google-cloud.svg" },
+  { k: "azure", logo: "/images/community/partners/azure.svg" },
+  { k: "eu", logo: "/images/Icon_white.svg" },
+] as const;
+
 export default async function DatalakePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -134,10 +141,12 @@ export default async function DatalakePage({ params }: { params: Promise<{ local
         <div className="border-t border-ink-line">
           <Container className="flex flex-wrap items-center gap-x-12 gap-y-4 py-7 text-base text-grey-400">
             <span className="text-white">{t("hero.sitsOn")}</span>
-            <span>{t("hero.s3")}</span>
-            <span>{t("hero.gcs")}</span>
-            <span>{t("hero.azure")}</span>
-            <span>{t("hero.eu")}</span>
+            {STORAGE.map((st) => (
+              <span key={st.k} className="inline-flex items-center gap-3">
+                <Image src={st.logo} alt="" aria-hidden width={24} height={24} className="h-6 w-auto" />
+                {t(`hero.${st.k}`)}
+              </span>
+            ))}
           </Container>
         </div>
       </section>

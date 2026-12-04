@@ -85,6 +85,7 @@ export default async function ManufacturingPage({ params }: { params: Promise<{ 
           className="object-cover object-top"
         />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/60 to-transparent" />
+        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-80 bg-gradient-to-b from-ink-900 via-ink-900/75 to-transparent" />
         <div className="relative mx-auto flex w-full max-w-site flex-col gap-6 px-5 pb-16 pt-16 md:px-10 md:pb-24 md:pt-20 lg:flex-row lg:items-end lg:gap-16">
           <div className="flex flex-col gap-6 lg:flex-[1.3]">
             <p className="text-sm font-medium text-grey-300">{t("hero.kicker")}</p>
