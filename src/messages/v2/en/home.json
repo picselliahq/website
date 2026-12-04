@@ -18,33 +18,88 @@
       }
     },
     "pillars": {
-      "p1": { "title": "Your data stays where you decide", "body": "An EU region, your own cloud, your data center or a machine with no network. Where it runs is your call, and it never changes what you own" },
-      "p2": { "title": "Made for production volumes", "body": "A demo runs on a hundred images. Picsellia is built for the millions that come after" },
-      "p3": { "title": "Your constraints set the architecture", "body": "Security rules, network limits, procurement channels, works councils. We start from them, then design the system" }
+      "p1": {
+        "title": "Your data stays where you decide",
+        "body": "An EU region, your own cloud, your data center or a machine with no network. Where it runs is your call, and it never changes what you own"
+      },
+      "p2": {
+        "title": "Made for production volumes",
+        "body": "A demo runs on a hundred images. Picsellia is built for the millions that come after"
+      },
+      "p3": {
+        "title": "Your constraints set the architecture",
+        "body": "Security rules, network limits, procurement channels, works councils. We start from them, then design the system"
+      }
     },
     "industries": {
       "title": "Industries we work in",
-      "manufacturing": { "label": "Manufacturing", "alt": "Car bodies and robots on an assembly line" },
-      "energy": { "label": "Energy & utilities", "alt": "Solar panels and wind turbines" },
-      "aerospace": { "label": "Aerospace", "alt": "Aircraft on the apron during an inspection" },
-      "agriculture": { "label": "Agriculture", "alt": "Combine harvester in a field" },
-      "recycling": { "label": "Waste & recycling", "alt": "Sorting conveyor in a recycling plant" }
+      "manufacturing": {
+        "label": "Manufacturing",
+        "alt": "Car bodies and robots on an assembly line"
+      },
+      "energy": {
+        "label": "Energy & utilities",
+        "alt": "Solar panels and wind turbines"
+      },
+      "aerospace": {
+        "label": "Aerospace",
+        "alt": "Aircraft on the apron during an inspection"
+      },
+      "agriculture": {
+        "label": "Agriculture",
+        "alt": "Combine harvester in a field"
+      },
+      "recycling": {
+        "label": "Waste & recycling",
+        "alt": "Sorting conveyor in a recycling plant"
+      }
     },
     "results": {
       "title": "Results from customer projects",
-      "r1": { "industry": "Energy", "title": "Power grid inspection by helicopter", "metric": "10 TB of new imagery every week, ingested and versioned", "alt": "Transmission tower and power lines" },
-      "r2": { "industry": "Energy", "title": "Wind turbine inspection by drone", "metric": "Human-level accuracy in 4 months", "alt": "Wind turbine blades seen from below" },
-      "r3": { "industry": "Agriculture", "title": "Drone crop monitoring", "metric": "Retraining cycles down to 48 hours", "alt": "Rows of crops in a field" },
-      "r4": { "industry": "Aerospace", "title": "Aircraft landing navigation", "metric": "20+ engineers on the same data and models", "alt": "Aircraft landing gear on a runway" }
+      "r1": {
+        "industry": "Energy",
+        "title": "Power grid inspection by helicopter",
+        "metric": "10 TB of new imagery every week, ingested and versioned",
+        "alt": "Transmission tower and power lines"
+      },
+      "r2": {
+        "industry": "Energy",
+        "title": "Wind turbine inspection by drone",
+        "metric": "Human-level accuracy in 4 months",
+        "alt": "Wind turbine blades seen from below"
+      },
+      "r3": {
+        "industry": "Agriculture",
+        "title": "Drone crop monitoring",
+        "metric": "Retraining cycles down to 48 hours",
+        "alt": "Rows of crops in a field"
+      },
+      "r4": {
+        "industry": "Aerospace",
+        "title": "Aircraft landing navigation",
+        "metric": "20+ engineers on the same data and models",
+        "alt": "Aircraft landing gear on a runway"
+      }
     },
     "deploy": {
       "title": "Deployment options",
-      "eu": { "title": "EU cloud", "body": "Hosted in an EU region" },
-      "cloud": { "title": "Your cloud", "body": "Your account and your storage" },
-      "dc": { "title": "Your data center", "body": "Installed on your infrastructure" },
-      "offline": { "title": "Offline", "body": "On a single machine, with no network" }
+      "eu": {
+        "title": "EU cloud",
+        "body": "Hosted in an EU region"
+      },
+      "cloud": {
+        "title": "Your cloud",
+        "body": "Your account and your storage"
+      },
+      "dc": {
+        "title": "Your data center",
+        "body": "Installed on your infrastructure"
+      },
+      "offline": {
+        "title": "Offline",
+        "body": "On a single machine, with no network"
+      }
     },
-    "never": "Some things we will never build. <mark>Face recognition</mark> is one of them",
     "customers": {
       "title": "Customers start with one use case",
       "lede": "Most customers start with a single use case, then add data, teams and models. Several are now on multi-year agreements",
@@ -54,12 +109,37 @@
       "title": "Founded in France by AI engineers",
       "lede": "The engineers who build your system also support it, for customers across Europe and beyond",
       "cta": "Join the team",
-      "ceo": { "name": "Thibaut Lucas", "role": "Co-founder · CEO", "alt": "Portrait of Thibaut Lucas" },
-      "cto": { "name": "Pierre-Nicolas Tiffreau", "role": "Co-founder · CTO", "alt": "Portrait of Pierre-Nicolas Tiffreau" }
+      "ceo": {
+        "name": "Thibaut Lucas",
+        "role": "Co-founder · CEO",
+        "alt": "Portrait of Thibaut Lucas"
+      },
+      "cto": {
+        "name": "Pierre-Nicolas Tiffreau",
+        "role": "Co-founder · CTO",
+        "alt": "Portrait of Pierre-Nicolas Tiffreau"
+      }
     },
     "cta": {
       "title": "Tell us your constraints",
       "lede": "We'll tell you what's possible, and how to prove it on your own data"
+    },
+    "audience": {
+      "platform": {
+        "badge": "Picsellia Platform",
+        "title": "For computer vision teams",
+        "body": "Store, search and version every image your models learn from. Train, deploy and monitor them on the same platform",
+        "cta": "Explore the platform",
+        "imgAlt": "Picsellia embeddings viewer grouping similar images"
+      },
+      "use": {
+        "badge": "Picsellia Use",
+        "title": "For plant and operations teams",
+        "body": "Video analytics on the cameras you already have. Our team trains it on your parts, you write the rules in one sentence",
+        "cta": "Discover Picsellia Use",
+        "imgAlt": "Car bodies on an assembly line seen from a fixed camera",
+        "zone": "zone · assembly line"
+      }
     }
   }
 }

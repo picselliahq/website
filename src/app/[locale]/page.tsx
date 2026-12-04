@@ -4,7 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { JsonLd, organizationJsonLd, softwareApplicationJsonLd, webPageJsonLd } from "@/lib/json-ld";
 import { localizedUrl, localizedAlternates } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
-import { ALL_LOGOS, ButtonLink, CtaBand, HeroFullBleed, LogoWall, Section } from "@/components/v2";
+import { ALL_LOGOS, ButtonLink, CtaBand, HeroFullBleed, LogoWall, Section, SmartLink } from "@/components/v2";
 import HomeDatalakeHero from "@/components/v2/pages/home/HomeDatalakeHero";
 
 const PAGE_LAST_UPDATED = "2026-12-01";
@@ -44,6 +44,11 @@ const DEPLOY = [
   { key: "offline", img: "img-32" },
 ] as const;
 
+const AUDIENCES = [
+  { key: "platform", href: "/product-overview", img: "/v2/img/embeddings-viewer-grouping-similar-image.webp" },
+  { key: "use", href: "/use", img: "/v2/img/car-bodies-on-an-assembly-line-seen-from.webp" },
+] as const;
+
 const CTA_MOSAIC = [20, 30, 26, 44, 25, 13, 4, 9, 6, 3, 40, 16, 39, 45, 29, 14, 33, 12].map((n) => `/v2/img/img-${n}.webp`);
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
@@ -70,6 +75,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         background={<HomeDatalakeHero labels={labels} />}
         overlay="none"
         bgClassName="bg-ink-950"
+        heightClassName="min-h-[620px] md:min-h-[700px] lg:min-h-[760px]"
         title={t.rich("hero.title", { muted: (c) => <span className="text-grey-400">{c}</span> })}
         lede={t("hero.lede")}
         actions={
@@ -79,6 +85,54 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         }
         aside={t("hero.aside")}
       />
+
+      <Section tone="light" spacing="none" className="pb-16 pt-8 md:pb-24 md:pt-10" ariaLabel={`${t("audience.platform.badge")} / ${t("audience.use.badge")}`}>
+        <div className="grid gap-4 md:grid-cols-2">
+          {AUDIENCES.map((a) => (
+            <SmartLink
+              key={a.key}
+              href={a.href}
+              track={{ event: "cta_audience_choice", page: PAGE, section: `audience_${a.key}` }}
+              className="pcs-card group flex flex-col overflow-hidden rounded-[10px] bg-ink-900 text-white"
+            >
+              <span className="relative block aspect-[16/9] overflow-hidden">
+                <Image
+                  src={a.img}
+                  alt={t(`audience.${a.key}.imgAlt`)}
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-cover"
+                />
+                {a.key === "use" && (
+                  <span aria-hidden="true" className="absolute left-[4%] top-[36%] h-[40%] w-[58%] rounded-[2px] border-[1.5px] border-use">
+                    <span className="absolute -top-6 left-0 whitespace-nowrap rounded-[3px] bg-use px-2 py-0.5 text-[12px] font-medium text-ink-900">{t("audience.use.zone")}</span>
+                  </span>
+                )}
+              </span>
+              <span className="flex flex-1 flex-col gap-3 border-t border-ink-line p-7 md:p-9">
+                <span className="inline-flex items-center gap-2 text-[14px] font-medium text-grey-400">
+                  <span aria-hidden="true" className={`size-2 rounded-full ${a.key === "use" ? "bg-use" : "bg-accent"}`} />
+                  {t(`audience.${a.key}.badge`)}
+                </span>
+                <span className="text-[26px] font-medium leading-[1.1] tracking-[-0.02em] md:text-[34px]">{t(`audience.${a.key}.title`)}</span>
+                <span className="max-w-[480px] text-[15px] leading-[1.6] text-grey-300">{t(`audience.${a.key}.body`)}</span>
+                <span className="mt-auto inline-flex w-fit items-center gap-2 pt-3 text-[15px] font-semibold text-accent">
+                  {t(`audience.${a.key}.cta`)}
+                  <span aria-hidden="true" className="transition-transform motion-reduce:transition-none group-hover:translate-x-1">→</span>
+                </span>
+              </span>
+            </SmartLink>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="lightAlt" spacing="md" containerClassName="flex flex-col gap-10">
+        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between md:gap-16">
+          <h2 className="m-0 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] md:max-w-[620px] md:text-[40px]">{t("customers.title")}</h2>
+          <p className="m-0 text-base leading-[1.6] text-grey-600 md:max-w-[520px]">{t("customers.lede")}</p>
+        </div>
+        <LogoWall logos={ALL_LOGOS} columns={6} caption={t("customers.caption")} />
+      </Section>
 
       <Section tone="light" spacing="md">
         <div className="border-t border-grey-400">
@@ -149,20 +203,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             </div>
           ))}
         </div>
-      </Section>
-
-      <Section tone="dark" spacing="lg">
-        <h2 className="m-0 max-w-[1100px] text-[44px] font-medium leading-[1.05] tracking-[-0.035em] text-white md:text-[88px]">
-          {t.rich("never", { mark: (c) => <span className="border-b-[6px] border-accent">{c}</span> })}
-        </h2>
-      </Section>
-
-      <Section tone="lightAlt" spacing="md" containerClassName="flex flex-col gap-10">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between md:gap-16">
-          <h2 className="m-0 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] md:max-w-[620px] md:text-[40px]">{t("customers.title")}</h2>
-          <p className="m-0 text-base leading-[1.6] text-grey-600 md:max-w-[520px]">{t("customers.lede")}</p>
-        </div>
-        <LogoWall logos={ALL_LOGOS} columns={6} caption={t("customers.caption")} />
       </Section>
 
       <Section tone="light" spacing="md">

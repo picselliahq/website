@@ -10,7 +10,8 @@ export type CtaEvent =
   | "form_contact_submitted"
   | "form_quote_submitted"
   | "free_tier_started"
-  | "newsletter_subscribed";
+  | "newsletter_subscribed"
+  | "cta_audience_choice";
 
 export type TrackProps = {
   /** Page identifier, e.g. "home", "use-pharma". */

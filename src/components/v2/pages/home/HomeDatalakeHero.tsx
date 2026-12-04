@@ -11,7 +11,7 @@ import { cx } from "@/components/v2/cx";
 const GREY_CHIPS = [
   { key: "assembly", pos: "left-[68%] top-[8%]" },
   { key: "power", pos: "left-[92%] top-[37%]" },
-  { key: "surface", pos: "left-[43%] top-[36%]" },
+  { key: "surface", pos: "left-[43%] top-[27%]" },
   { key: "crops", pos: "left-[65%] top-[72%]" },
 ] as const;
 
