@@ -40,8 +40,17 @@
         "freeTierShort": "Free tier",
         "freeTierDesc": "The full Data Engine for one person",
         "docsDesc": "Guides and API reference",
-        "freeTierShortDesc": "The full Data Engine for one person"
-      }
+        "freeTierShortDesc": "The full Data Engine for one person",
+        "blog": "Blog",
+        "blogDesc": "Guides and tutorials on computer vision",
+        "whitePapers": "White papers",
+        "whitePapersDesc": "In-depth research and technical guides",
+        "compare": "Compare",
+        "compareDesc": "Picsellia vs Roboflow, Labelbox, Encord, CVAT",
+        "useCases": "Customer stories",
+        "useCasesDesc": "How industrial teams run vision in production"
+      },
+      "resources": "Resources"
     },
     "cta": {
       "talk": "Talk to an engineer",

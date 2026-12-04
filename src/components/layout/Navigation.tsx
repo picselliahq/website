@@ -48,7 +48,6 @@ const DEV_GROUPS = [
   {
     key: "groupData",
     links: [
-      { key: "dataEngine", href: "/data-engine" },
       { key: "datalake", href: "/datalake" },
       { key: "datasets", href: "/dataset-management" },
       { key: "labeling", href: "/labeling-tool" },
@@ -72,6 +71,20 @@ const DEVELOPER_LINKS = [
   { key: "freeTierShort", href: "/trial" },
 ] as const;
 
+// Content listed under the Resources item.
+const RESOURCE_LINKS = [
+  { key: "blog", href: "/blog" },
+  { key: "useCases", href: "/use-cases" },
+  { key: "compare", href: "/compare" },
+  { key: "whitePapers", href: "/white-papers" },
+] as const;
+
+type SmallMenuLink = { key: string; href: (typeof DEVELOPER_LINKS)[number]["href"] | (typeof RESOURCE_LINKS)[number]["href"] };
+const SMALL_MENUS: Partial<Record<string, { links: readonly SmallMenuLink[]; docs: boolean; mobileSkip?: string }>> = {
+  developers: { links: DEVELOPER_LINKS, docs: true, mobileSkip: "devOverview" },
+  resources: { links: RESOURCE_LINKS, docs: false, mobileSkip: "blog" },
+};
+
 function isDarkHero(pathname: string) {
   return DARK_HERO_PATHS.has(pathname) || /^\/blog\/category\//.test(pathname);
 }
@@ -86,14 +99,19 @@ const PLATFORM_PATHS = [
   "/reliability-engine",
 ];
 
-type ItemKey = "platform" | "use" | "engage" | "pricing" | "developers" | "company";
+type ItemKey = "platform" | "use" | "engage" | "pricing" | "developers" | "resources" | "company";
 
-const ITEMS: { key: ItemKey; href: "/product-overview" | "/use" | "/enterprise" | "/pricing" | "/developers" | "/about-us"; match: (p: string) => boolean }[] = [
+const ITEMS: { key: ItemKey; href: "/product-overview" | "/use" | "/enterprise" | "/pricing" | "/developers" | "/blog" | "/about-us"; match: (p: string) => boolean }[] = [
   { key: "platform", href: "/product-overview", match: (p) => PLATFORM_PATHS.includes(p) },
-  { key: "use", href: "/use", match: (p) => p === "/use" || p.startsWith("/use/") },
-  { key: "engage", href: "/enterprise", match: (p) => p === "/enterprise" },
-  { key: "pricing", href: "/pricing", match: (p) => p === "/pricing" },
   { key: "developers", href: "/developers", match: (p) => p === "/developers" || p === "/trial" || p === "/data-model" },
+  { key: "use", href: "/use", match: (p) => p === "/use" || p.startsWith("/use/") },
+  {
+    key: "resources",
+    href: "/blog",
+    match: (p) => p.startsWith("/blog") || p === "/white-papers" || p.startsWith("/compare") || p.startsWith("/use-cases"),
+  },
+  { key: "pricing", href: "/pricing", match: (p) => p === "/pricing" },
+  { key: "engage", href: "/enterprise", match: (p) => p === "/enterprise" },
   { key: "company", href: "/about-us", match: (p) => p === "/about-us" },
 ];
 
@@ -145,7 +163,7 @@ export default function Navigation() {
           />
         </Link>
 
-        <div className="hidden items-center gap-8 text-[15px] lg:flex">
+        <div className="hidden items-center gap-5 whitespace-nowrap text-[14px] lg:flex xl:gap-8 xl:text-[15px]">
           {ITEMS.map((it) => {
             const active = it.match(pathname);
             const link = (
@@ -158,13 +176,14 @@ export default function Navigation() {
                 {t(`nav.${it.key}`)}
               </Link>
             );
-            if (it.key === "developers") {
+            const small = SMALL_MENUS[it.key];
+            if (small) {
               return (
                 <div key={it.key} className="group relative -mb-10 flex pb-10">
                   {link}
                   <div className="invisible absolute left-1/2 top-full z-50 -translate-x-1/2 opacity-0 transition-[opacity,visibility] delay-100 duration-200 motion-reduce:transition-none group-hover:visible group-hover:opacity-100 group-hover:delay-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:delay-0">
-                    <ul className="w-[320px] rounded-[10px] border border-paper-line bg-paper p-2 text-ink-800 shadow-[0_30px_60px_-30px_rgba(10,10,10,0.3)]">
-                      {DEVELOPER_LINKS.map((d) => {
+                    <ul className="w-[320px] whitespace-normal rounded-[10px] border border-paper-line bg-paper p-2 text-ink-800 shadow-[0_30px_60px_-30px_rgba(10,10,10,0.3)]">
+                      {small.links.map((d) => {
                         const on = pathname === d.href;
                         return (
                           <li key={d.key}>
@@ -178,12 +197,14 @@ export default function Navigation() {
                           </li>
                         );
                       })}
-                      <li className="mt-1 border-t border-paper-line pt-1">
-                        <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" className="block rounded-[6px] px-4 py-3 hover:bg-paper-100">
-                          <span className="block text-[15px] font-medium">{t("nav.devMenu.docs")} ↗</span>
-                          <span className="mt-0.5 block text-[13px] text-grey-500">{t("nav.devMenu.docsDesc")}</span>
-                        </a>
-                      </li>
+                      {small.docs && (
+                        <li className="mt-1 border-t border-paper-line pt-1">
+                          <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" className="block rounded-[6px] px-4 py-3 hover:bg-paper-100">
+                            <span className="block text-[15px] font-medium">{t("nav.devMenu.docs")} ↗</span>
+                            <span className="mt-0.5 block text-[13px] text-grey-500">{t("nav.devMenu.docsDesc")}</span>
+                          </a>
+                        </li>
+                      )}
                     </ul>
                   </div>
                 </div>
@@ -194,7 +215,7 @@ export default function Navigation() {
               <div key={it.key} className="group -mb-10 flex pb-10">
                 {link}
                 <div className="invisible absolute inset-x-0 top-full z-50 pt-0 opacity-0 transition-[opacity,visibility] delay-100 duration-200 motion-reduce:transition-none group-hover:delay-0 group-focus-within:delay-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                  <div className="border-y border-paper-line bg-paper text-ink-800 shadow-[0_30px_60px_-30px_rgba(10,10,10,0.3)]">
+                  <div className="whitespace-normal border-y border-paper-line bg-paper text-ink-800 shadow-[0_30px_60px_-30px_rgba(10,10,10,0.3)]">
                     <div className="mx-auto grid max-w-site grid-cols-[1.1fr_1fr_1fr_1.25fr] gap-10 px-10 py-10">
                       <div className="flex flex-col gap-3 pr-4">
                         <p className="text-[28px] font-semibold leading-[1.05] tracking-[-0.02em]">{t("nav.devMenu.title")}</p>
@@ -252,7 +273,7 @@ export default function Navigation() {
           <Link
             href={ctaHref}
             onClick={onCta}
-            className="hidden min-h-11 items-center rounded-[6px] bg-accent px-5 text-[15px] font-semibold text-ink-800 transition-[filter,transform] hover:brightness-[1.06] motion-safe:hover:-translate-y-px sm:inline-flex"
+            className="hidden min-h-11 items-center whitespace-nowrap rounded-[6px] bg-accent px-4 text-[14px] xl:px-5 xl:text-[15px] font-semibold text-ink-800 transition-[filter,transform] hover:brightness-[1.06] motion-safe:hover:-translate-y-px sm:inline-flex"
           >
             {ctaLabel}
           </Link>
@@ -304,23 +325,26 @@ export default function Navigation() {
                   {t(`nav.${it.key}`)}
                 </Link>
               );
-              if (it.key === "developers") {
+              const small = SMALL_MENUS[it.key];
+              if (small) {
                 return (
                   <div key={it.key} className="flex flex-col">
                     {link}
                     <ul className="flex flex-col border-b border-ink-line py-2 pl-4">
-                      {DEVELOPER_LINKS.filter((d) => d.key !== "devOverview").map((d) => (
+                      {small.links.filter((d) => d.key !== small.mobileSkip).map((d) => (
                         <li key={d.key}>
                           <Link href={d.href} className={cx("block py-2 text-base", pathname === d.href ? "text-accent" : "text-grey-300")}>
                             {t(`nav.devMenu.${d.key}`)}
                           </Link>
                         </li>
                       ))}
-                      <li>
-                        <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" className="block py-2 text-base text-grey-300">
-                          {t("nav.devMenu.docs")} ↗
-                        </a>
-                      </li>
+                      {small.docs && (
+                        <li>
+                          <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" className="block py-2 text-base text-grey-300">
+                            {t("nav.devMenu.docs")} ↗
+                          </a>
+                        </li>
+                      )}
                     </ul>
                   </div>
                 );
