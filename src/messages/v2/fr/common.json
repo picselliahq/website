@@ -40,8 +40,17 @@
         "freeTierShort": "Offre gratuite",
         "freeTierDesc": "Le Data Engine complet pour une personne",
         "docsDesc": "Guides et référence de l'API",
-        "freeTierShortDesc": "Le Data Engine complet pour une personne"
-      }
+        "freeTierShortDesc": "Le Data Engine complet pour une personne",
+        "blog": "Blog",
+        "blogDesc": "Guides et tutoriels sur la computer vision",
+        "whitePapers": "Livres blancs",
+        "whitePapersDesc": "Recherche approfondie et guides techniques",
+        "compare": "Comparatifs",
+        "compareDesc": "Picsellia face à Roboflow, Labelbox, Encord et CVAT",
+        "useCases": "Témoignages clients",
+        "useCasesDesc": "Comment les équipes industrielles exploitent la computer vision en production"
+      },
+      "resources": "Ressources"
     },
     "cta": {
       "talk": "Parler à un ingénieur",

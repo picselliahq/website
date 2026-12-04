@@ -1,0 +1,62 @@
+{
+  "v2_compare_hub": {
+    "meta": {
+      "title": "Comparer Picsellia à Roboflow, Labelbox, Encord et CVAT (2026)",
+      "description": "Découvrez comment Picsellia se positionne face à Roboflow, Labelbox, Encord et CVAT sur tout le cycle de la computer vision, du data lake et de l'annotation aux modèles en production."
+    },
+    "hero": {
+      "crumb": "Comparatifs",
+      "title": "Comment Picsellia se compare",
+      "lede": "La plupart des outils de computer vision couvrent une partie du cycle de vie. Picsellia le couvre de bout en bout, du data lake au modèle en production, développée et accompagnée en Europe. Voici comment elle se place face aux outils auxquels les équipes la comparent le plus",
+      "free": "Essayer l'offre gratuite",
+      "updated": "Dernière mise à jour\u00a0: novembre 2026, d'après la documentation publique"
+    },
+    "matrix": {
+      "title": "Où chaque outil se place dans le cycle de vie",
+      "stages": [
+        "Data lake et curation",
+        "Annotation",
+        "Entraînement",
+        "Registre de modèles",
+        "Déploiement",
+        "Monitoring"
+      ],
+      "covered": "Couvert",
+      "partly": "Partiel",
+      "other": "Autre outil",
+      "coveredAria": "Couvert",
+      "partlyAria": "Partiellement couvert",
+      "otherAria": "Non couvert",
+      "note": "Synthèse de chaque page de comparaison ci-dessous. Chaque page détaille les fonctionnalités, les limites et la façon de migrer"
+    },
+    "cards": {
+      "title": "Lire les comparatifs complets",
+      "read": "Lire le comparatif",
+      "roboflow": {
+        "name": "Roboflow",
+        "summary": "Un chemin rapide des images à un modèle déployé, avec un grand hub de datasets publics. Picsellia est conçue pour les équipes qui font de la computer vision pendant des années sur leurs propres données"
+      },
+      "labelbox": {
+        "name": "Labelbox",
+        "summary": "Une plateforme de données pour l'annotation et l'évaluation de modèles, sur de nombreux types de données. Picsellia se concentre sur la computer vision et couvre les étapes qui suivent les labels"
+      },
+      "encord": {
+        "name": "Encord",
+        "summary": "Une plateforme de données solide pour l'annotation, la curation et l'évaluation. Picsellia couvre le même travail sur les données, puis l'entraînement, le déploiement et le monitoring"
+      },
+      "cvat": {
+        "name": "CVAT",
+        "summary": "Un outil d'annotation open source solide. Picsellia couvre tout le cycle de vie sur une seule plateforme, du data lake au modèle en production"
+      }
+    },
+    "roundup": {
+      "lead": "Vous comparez plusieurs options\u00a0?",
+      "link": "Lire notre panorama des alternatives à Roboflow"
+    },
+    "logos": "Des équipes qui construisent avec Picsellia",
+    "cta": {
+      "title": "Pas sûr de ce qui convient à votre équipe\u00a0?",
+      "lede": "Parlez-nous de votre stack actuelle. Nous vous dirons honnêtement si Picsellia est adaptée"
+    }
+  }
+}

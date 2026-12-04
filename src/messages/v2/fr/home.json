@@ -18,33 +18,88 @@
       }
     },
     "pillars": {
-      "p1": { "title": "Vos données restent là où vous décidez", "body": "Une région de l'UE, votre propre cloud, votre data center ou une machine sans réseau. Où cela s'exécute, c'est vous qui décidez, et cela ne change jamais ce qui vous appartient" },
-      "p2": { "title": "Conçu pour les volumes de production", "body": "Une démo tourne sur une centaine d'images. Picsellia est conçu pour les millions qui suivent" },
-      "p3": { "title": "Vos contraintes dictent l'architecture", "body": "Règles de sécurité, limites réseau, circuits d'achat, CSE. Nous partons de là, puis nous concevons le système" }
+      "p1": {
+        "title": "Vos données restent là où vous décidez",
+        "body": "Une région de l'UE, votre propre cloud, votre data center ou une machine sans réseau. Où cela s'exécute, c'est vous qui décidez, et cela ne change jamais ce qui vous appartient"
+      },
+      "p2": {
+        "title": "Conçu pour les volumes de production",
+        "body": "Une démo tourne sur une centaine d'images. Picsellia est conçu pour les millions qui suivent"
+      },
+      "p3": {
+        "title": "Vos contraintes dictent l'architecture",
+        "body": "Règles de sécurité, limites réseau, circuits d'achat, CSE. Nous partons de là, puis nous concevons le système"
+      }
     },
     "industries": {
       "title": "Les industries où nous intervenons",
-      "manufacturing": { "label": "Industrie manufacturière", "alt": "Carrosseries de voiture et robots sur une ligne d'assemblage" },
-      "energy": { "label": "Énergie et utilities", "alt": "Panneaux solaires et éoliennes" },
-      "aerospace": { "label": "Aérospatial", "alt": "Avion sur le tarmac pendant une inspection" },
-      "agriculture": { "label": "Agriculture", "alt": "Moissonneuse-batteuse dans un champ" },
-      "recycling": { "label": "Déchets et recyclage", "alt": "Convoyeur de tri dans un centre de recyclage" }
+      "manufacturing": {
+        "label": "Industrie manufacturière",
+        "alt": "Carrosseries de voiture et robots sur une ligne d'assemblage"
+      },
+      "energy": {
+        "label": "Énergie et utilities",
+        "alt": "Panneaux solaires et éoliennes"
+      },
+      "aerospace": {
+        "label": "Aérospatial",
+        "alt": "Avion sur le tarmac pendant une inspection"
+      },
+      "agriculture": {
+        "label": "Agriculture",
+        "alt": "Moissonneuse-batteuse dans un champ"
+      },
+      "recycling": {
+        "label": "Déchets et recyclage",
+        "alt": "Convoyeur de tri dans un centre de recyclage"
+      }
     },
     "results": {
       "title": "Résultats de projets clients",
-      "r1": { "industry": "Énergie", "title": "Inspection du réseau électrique par hélicoptère", "metric": "10\u00a0To de nouvelles images chaque semaine, ingérées et versionnées", "alt": "Pylône de transport et lignes électriques" },
-      "r2": { "industry": "Énergie", "title": "Inspection d'éoliennes par drone", "metric": "Une précision de niveau humain en 4 mois", "alt": "Pales d'éolienne vues du dessous" },
-      "r3": { "industry": "Agriculture", "title": "Surveillance de cultures par drone", "metric": "Des cycles de réentraînement ramenés à 48 heures", "alt": "Rangées de cultures dans un champ" },
-      "r4": { "industry": "Aérospatial", "title": "Navigation à l'atterrissage d'un avion", "metric": "Plus de 20 ingénieurs sur les mêmes données et les mêmes modèles", "alt": "Train d'atterrissage d'un avion sur une piste" }
+      "r1": {
+        "industry": "Énergie",
+        "title": "Inspection du réseau électrique par hélicoptère",
+        "metric": "10\u00a0To de nouvelles images chaque semaine, ingérées et versionnées",
+        "alt": "Pylône de transport et lignes électriques"
+      },
+      "r2": {
+        "industry": "Énergie",
+        "title": "Inspection d'éoliennes par drone",
+        "metric": "Une précision de niveau humain en 4 mois",
+        "alt": "Pales d'éolienne vues du dessous"
+      },
+      "r3": {
+        "industry": "Agriculture",
+        "title": "Surveillance de cultures par drone",
+        "metric": "Des cycles de réentraînement ramenés à 48 heures",
+        "alt": "Rangées de cultures dans un champ"
+      },
+      "r4": {
+        "industry": "Aérospatial",
+        "title": "Navigation à l'atterrissage d'un avion",
+        "metric": "Plus de 20 ingénieurs sur les mêmes données et les mêmes modèles",
+        "alt": "Train d'atterrissage d'un avion sur une piste"
+      }
     },
     "deploy": {
       "title": "Options de déploiement",
-      "eu": { "title": "EU cloud", "body": "Hébergé dans une région de l'UE" },
-      "cloud": { "title": "Votre cloud", "body": "Votre compte et votre stockage" },
-      "dc": { "title": "Votre data center", "body": "Installé sur votre infrastructure" },
-      "offline": { "title": "Hors ligne", "body": "Sur une seule machine, sans réseau" }
+      "eu": {
+        "title": "EU cloud",
+        "body": "Hébergé dans une région de l'UE"
+      },
+      "cloud": {
+        "title": "Votre cloud",
+        "body": "Votre compte et votre stockage"
+      },
+      "dc": {
+        "title": "Votre data center",
+        "body": "Installé sur votre infrastructure"
+      },
+      "offline": {
+        "title": "Hors ligne",
+        "body": "Sur une seule machine, sans réseau"
+      }
     },
-    "never": "Il y a des choses que nous ne construirons jamais. <mark>La reconnaissance faciale</mark> en fait partie",
     "customers": {
       "title": "Les clients démarrent avec un cas d'usage",
       "lede": "La plupart des clients démarrent avec un seul cas d'usage, puis ajoutent des données, des équipes et des modèles. Plusieurs sont aujourd'hui sous contrats pluriannuels",
@@ -54,12 +109,37 @@
       "title": "Fondée en France par des ingénieurs en IA",
       "lede": "Les ingénieurs qui construisent votre système l'accompagnent aussi, pour des clients partout en Europe et au-delà",
       "cta": "Rejoindre l'équipe",
-      "ceo": { "name": "Thibaut Lucas", "role": "Cofondateur · CEO", "alt": "Portrait de Thibaut Lucas" },
-      "cto": { "name": "Pierre-Nicolas Tiffreau", "role": "Cofondateur · CTO", "alt": "Portrait de Pierre-Nicolas Tiffreau" }
+      "ceo": {
+        "name": "Thibaut Lucas",
+        "role": "Cofondateur · CEO",
+        "alt": "Portrait de Thibaut Lucas"
+      },
+      "cto": {
+        "name": "Pierre-Nicolas Tiffreau",
+        "role": "Cofondateur · CTO",
+        "alt": "Portrait de Pierre-Nicolas Tiffreau"
+      }
     },
     "cta": {
       "title": "Parlez-nous de vos contraintes",
       "lede": "Nous vous dirons ce qui est possible, et comment le démontrer sur vos propres données"
+    },
+    "audience": {
+      "platform": {
+        "badge": "Picsellia Platform",
+        "title": "Pour les équipes de computer vision",
+        "body": "Stockez, recherchez et versionnez chaque image sur laquelle vos modèles apprennent. Entraînez, déployez et surveillez-les sur la même plateforme",
+        "cta": "Découvrir la plateforme",
+        "imgAlt": "Embeddings viewer de Picsellia regroupant des images similaires"
+      },
+      "use": {
+        "badge": "Picsellia Use",
+        "title": "Pour les équipes d'usine et d'exploitation",
+        "body": "L'analyse vidéo sur les caméras que vous avez déjà. Notre équipe l'entraîne sur vos pièces, vous écrivez les règles en une phrase",
+        "cta": "Découvrir Picsellia Use",
+        "imgAlt": "Carrosseries de voiture sur une ligne d'assemblage, vues par une caméra fixe",
+        "zone": "zone · ligne d'assemblage"
+      }
     }
   }
 }
