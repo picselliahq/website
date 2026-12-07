@@ -14,10 +14,10 @@
     "shots": {
       "caption": "Picsellia, du data lake à la production",
       "items": [
-        { "src": "p_umap", "alt": "Écran data lake et embeddings dans Picsellia", "label": "Data lake et embeddings" },
-        { "src": "p_studio", "alt": "Écran d'annotation dans Picsellia", "label": "Annotation" },
-        { "src": "p_metrics", "alt": "Écran des experiments dans Picsellia", "label": "Experiments" },
-        { "src": "p_deploy", "alt": "Écran des déploiements dans Picsellia", "label": "Déploiements" }
+        { "src": "platform-carousel-datalake-umap", "alt": "Écran data lake et embeddings dans Picsellia", "label": "Data lake et embeddings" },
+        { "src": "labeling-studio-masks-attributes-hero", "alt": "Écran d'annotation dans Picsellia", "label": "Annotation" },
+        { "src": "platform-carousel-experiment-overview", "alt": "Écran des experiments dans Picsellia", "label": "Experiments" },
+        { "src": "a-production-prediction-on-a-satellite-i", "alt": "Écran des déploiements dans Picsellia", "label": "Déploiements" }
       ]
     },
     "lifecycle": {

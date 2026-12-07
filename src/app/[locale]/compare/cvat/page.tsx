@@ -105,6 +105,7 @@ export default async function CompareCvatPage({ params }: { params: Promise<{ lo
                   width={640}
                   height={400}
                   sizes="(min-width:1024px) 300px, 50vw"
+                  unoptimized
                   className="aspect-[16/10] w-full rounded-md border border-[#2A2A2A] object-cover object-left-top"
                 />
                 <figcaption className="text-sm text-paper">{s.label}</figcaption>
