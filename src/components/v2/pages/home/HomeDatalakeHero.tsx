@@ -20,7 +20,8 @@ export type HomeDatalakeLabels = Record<(typeof GREY_CHIPS)[number]["key"] | "se
 export default function HomeDatalakeHero({ labels }: { labels: HomeDatalakeLabels }) {
   return (
     <div aria-hidden="true" className="absolute inset-0">
-      <div className="pcs-mosaic absolute -left-[2%] -top-[2%] h-[104%] w-[104%]">
+      {/* Drift stays inside the 2% overhang so no edge ever shows (Firefox made it obvious) */}
+      <div className="pcs-hero-drift absolute -left-[2%] -top-[2%] h-[104%] w-[104%]">
         <Image
           src="/v2/img/home_hero_datalake.webp"
           alt=""
