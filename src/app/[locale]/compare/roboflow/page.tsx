@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 type Cover = "full" | "partial" | "none";
 const PICSELLIA_COVER: Cover[] = ["full", "full", "full", "full", "full", "full"];
 const ROBOFLOW_COVER: Cover[] = ["partial", "full", "full", "partial", "full", "partial"];
-const SCREENS = ["p_umap", "p_studio", "p_metrics", "p_deploy"];
+const SCREENS = ["platform-carousel-datalake-umap", "labeling-studio-masks-attributes-hero", "platform-carousel-experiment-overview", "a-production-prediction-on-a-satellite-i"];
 const LOGOS: { name: LogoName; width: number }[] = [
   { name: "unilever", width: 118 },
   { name: "schaeffler", width: 140 },
@@ -123,6 +123,7 @@ export default async function CompareRoboflowPage({ params }: { params: Promise<
                     fill
                     sizes="(min-width:1024px) 300px, 50vw"
                     className="object-cover object-left-top"
+                    unoptimized
                   />
                 </div>
                 <figcaption className="text-[15px] text-grey-300">{s.caption}</figcaption>

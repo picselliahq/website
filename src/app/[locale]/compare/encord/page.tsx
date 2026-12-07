@@ -111,7 +111,7 @@ export default async function CompareEncordPage({ params }: { params: Promise<{ 
           {shots.map((s) => (
             <figure key={s.src} className="m-0 flex flex-col gap-3">
               <div className="relative aspect-[16/9] overflow-hidden rounded-[6px] border border-ink-line">
-                <Image src={s.src} alt={s.alt} fill sizes="(min-width:1024px) 300px, 50vw" className="object-cover" />
+                <Image src={s.src} alt={s.alt} fill sizes="(min-width:1024px) 300px, 50vw" unoptimized className="object-cover object-left-top" />
               </div>
               <figcaption className="text-[14px] text-grey-300">{s.label}</figcaption>
             </figure>

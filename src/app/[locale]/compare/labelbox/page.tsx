@@ -16,7 +16,7 @@ import {
 
 const PAGE_LAST_UPDATED = "2026-11-05";
 const PAGE = "compare-labelbox";
-const SCREENS = ["p_umap", "p_studio", "p_metrics", "p_deploy"];
+const SCREENS = ["platform-carousel-datalake-umap", "labeling-studio-masks-attributes-hero", "platform-carousel-experiment-overview", "a-production-prediction-on-a-satellite-i"];
 const PICSELLIA_COVERAGE = ["full", "full", "full", "full", "full", "full"] as const;
 const COMPETITOR_COVERAGE = ["full", "full", "none", "none", "none", "none"] as const;
 const LOGOS: LogoName[] = ["unilever", "schaeffler", "rte", "pellenc-st", "valvan", "sgs"];
@@ -129,7 +129,8 @@ export default async function CompareLabelboxPage({ params }: { params: Promise<
                     alt={s.alt}
                     fill
                     sizes="(min-width:1024px) 300px, 50vw"
-                    className="object-cover"
+                    unoptimized
+                    className="object-cover object-left-top"
                   />
                 </div>
                 <figcaption className="mt-3 text-[13px] text-grey-300">{s.label}</figcaption>
