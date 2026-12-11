@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { identifyUser } from "@/lib/posthog";
 import { getAttribution } from "@/lib/attribution";
 import { trackEvent } from "@/lib/track";
+import { useBotGuard } from "@/components/v2/forms/useBotGuard";
 
 type Props = { title: string; label: string; placeholder: string; submit: string; slug: string };
 
@@ -12,6 +13,7 @@ export default function CategoryNewsletter({ title, label, placeholder, submit, 
   const t = useTranslations("blog.newsletter");
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const { honeypot, guard } = useBotGuard();
 
   async function onSubmit(e: FormEvent) {
     e.preventDefault();
@@ -22,7 +24,7 @@ export default function CategoryNewsletter({ title, label, placeholder, submit, 
       const res = await fetch("/api/newsletter", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, pageUri: window.location.href, attribution }),
+        body: JSON.stringify({ email, pageUri: window.location.href, attribution, ...guard() }),
       });
       if (!res.ok) throw new Error("newsletter");
       identifyUser(email);
@@ -43,7 +45,8 @@ export default function CategoryNewsletter({ title, label, placeholder, submit, 
         {status === "success" ? (
           <p className="flex-[1_1_420px] text-base font-medium" role="status">{t("success")}</p>
         ) : (
-          <form onSubmit={onSubmit} className="flex min-w-0 flex-[1_1_420px] flex-wrap gap-2.5 max-md:basis-full">
+          <form onSubmit={onSubmit} className="relative flex min-w-0 flex-[1_1_420px] flex-wrap gap-2.5 max-md:basis-full">
+            {honeypot}
             <label htmlFor="nlc" className="sr-only">{label}</label>
             <input
               id="nlc"
