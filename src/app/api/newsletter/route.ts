@@ -5,6 +5,7 @@ import { AttributionSchema } from '@/lib/attribution-schema';
 
 const EmailSchema = z.string().email().max(320);
 const PageUriSchema = z.string().max(500).catch('');
+const MIN_SUBMIT_TIME_MS = 3000;
 
 export async function POST(req: NextRequest) {
   try {
@@ -16,6 +17,15 @@ export async function POST(req: NextRequest) {
     }
 
     const email = result.data;
+
+    // Bot prevention, as on /api/demo: honeypot filled or form sent too fast.
+    // Answer success so bots learn nothing.
+    if (typeof body.website === 'string' && body.website) {
+      return NextResponse.json({ success: true });
+    }
+    if (typeof body.formLoadedAt === 'number' && Date.now() - body.formLoadedAt < MIN_SUBMIT_TIME_MS) {
+      return NextResponse.json({ success: true });
+    }
     const pageUri = PageUriSchema.parse(body.pageUri ?? '');
     // Never throws: a malformed payload parses to undefined.
     const attribution = AttributionSchema.parse(body.attribution);

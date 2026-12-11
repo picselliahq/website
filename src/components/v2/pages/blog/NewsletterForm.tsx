@@ -5,11 +5,13 @@ import { useTranslations } from "next-intl";
 import { identifyUser } from "@/lib/posthog";
 import { getAttribution } from "@/lib/attribution";
 import { trackEvent } from "@/lib/track";
+import { useBotGuard } from "@/components/v2/forms/useBotGuard";
 
 export default function NewsletterForm() {
   const t = useTranslations("v2_blog.newsletter");
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const { honeypot, guard } = useBotGuard();
 
   async function onSubmit(e: FormEvent) {
     e.preventDefault();
@@ -20,7 +22,7 @@ export default function NewsletterForm() {
       const res = await fetch("/api/newsletter", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, pageUri: window.location.href, attribution }),
+        body: JSON.stringify({ email, pageUri: window.location.href, attribution, ...guard() }),
       });
       if (!res.ok) throw new Error("newsletter");
       identifyUser(email);
@@ -35,7 +37,8 @@ export default function NewsletterForm() {
   if (status === "success") return <p className="text-[16px] font-medium text-ink-800" role="status">{t("success")}</p>;
 
   return (
-    <form onSubmit={onSubmit} className="flex w-full flex-col gap-2">
+    <form onSubmit={onSubmit} className="relative flex w-full flex-col gap-2">
+      {honeypot}
       <div className="flex w-full flex-col gap-2 sm:flex-row">
         <label htmlFor="nl" className="sr-only">{t("label")}</label>
         <input
