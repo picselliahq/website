@@ -244,6 +244,7 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
           tone="light"
           submitLabel={t("form.submit")}
           fields={[
+            { name: "name", label: t("form.name"), required: true, autoComplete: "name" },
             { name: "email", label: t("form.email"), type: "email", placeholder: "you@company.com", required: true, autoComplete: "email" },
             { name: "company", label: t("form.company"), required: true, autoComplete: "organization" },
             { name: "product", label: t("form.product"), sendLabel: te("form.product"), type: "select", width: "half", options: opts("form.productOptions") },

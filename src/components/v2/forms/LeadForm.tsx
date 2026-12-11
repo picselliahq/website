@@ -104,7 +104,9 @@ export default function LeadForm({
         extra.push(`${f.sendLabel ?? f.label}: ${label}`);
       }
     }
-    if (!payload.lastName && payload.firstName) payload.lastName = "-";
+    // The API requires a first and last name: never send them empty, whatever the field set.
+    if (!payload.firstName) payload.firstName = payload.email.split("@")[0] || "-";
+    if (!payload.lastName) payload.lastName = "-";
     if (!payload.company) payload.company = "-";
     if (extra.length) payload.message = [payload.message, ...extra].filter(Boolean).join("\n");
 
@@ -118,6 +120,7 @@ export default function LeadForm({
           pageUri: window.location.href,
           website: honeypot,
           formLoadedAt: formLoadedAt.current,
+          form: variant,
           attribution,
         }),
       });

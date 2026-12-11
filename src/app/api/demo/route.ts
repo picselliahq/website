@@ -14,6 +14,8 @@ const DemoSchema = z.object({
   pageUri: z.string().max(500).optional().default(''),
   website: z.string().optional().default(''),
   formLoadedAt: z.number().optional(),
+  // Which site form sent the lead; only changes the label shown in Twenty.
+  form: z.enum(['contact', 'quote']).optional().catch(undefined),
   // Never rejects: a malformed payload parses to undefined (see AttributionSchema).
   attribution: AttributionSchema,
 });
@@ -49,7 +51,7 @@ export async function POST(req: NextRequest) {
 
     try {
       await submitLead({
-        source: 'Book a Demo',
+        source: data.form === 'quote' ? 'Pricing Quote' : 'Book a Demo',
         pageUri: data.pageUri || 'https://picsellia.com/demo',
         email: data.email,
         firstName: data.firstName,

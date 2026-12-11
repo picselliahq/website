@@ -165,7 +165,7 @@
         }
       ]
     },
-    "form": {
+    "form": { "name": "Nom",
       "title": "Obtenez votre devis en un appel",
       "lede": "Annuel ou pluriannuel · SaaS, votre cloud ou on-prem",
       "email": "E-mail professionnel",
